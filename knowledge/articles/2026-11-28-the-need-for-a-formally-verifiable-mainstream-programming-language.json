@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-28-the-need-for-a-formally-verifiable-mainstream-programming-language",
+  "title": "The need for a formally verifiable mainstream programming language",
+  "source": "rss",
+  "source_url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 26 Nov 2026 14:06:50 -0600",
+  "collected_at": "2026-11-28T16:31:27.928289+00:00",
+  "summary": "文章主张需要一种可形式化验证的主流编程语言，认为现有语言在类型系统、语义规范和工具链上难以支撑大规模形式验证，导致高可信软件成本过高。作者讨论了形式化方法与主流工程实践之间的鸿沟，并提出语言设计应原生支持可验证性，而非依赖外挂工具。",
+  "highlights": [
+    "指出现有主流语言缺乏原生形式化验证支持，验证成本高",
+    "主张语言设计层面内置可验证性，而非事后附加工具",
+    "讨论形式化方法与工程实践之间的鸿沟与权衡",
+    "呼吁社区推动可验证语言成为主流选择"
+  ],
+  "tags": [
+    "FormalVerification",
+    "ProgrammingLanguages",
+    "TypeSystems",
+    "SoftwareEngineering"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "议题有价值且论述清晰，但偏观点性讨论，缺乏具体实现方案与实证数据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

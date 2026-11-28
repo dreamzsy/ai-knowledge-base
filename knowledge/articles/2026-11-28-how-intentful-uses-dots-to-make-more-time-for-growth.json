@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-28-how-intentful-uses-dots-to-make-more-time-for-growth",
+  "title": "How Intentful uses dots to make more time for growth",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/intentful-dots",
+  "author": "openai_blog",
+  "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-11-28T16:31:50.621120+00:00",
+  "summary": "OpenAI 发布客户案例，介绍 Intentful 如何借助名为 dots 的 AI 助手提升业务效率。创始人 Marina Petrova 使用名为 Aria 的 dot 代理自动调研网站、生成提案，并主动标记待处理消息、解决日常问题，从而为团队腾出更多时间专注于增长。案例展示了 AI 代理在销售与运营场景中的实际落地方式，体现从被动问答向主动执行任务的转变。",
+  "highlights": [
+    "dots 代理 Aria 可自动调研目标网站并生成商业提案",
+    "能主动标记重要消息并处理日常问题，减少人工跟进",
+    "案例聚焦 AI 代理为团队释放时间、支持业务增长",
+    "体现 AI 从对话助手向主动执行型 Agent 的演进"
+  ],
+  "tags": [
+    "Agent",
+    "AI Assistant",
+    "Automation",
+    "Business"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "展示了 AI 代理在真实业务中的主动执行价值，但属于营销型客户案例，技术细节有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

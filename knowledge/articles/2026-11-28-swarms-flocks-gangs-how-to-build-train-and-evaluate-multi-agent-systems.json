@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-28-swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-systems",
+  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/training-swarms",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 26 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-11-28T16:32:01.274306+00:00",
+  "summary": "该 Hugging Face 博客文章系统讲解多智能体系统的构建、训练与评估方法，以 Swarms、Flocks、Gangs 等群体结构为隐喻，介绍智能体协作拓扑、通信机制与训练策略，并讨论如何量化评估多智能体协作效果，为开发者提供从设计到落地的实践指南。",
+  "highlights": [
+    "以 Swarms、Flocks、Gangs 等群体形态类比多智能体协作拓扑结构",
+    "覆盖多智能体系统的构建、训练与评估全流程",
+    "讨论智能体间通信与协作机制的设计要点",
+    "给出多智能体系统效果量化的评估思路"
+  ],
+  "tags": [
+    "Multi-Agent",
+    "Agent",
+    "LLM",
+    "Evaluation",
+    "Framework"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "来自 Hugging Face 的体系化多智能体实践指南，覆盖构建训练评估全链路，对智能体开发者有较高参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

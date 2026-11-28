@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-28-building-on-nemotron-3-5-parse-open-data-fine-tuning-and-faster-inference",
+  "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 26 Nov 2026 05:05:36 GMT",
+  "collected_at": "2026-11-28T16:31:59.305148+00:00",
+  "summary": "NVIDIA 在 Hugging Face 发布博客，介绍基于 Nemotron 3.5 Parse 的扩展实践：开放数据、微调流程与推理加速。内容围绕文档解析模型的可复现数据管线、针对下游任务的微调方法，以及提升吞吐与降低延迟的推理优化，帮助开发者把该解析模型落地到实际文档处理场景。",
+  "highlights": [
+    "开放 Nemotron 3.5 Parse 的训练/微调数据，便于复现与二次开发",
+    "给出面向下游文档解析任务的微调方案与最佳实践",
+    "提供更快的推理实现，降低延迟并提升吞吐",
+    "以 Hugging Face 生态分发模型与数据，降低上手门槛"
+  ],
+  "tags": [
+    "Document Parsing",
+    "Fine-Tuning",
+    "Inference Optimization",
+    "Open Data",
+    "NVIDIA"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供开放数据与微调、推理优化的完整落地路径，对文档解析应用有实用价值，但属工程实践类更新而非范式突破。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

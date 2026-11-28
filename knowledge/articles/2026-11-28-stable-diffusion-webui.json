@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-28-stable-diffusion-webui",
+  "title": "AUTOMATIC1111/stable-diffusion-webui",
+  "source": "github_trending",
+  "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "author": "AUTOMATIC1111",
+  "published_at": "2022-08-22T14:05:26Z",
+  "collected_at": "2026-11-28T16:31:23.953452+00:00",
+  "summary": "AUTOMATIC1111/stable-diffusion-webui 是基于 Gradio 的 Stable Diffusion 图形化 Web 界面，将文生图、图生图、局部重绘、放大与训练等能力集成到浏览器操作中。它支持自定义模型、LoRA、ControlNet 等扩展，拥有庞大的插件生态和活跃社区，是本地部署与使用扩散模型最主流的入口之一，大幅降低了 AI 绘画的使用门槛。",
+  "highlights": [
+    "提供文生图、图生图、局部重绘、超分放大等完整图像生成工作流",
+    "支持自定义 Checkpoint、LoRA、ControlNet 及丰富的第三方扩展插件",
+    "基于 Gradio 的浏览器界面，显著降低 Stable Diffusion 本地部署门槛",
+    "社区活跃、生态成熟，是 AI 绘画领域使用最广泛的 Web UI 之一"
+  ],
+  "tags": [
+    "Stable Diffusion",
+    "WebUI",
+    "Image Generation",
+    "Gradio",
+    "Diffusion Models"
+  ],
+  "language": "zh",
+  "score": 0.9,
+  "score_reason": "生态成熟、社区庞大且实用性强，是扩散模型图像生成领域的事实标准工具。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 165398,
+    "language": "Python"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-28-firecrawl",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "author": "firecrawl",
+  "published_at": "2024-04-15T21:02:29Z",
+  "collected_at": "2026-11-28T16:31:03.889483+00:00",
+  "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施项目，提供统一的 API 来搜索、抓取和访问 550 多个数据源。它旨在简化智能体获取外部知识的过程，通过一个接口集成多种数据提供者，降低开发复杂度，提升智能体的信息获取能力。",
+  "highlights": [
+    "统一 API 访问 550+ 数据提供者，简化智能体知识获取",
+    "支持搜索和抓取功能，为智能体提供实时数据",
+    "作为知识基础设施，降低智能体开发中的集成复杂度",
+    "开源项目，便于自定义和扩展"
+  ],
+  "tags": [
+    "Agent",
+    "API",
+    "Knowledge Infrastructure",
+    "Web Scraping",
+    "Search"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "项目解决了智能体知识获取的痛点，提供统一接口集成多数据源，具有较高实用价值，但具体实现和性能需进一步评估。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 212091,
+    "language": "TypeScript"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-28-ux-a-macintosh-inspired-desktop-for-9front",
+  "title": "9/UX: a Macintosh-inspired desktop for 9front",
+  "source": "rss",
+  "source_url": "https://progrium.github.io/9ux/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 24 Nov 2026 12:37:29 -0600",
+  "collected_at": "2026-11-28T16:31:32.513814+00:00",
+  "summary": "该项目为 9front（Plan 9 衍生操作系统）构建了一款受 Macintosh 启发的桌面环境 9/UX，旨在显著提升系统的易用性。作者在 The Register 撰文介绍，并称这是一项令人惊叹的成果。不过评论指出该项目由机器人辅助完成，因此可能不会被 9front 社区接纳。讨论源自 Lobsters。",
+  "highlights": [
+    "为 9front 提供 Macintosh 风格的图形桌面，降低使用门槛",
+    "作者认为可让 9front 的可用性大幅提升",
+    "项目由 bot 辅助开发，社区接受度存疑",
+    "相关讨论在 Lobsters 上展开，并附有 Register 报道"
+  ],
+  "tags": [
+    "Plan9",
+    "Desktop",
+    "UI",
+    "OpenSource"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "对 9front 生态有实用价值且设计新颖，但受众小众、社区接纳前景不明。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

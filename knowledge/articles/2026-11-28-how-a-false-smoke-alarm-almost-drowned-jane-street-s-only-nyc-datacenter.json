@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-28-how-a-false-smoke-alarm-almost-drowned-jane-street-s-only-nyc-datacenter",
+  "title": "How a false smoke alarm almost drowned Jane Street's only NYC datacenter",
+  "source": "rss",
+  "source_url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
+  "author": "lobsters_ml",
+  "published_at": "Wed, 11 Nov 2026 10:27:51 -0600",
+  "collected_at": "2026-11-28T16:31:43.970140+00:00",
+  "summary": "文章讲述 Jane Street 纽约唯一数据中心因一次误报烟雾报警触发灭火系统，险些被水淹的事故复盘。作者梳理了事件时间线、消防联动逻辑与现场处置过程，指出单一传感器误判即可引发大规模水浸风险，并讨论了金融交易场所对低延迟与高可用机房的高度依赖。文中还反思了告警确认机制、灭火介质选择、演练与跨团队响应流程中的薄弱环节，为关键基础设施运维提供警示。",
+  "highlights": [
+    "误报烟雾报警直接触发灭火系统，单一传感器故障即可造成机房水浸",
+    "金融交易公司唯一数据中心缺乏冗余，单点事故影响面被放大",
+    "复盘暴露告警确认与人工干预环节缺失，自动化联动需谨慎设计",
+    "提出灭火介质选择、演练与跨团队应急响应流程的改进方向"
+  ],
+  "tags": [
+    "Datacenter",
+    "Incident-Response",
+    "Reliability",
+    "Infrastructure",
+    "SRE"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "真实事故复盘对关键基础设施运维与告警联动设计有较强借鉴价值，但属个案经验而非通用技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

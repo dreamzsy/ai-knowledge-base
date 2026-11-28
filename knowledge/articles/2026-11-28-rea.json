@@ -1,0 +1,31 @@
+{
+  "id": "2026-11-28-rea",
+  "title": "morluto/rea",
+  "source": "github_trending",
+  "source_url": "https://github.com/morluto/rea",
+  "author": "morluto",
+  "published_at": "2026-04-14T00:51:32Z",
+  "collected_at": "2026-11-28T16:30:44.369953+00:00",
+  "summary": "morluto/rea 是一个基于智能体（Agent）的开源逆向工程工具，宣称可对任意目标进行逆向分析，覆盖从应用层行为到原生二进制文件的多个层次。项目通过编排 AI 智能体自动完成侦察、行为观察与二进制分析等任务，降低逆向工程门槛。当前仅有标题与一句话描述，缺少实现细节、文档与示例，实际能力与成熟度需进一步验证。",
+  "highlights": [
+    "以 Agent 编排方式实现自动化逆向工程流程",
+    "分析范围覆盖应用行为到原生二进制文件",
+    "定位为通用型“逆向任意目标”工具",
+    "仓库信息有限，缺少文档与使用示例"
+  ],
+  "tags": [
+    "Agent",
+    "ReverseEngineering",
+    "BinaryAnalysis",
+    "Automation"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "Agent 驱动逆向的思路有潜力，但项目信息极少、成熟度未知，价值需进一步验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 481887,
+    "language": "TypeScript"
+  }
+}

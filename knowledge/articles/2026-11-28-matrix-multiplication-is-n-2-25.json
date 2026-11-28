@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-28-matrix-multiplication-is-n-2-25",
+  "title": "Matrix Multiplication is Θ(n^2.25)",
+  "source": "rss",
+  "source_url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 24 Nov 2026 21:15:59 -0600",
+  "collected_at": "2026-11-28T16:31:30.405588+00:00",
+  "summary": "该预印本声称证明了矩阵乘法指数为 9/4，即矩阵乘法可在 Θ(n^2.25) 时间内完成，低于长期保持的 Strassen 上界 n^2.807 与当前最优 n^2.371。若成立，将改写计算复杂性理论中矩阵乘法指数的基本认知，并对代数算法、组合优化等领域产生深远影响。但论文尚需同行评审验证，结论激进，需谨慎对待。",
+  "highlights": [
+    "声称矩阵乘法指数为 9/4，即 Θ(n^2.25)，优于现有最优 n^2.371",
+    "若成立将刷新矩阵乘法复杂度的理论边界，属重大理论突破",
+    "结论激进，尚待同行评审与独立验证",
+    "对代数算法、图算法与优化问题有潜在连锁影响"
+  ],
+  "tags": [
+    "MatrixMultiplication",
+    "ComputationalComplexity",
+    "Algorithms",
+    "Theory"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "若结论成立属理论级突破，但未经同行评审验证，可信度存疑。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

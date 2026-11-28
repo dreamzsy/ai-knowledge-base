@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-28-rebuilding-my-local-voice-assistant-pipeline",
+  "title": "Rebuilding my local voice assistant pipeline",
+  "source": "rss",
+  "source_url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 19 Nov 2026 13:50:25 -0600",
+  "collected_at": "2026-11-28T16:31:34.831701+00:00",
+  "summary": "作者分享了重建本地语音助手流水线的经验，介绍从语音唤醒、语音识别到意图理解与执行的完整链路，强调在本地而非云端运行以保护隐私并降低延迟，讨论了组件选型、性能权衡与工程实现细节。",
+  "highlights": [
+    "完整梳理本地语音助手从唤醒词检测到语音识别再到指令执行的流水线架构",
+    "强调本地化部署在隐私保护和低延迟方面的优势",
+    "对比不同语音识别与意图解析组件的选型与性能权衡",
+    "分享实际工程实现中的踩坑经验与优化思路"
+  ],
+  "tags": [
+    "VoiceAssistant",
+    "SpeechRecognition",
+    "LocalDeployment",
+    "Pipeline",
+    "Privacy"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "内容对构建本地语音助手有实用参考价值，但偏个人工程实践，通用性与影响力有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
