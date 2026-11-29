@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-29-taking-trainium3-to-the-track-generating-videos-with-ltx-2-5",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/video-trainium3",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-11-29T16:39:43.960073+00:00",
+  "summary": "该博客介绍在 AWS Trainium3 芯片上运行 LTX-2.5 视频生成模型的技术实践，涵盖模型适配、算子优化与推理加速，展示非 GPU 硬件上生成视频的可行性与性能表现，为视频生成模型的硬件多样化部署提供参考。",
+  "highlights": [
+    "在 AWS Trainium3 上部署 LTX-2.5 视频生成模型",
+    "涉及模型适配与算子级优化以提升推理效率",
+    "验证非 GPU 加速器运行视频生成任务的可行性",
+    "给出性能对比与工程实践经验"
+  ],
+  "tags": [
+    "VideoGeneration",
+    "Trainium",
+    "Inference",
+    "Optimization",
+    "AWS"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了视频生成模型在新型专用加速器上的落地经验，对硬件多样化部署有参考价值，但受众相对垂直。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

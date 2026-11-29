@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-29-rebuilding-my-local-voice-assistant-pipeline",
+  "title": "Rebuilding my local voice assistant pipeline",
+  "source": "rss",
+  "source_url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 19 Nov 2026 13:50:25 -0600",
+  "collected_at": "2026-11-29T16:39:26.783121+00:00",
+  "summary": "作者重构了本地语音助手流水线，放弃原有方案，改用 Platypush 框架重新组织唤醒词检测、语音识别、意图理解和语音合成等模块，强调本地化与隐私保护，并分享了架构取舍与工程实践经验。",
+  "highlights": [
+    "基于 Platypush 框架重构本地语音助手流水线",
+    "覆盖唤醒词、ASR、意图理解与 TTS 全链路",
+    "强调本地运行与隐私保护，减少云端依赖",
+    "分享模块拆分与工程实现中的取舍经验"
+  ],
+  "tags": [
+    "VoiceAssistant",
+    "ASR",
+    "TTS",
+    "LocalFirst",
+    "Platypush"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "对本地语音助手工程实践有参考价值，但偏个人项目经验，通用性与创新性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

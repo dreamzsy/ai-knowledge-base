@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-29-searching-for-distant-planets-with-astra",
+  "title": "Searching for distant planets with Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "author": "openai_blog",
+  "published_at": "Tue, 24 Nov 2026 11:00:00 GMT",
+  "collected_at": "2026-11-29T16:39:38.118013+00:00",
+  "summary": "本文介绍了两位业余天文学家利用OpenAI的Codex和Astra工具，分析NASA开普勒和TESS太空望远镜的公开数据，寻找潜在系外行星的案例。展示了AI辅助天文数据分析的可行性，降低了科研门槛。",
+  "highlights": [
+    "业余天文学家借助AI工具分析NASA公开天文数据",
+    "Codex和Astra用于处理开普勒与TESS望远镜数据",
+    "成功发现潜在系外行星候选体",
+    "体现AI在专业科研领域的平民化应用"
+  ],
+  "tags": [
+    "AI",
+    "Astronomy",
+    "Exoplanet",
+    "Codex",
+    "Data Analysis"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "展示了AI工具在专业科研中的实际应用，具有启发性和推广价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

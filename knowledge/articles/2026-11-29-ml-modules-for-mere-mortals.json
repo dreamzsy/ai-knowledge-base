@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-ml-modules-for-mere-mortals",
+  "title": "ML Modules for Mere Mortals",
+  "source": "rss",
+  "source_url": "https://thunderseethe.dev/posts/ml-modules-for-mere-mortals/intro/",
+  "author": "lobsters_ml",
+  "published_at": "Fri, 13 Nov 2026 05:33:56 -0600",
+  "collected_at": "2026-11-29T16:39:32.429782+00:00",
+  "summary": "该文章是面向普通开发者的机器学习模块入门讲解，旨在降低 ML 概念门槛，帮助读者理解模块化机器学习的基本构成与使用方式。内容偏教程与概念科普，而非具体框架或工程实践，适合初学者建立整体认知。",
+  "highlights": [
+    "面向初学者的机器学习模块概念科普",
+    "强调降低 ML 学习门槛与可理解性",
+    "以模块化视角组织 ML 知识结构",
+    "偏教程性质，缺乏具体工程实现细节"
+  ],
+  "tags": [
+    "Machine Learning",
+    "Tutorial",
+    "Modularity",
+    "Education"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "属于入门科普类教程，有一定学习价值但缺乏技术创新与工程深度。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

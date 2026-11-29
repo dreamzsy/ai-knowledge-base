@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-29-introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-radeon",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 26 Nov 2026 11:37:17 GMT",
+  "collected_at": "2026-11-29T16:39:45.876879+00:00",
+  "summary": "该博客介绍了 llama.cpp 针对 AMD Ryzen 处理器和 Radeon 显卡推出的基准测试仪表板，用于集中展示不同 AMD 硬件上运行 GGML/llama.cpp 推理的性能数据。仪表板汇总吞吐量、延迟等指标，便于用户对比硬件配置、选择量化方案并评估本地大模型部署表现，为 AMD 平台上的 LLM 推理优化提供公开可查的参考依据。",
+  "highlights": [
+    "为 AMD Ryzen CPU 与 Radeon GPU 提供统一的 llama.cpp 性能基准展示",
+    "汇总吞吐量、延迟等关键推理指标，支持跨硬件配置对比",
+    "帮助用户评估量化方案与本地 LLM 部署的实际表现",
+    "数据公开可查，便于社区复现与硬件选型参考"
+  ],
+  "tags": [
+    "llama.cpp",
+    "GGML",
+    "Benchmark",
+    "AMD",
+    "LLM Inference"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "为 AMD 平台本地 LLM 推理提供实用且可复现的性能参考，但属于工具与数据类更新，影响范围有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

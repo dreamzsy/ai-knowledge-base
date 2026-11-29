@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-29-how-ifood-scales-coding-agents-across-15-000-repositories",
+  "title": "How iFood scales coding agents across 15,000 repositories",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/ifood",
+  "author": "openai_blog",
+  "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-11-29T16:39:42.336731+00:00",
+  "summary": "OpenAI 发布 iFood 客户案例，介绍这家拉美外卖巨头如何借助编码智能体在 15,000 个代码仓库中规模化落地 AI 辅助开发。案例聚焦工程组织层面的推广路径：统一接入与权限治理、面向大规模多仓库的上下文检索、把智能体嵌入日常开发流程（如代码审查、迁移与测试），并强调安全合规与开发者采纳度。对计划在大型代码库中部署编码 Agent 的团队具有参考价值。",
+  "highlights": [
+    "覆盖 15,000 个代码仓库的超大规模编码智能体部署实践",
+    "强调多仓库场景下的上下文检索与代码库理解能力",
+    "将 Agent 嵌入代码审查、迁移、测试等日常研发流程",
+    "关注权限治理、安全合规与开发者采纳度等落地要素"
+  ],
+  "tags": [
+    "Coding Agent",
+    "LLM",
+    "Enterprise",
+    "DevOps",
+    "Codebase Retrieval"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了大规模多仓库编码智能体落地的真实企业经验，但作为客户案例偏重宣传，技术细节与量化数据有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
