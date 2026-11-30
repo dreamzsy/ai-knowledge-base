@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-the-agent-use-of-agent-beings-agent-cybernetics-is-the-missing-science-of-foundation-agents",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "rss",
+  "source_url": "https://arxiv.org/html/2605.10754",
+  "author": "lobsters_ai",
+  "published_at": "Sun, 29 Nov 2026 12:42:55 -0600",
+  "collected_at": "2026-11-30T20:41:14.889108+00:00",
+  "summary": "该论文提出「Agent Cybernetics（智能体控制论）」作为基础智能体缺失的科学，主张从控制论视角研究智能体之间的使用、协作与调控关系，而非仅关注单个模型能力。作者认为当前基础智能体研究缺乏对多智能体交互、目标传递与反馈回路的系统理论，呼吁建立跨学科框架来刻画智能体生态中的行为规律。",
+  "highlights": [
+    "提出 Agent Cybernetics 作为研究基础智能体生态的新学科方向",
+    "强调智能体之间「使用与被使用」的交互关系而非孤立能力评估",
+    "指出当前基础智能体研究缺乏多智能体反馈与目标传递的系统理论",
+    "呼吁以控制论、系统论视角构建智能体协作与调控框架"
+  ],
+  "tags": [
+    "Agent",
+    "Multi-Agent",
+    "Cybernetics",
+    "LLM",
+    "Theory"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "视角新颖且具理论启发性，但偏概念性论述，缺少实证与可落地方法。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "source": "rss",
+  "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "author": "openai_blog",
+  "published_at": "Tue, 24 Nov 2026 13:00:00 GMT",
+  "collected_at": "2026-11-30T20:41:35.223581+00:00",
+  "summary": "OpenAI 发布研究称 GPT-6 模型展现出内在的蛋白质设计能力，能够通过推理和代码生成蛋白质结构与序列。实验室测试在五个靶点上发现了结合证据，表明模型无需专门训练即可完成蛋白质设计任务，展示了通用大模型在生物分子设计领域的潜力。",
+  "highlights": [
+    "GPT-6 利用推理和代码生成完成蛋白质结构与序列设计",
+    "实验室测试在五个靶点上观察到结合证据",
+    "模型展现出无需专门微调的内在蛋白质设计能力",
+    "通用大模型在生物分子设计领域应用潜力得到验证"
+  ],
+  "tags": [
+    "LLM",
+    "ProteinDesign",
+    "Reasoning",
+    "CodeGeneration",
+    "Biotech"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "展示了通用大模型在蛋白质设计这一高价值科学领域的突破性能力，具有重要研究和应用意义。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

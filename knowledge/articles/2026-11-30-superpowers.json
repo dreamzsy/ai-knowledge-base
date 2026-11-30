@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30-superpowers",
+  "title": "obra/superpowers",
+  "source": "github_trending",
+  "source_url": "https://github.com/obra/superpowers",
+  "author": "obra",
+  "published_at": "2025-10-09T19:45:18Z",
+  "collected_at": "2026-11-30T20:40:33.461434+00:00",
+  "summary": "obra/superpowers 是一个面向 AI Agent 的技能框架与软件开发方法论，强调可落地的工程实践。项目将技能（skills）作为可复用能力单元，配合一套开发流程，让 Agent 在真实软件任务中更稳定地完成规划、实现与验证。其定位不是单一工具，而是框架加方法论的组合，适合希望把 Agent 能力工程化、流程化的团队参考与采用。",
+  "highlights": [
+    "提供 Agent 技能（skills）框架，将能力封装为可复用单元",
+    "附带一套可执行的软件开发方法论，而非仅工具库",
+    "强调在真实开发任务中可落地、可验证的工程实践",
+    "框架与方法论结合，便于团队标准化 Agent 工作流"
+  ],
+  "tags": [
+    "Agent",
+    "Framework",
+    "Skills",
+    "SoftwareEngineering",
+    "Workflow"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "框架与方法论结合、强调可落地实践，对 Agent 工程化有参考价值，但生态与成熟度仍需观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 330663,
+    "language": "Shell"
+  }
+}

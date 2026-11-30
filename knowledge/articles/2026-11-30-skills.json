@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2026-11-30T20:40:31.540328+00:00",
+  "summary": "mattpocock/skills 是知名 TypeScript 教育者 Matt Pocock 公开的个人 .agents 目录，汇集面向真实工程师的 AI Agent 技能（skills）集合。项目以实用为导向，展示如何在日常开发中组织和使用 Agent 技能文件，可作为构建自定义 AI 编码助手工作流的参考模板，适合关注 AI 辅助开发与 Agent 工程化的开发者借鉴。",
+  "highlights": [
+    "来自作者实际使用的 .agents 目录，非玩具示例",
+    "聚焦真实工程师的日常开发场景与工作流",
+    "可作为组织 Agent skills 文件结构的参考模板",
+    "由 TypeScript 社区知名作者维护，实践性强"
+  ],
+  "tags": [
+    "Agent",
+    "AI Coding",
+    "Developer Tools",
+    "Prompt Engineering",
+    "Workflow"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "实用性强且来源可信，但内容偏个人配置集合，通用性与深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 336321,
+    "language": "Shell"
+  }
+}

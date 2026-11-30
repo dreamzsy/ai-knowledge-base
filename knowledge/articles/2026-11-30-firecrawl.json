@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30-firecrawl",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "author": "firecrawl",
+  "published_at": "2024-04-15T21:02:29Z",
+  "collected_at": "2026-11-30T20:40:43.392715+00:00",
+  "summary": "Firecrawl 是一个面向 AI Agent 的知识基础设施项目，通过统一 API 提供搜索、网页抓取以及对 550 多个数据源的访问能力。它旨在简化 Agent 获取外部实时与结构化数据的流程，替代分散的爬虫与数据接入方案，降低构建知识增强型应用的工程成本。",
+  "highlights": [
+    "统一 API 同时支持搜索、抓取和 550+ 数据源接入",
+    "定位为 Agent 的知识基础设施，便于集成到 LLM 应用",
+    "降低多源数据采集与清洗的工程复杂度",
+    "开源项目，可自托管并灵活扩展数据提供方"
+  ],
+  "tags": [
+    "Agent",
+    "Web Scraping",
+    "RAG",
+    "API",
+    "Data Infrastructure"
+  ],
+  "language": "zh",
+  "score": 0.82,
+  "score_reason": "统一多源抓取与搜索能力对 Agent 和 RAG 应用实用性强，开源可扩展，但需关注抓取合规与维护成本。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 213661,
+    "language": "TypeScript"
+  }
+}

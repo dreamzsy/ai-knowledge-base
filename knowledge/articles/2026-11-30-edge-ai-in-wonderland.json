@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-edge-ai-in-wonderland",
+  "title": "Edge AI in wonderland",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "author": "huggingface_blog",
+  "published_at": "Mon, 30 Nov 2026 11:16:32 GMT",
+  "collected_at": "2026-11-30T20:41:43.774842+00:00",
+  "summary": "该 Hugging Face 博客由 Arm 发布，探讨边缘 AI（Edge AI）的发展现状与前景。文章以“wonderland”为喻，介绍在 Arm 架构设备上运行轻量级 AI 模型的可行性与挑战，涵盖模型压缩、量化、端侧推理优化等实践方向，并展示 Hugging Face 生态与 Arm 硬件结合推动边缘智能落地的思路，为开发者提供端侧部署参考。",
+  "highlights": [
+    "聚焦 Arm 架构设备上的边缘 AI 部署与推理优化",
+    "讨论模型压缩、量化等端侧轻量化技术路径",
+    "结合 Hugging Face 生态展示边缘智能落地实践",
+    "为开发者提供端侧 AI 应用的参考思路与挑战分析"
+  ],
+  "tags": [
+    "Edge AI",
+    "Arm",
+    "Model Compression",
+    "On-device Inference",
+    "Hugging Face"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容聚焦边缘 AI 与 Arm 端侧部署实践，对端侧模型优化有参考价值，但偏科普综述、技术深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

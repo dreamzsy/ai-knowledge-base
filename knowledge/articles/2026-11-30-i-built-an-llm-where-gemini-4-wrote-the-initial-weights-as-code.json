@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source": "rss",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "author": "hacker_news_best",
+  "published_at": "Mon, 30 Nov 2026 13:00:19 +0000",
+  "collected_at": "2026-11-30T20:41:08.012658+00:00",
+  "summary": "该项目展示了一种名为“权重即代码”的实验性思路：让 Gemini 4 以代码形式直接写出 LLM 的初始权重，而非通过传统训练获得。作者将模型参数表达为可读、可版本化的代码，从而绕开大规模训练流程，探索模型初始化、可解释性与可复现性的新路径。文章在 Hacker News 获得 424 分与 142 条评论，引发对“模型是否必须训练”以及代码化参数可行性的讨论。",
+  "highlights": [
+    "提出“权重即代码”概念，由 Gemini 4 直接生成模型初始权重代码",
+    "跳过传统梯度训练流程，探索模型初始化的替代路径",
+    "参数以可读、可版本控制的代码形式表达，提升可复现性与可解释性",
+    "在 Hacker News 引发关于训练必要性与可行性的广泛讨论"
+  ],
+  "tags": [
+    "LLM",
+    "Model Initialization",
+    "Code Generation",
+    "Interpretability",
+    "Reproducibility"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "思路新颖且具讨论价值，但目前更偏概念验证，实际效果与可扩展性尚待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

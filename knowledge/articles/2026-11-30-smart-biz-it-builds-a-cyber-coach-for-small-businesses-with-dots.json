@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "author": "openai_blog",
+  "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-11-30T20:41:33.682960+00:00",
+  "summary": "这是 OpenAI 官网发布的一则客户案例，介绍 Smart Biz iT 创始人 Shawn Thornton 如何借助名为 dots 的 AI 助手打造面向小企业的“网络安全教练”。dots 负责协调任务与后续跟进、主动发现问题，让小团队在服务客户的同时推进 SecuriNav 产品开发。案例展示了 AI 代理在中小企业 IT 与安全服务场景中的实际落地方式。",
+  "highlights": [
+    "Smart Biz iT 基于 OpenAI 能力构建面向小企业的网络安全教练服务",
+    "dots 承担任务编排与跟进，并主动识别潜在问题",
+    "小团队借助 AI 助手兼顾客户服务与 SecuriNav 产品研发",
+    "属于 OpenAI 官方企业客户案例，体现 AI 代理在中小企业场景的落地"
+  ],
+  "tags": [
+    "Agent",
+    "OpenAI",
+    "SMB",
+    "Cybersecurity",
+    "Workflow"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于营销性质的客户案例，缺少技术细节与可复用方案，但对 AI 代理在中小企业服务场景的落地有参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

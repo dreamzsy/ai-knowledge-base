@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-30-ml-modules-for-mere-mortals",
+  "title": "ML Modules for Mere Mortals",
+  "source": "rss",
+  "source_url": "https://thunderseethe.dev/posts/ml-modules-for-mere-mortals/intro/",
+  "author": "lobsters_ml",
+  "published_at": "Fri, 13 Nov 2026 05:33:56 -0600",
+  "collected_at": "2026-11-30T20:41:28.364099+00:00",
+  "summary": "该文章是面向普通开发者的 ML 模块入门讲解，用通俗方式介绍 ML 语言中模块系统的概念与用法，帮助读者理解模块如何组织代码、封装接口与实现抽象，降低学习 ML 家族语言模块机制的门槛。",
+  "highlights": [
+    "以通俗易懂的方式讲解 ML 语言模块系统",
+    "介绍模块在代码组织与抽象封装中的作用",
+    "面向不熟悉 ML 语言的普通开发者",
+    "配有社区讨论链接便于延伸阅读"
+  ],
+  "tags": [
+    "ML",
+    "Module System",
+    "Programming Languages",
+    "Tutorial"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "内容为编程语言模块系统的科普教程，对学习 ML 语言有参考价值，但与 AI 技术栈关联较弱。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

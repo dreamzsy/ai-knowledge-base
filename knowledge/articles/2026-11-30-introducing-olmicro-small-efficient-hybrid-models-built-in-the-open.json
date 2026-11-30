@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-30-introducing-olmicro-small-efficient-hybrid-models-built-in-the-open",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/olmicro",
+  "author": "huggingface_blog",
+  "published_at": "Mon, 30 Nov 2026 16:17:39 GMT",
+  "collected_at": "2026-11-30T20:41:37.286649+00:00",
+  "summary": "AllenAI 在 Hugging Face 博客发布 Olmicro，这是一系列小型高效混合模型，以开放方式构建。文章介绍其设计思路、混合架构特点与效率优势，强调小参数规模下仍具可用性能，并公开训练与构建过程，便于社区复现和改进。适合关注轻量模型、端侧部署与开放研究的开发者参考。",
+  "highlights": [
+    "发布 Olmicro 系列小型高效混合模型",
+    "采用开放构建方式，公开训练与设计细节",
+    "主打小体积与高效率，面向资源受限场景",
+    "由 AllenAI 出品并发布于 Hugging Face 博客"
+  ],
+  "tags": [
+    "Small Language Model",
+    "Hybrid Architecture",
+    "Open Research",
+    "Efficient Inference"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "小型高效且开放构建的模型对轻量部署与开放研究有实用价值，但缺乏具体基准数据支撑更高评分。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
