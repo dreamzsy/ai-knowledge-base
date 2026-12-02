@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "author": "huggingface_blog",
+  "published_at": "Tue, 01 Dec 2026 15:50:26 GMT",
+  "collected_at": "2026-12-02T05:15:52.674213+00:00",
+  "summary": "本文探讨了IBM Research的CUGA项目如何从VAKRA中学习，通过配置工程（Harness Engineering）来优化AI系统。VAKRA强调将系统行为通过配置而非代码硬编码，CUGA借鉴此理念，实现了更灵活的智能体编排。文章详细介绍了配置驱动的设计模式，包括模块化组件、动态行为调整和可扩展性，展示了如何通过配置管理复杂AI工作流，提升开发效率和系统适应性。",
+  "highlights": [
+    "VAKRA的配置驱动方法将系统行为从代码中解耦，CUGA借鉴后实现了更灵活的智能体编排。",
+    "通过配置工程，CUGA能够动态调整AI工作流，减少硬编码，提升可维护性和扩展性。",
+    "文章展示了模块化组件和配置模式如何支持复杂AI系统的快速迭代和实验。",
+    "配置管理成为AI系统开发的核心实践，有助于平衡灵活性与控制力。"
+  ],
+  "tags": [
+    "Configuration",
+    "Agent",
+    "Workflow",
+    "AI Engineering",
+    "Orchestration"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "文章提供了配置驱动AI系统设计的实用见解，对智能体开发有参考价值，但缺乏具体技术细节和量化结果。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

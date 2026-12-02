@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+  "author": "openai_blog",
+  "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+  "collected_at": "2026-12-02T05:15:43.864717+00:00",
+  "summary": "Netomi 推出 Agentic Digital Experience Studio，基于 OpenAI 前沿模型能力，为企业构建能随每位客户探索路径动态调整品牌数字世界的智能体化体验。该方案面向企业客户服务与数字交互场景，将传统静态网站升级为可感知、可响应的智能体网络入口，标志着企业级 Agentic Web 落地实践。",
+  "highlights": [
+    "Netomi 发布 Agentic Digital Experience Studio，定位企业级智能体数字体验平台",
+    "依托 OpenAI 前沿模型提供推理与生成能力",
+    "可根据每位客户的实时探索路径动态塑造品牌数字世界",
+    "体现从静态网页向 Agentic Web 的企业级演进方向"
+  ],
+  "tags": [
+    "Agent",
+    "Enterprise",
+    "Customer Experience",
+    "OpenAI",
+    "Agentic Web"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "展示了企业级 Agent 落地的新形态与 OpenAI 商业案例，但为厂商故事性内容，技术细节与可验证性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

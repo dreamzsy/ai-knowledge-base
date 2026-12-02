@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-fizzbuzz-at-the-frontier-humans-need-not-apply",
+  "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
+  "source": "rss",
+  "source_url": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 01 Dec 2026 17:44:11 -0600",
+  "collected_at": "2026-12-02T05:15:24.531514+00:00",
+  "summary": "文章以 FizzBuzz 这一经典编程题为切入点，探讨前沿 AI 模型在极简代码任务上的表现，并借此反思人类程序员在自动化浪潮中的角色。作者通过实验对比不同模型的解题过程，讨论 AI 生成代码的可靠性与局限，并延伸到“人类是否仍被需要”的行业议题，属于观点与实验结合的博客文章。",
+  "highlights": [
+    "以 FizzBuzz 为基准测试前沿 AI 模型的代码生成能力",
+    "对比模型输出与人类解法，讨论可靠性与边界",
+    "借题发挥探讨 AI 自动化对程序员岗位的冲击",
+    "属于个人博客观点文，非系统性基准评测"
+  ],
+  "tags": [
+    "LLM",
+    "CodeGeneration",
+    "Benchmark",
+    "AI",
+    "Programming"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "话题有趣但以观点讨论为主，缺乏系统性评测数据，参考价值中等。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

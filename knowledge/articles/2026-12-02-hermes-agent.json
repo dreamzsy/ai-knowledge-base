@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-hermes-agent",
+  "title": "NousResearch/hermes-agent",
+  "source": "github_trending",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "author": "NousResearch",
+  "published_at": "2025-07-22T22:22:28Z",
+  "collected_at": "2026-12-02T05:14:52.117261+00:00",
+  "summary": "NousResearch/hermes-agent 是 Nous Research 推出的开源智能体项目，主打“随你成长”的个性化 Agent 理念。项目基于 Hermes 系列模型能力，提供可扩展的 Agent 框架，支持工具调用与任务执行，面向开发者构建可持续演进的自主智能体应用。",
+  "highlights": [
+    "由知名开源模型团队 Nous Research 发布，与 Hermes 模型生态深度绑定",
+    "强调“随用户成长”的个性化与持续学习式 Agent 设计理念",
+    "提供可扩展的 Agent 框架，支持工具调用与自主任务执行",
+    "面向开发者开放，便于二次开发与集成到自有应用"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "OpenSource",
+    "ToolUse",
+    "Framework"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "出自知名模型团队、理念清晰且具生态潜力，但项目信息较少、成熟度与差异化尚待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 267569,
+    "language": "Python"
+  }
+}

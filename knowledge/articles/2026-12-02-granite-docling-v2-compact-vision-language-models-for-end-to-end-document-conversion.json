@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conversion",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "author": "huggingface_blog",
+  "published_at": "Mon, 30 Nov 2026 15:10:01 GMT",
+  "collected_at": "2026-12-02T05:15:57.357350+00:00",
+  "summary": "IBM 发布 Granite Docling V2，一组面向端到端文档转换的紧凑型视觉语言模型。模型将版面分析、表格识别、公式与文字提取整合进单一 VLM 流程，替代传统多模块 OCR 流水线，降低部署成本并提升复杂文档解析一致性，可直接输出结构化 Markdown 等格式，适合企业文档数字化与 RAG 数据预处理场景。",
+  "highlights": [
+    "以单一紧凑 VLM 完成版面分析、表格、公式与文本的端到端文档转换",
+    "替代传统多模型 OCR 流水线，降低显存占用与部署复杂度",
+    "输出结构化 Markdown，便于下游检索与 RAG 数据构建",
+    "基于 IBM Granite 开源体系，可本地化部署"
+  ],
+  "tags": [
+    "VLM",
+    "Document Parsing",
+    "OCR",
+    "RAG",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "端到端紧凑文档解析模型实用性强且开源可部署，但属工程优化型进展，创新幅度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-people-must-remain-in-control-of-the-future",
+  "title": "People must remain in control of the future",
+  "source": "rss",
+  "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "author": "openai_blog",
+  "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
+  "collected_at": "2026-12-02T05:15:45.390216+00:00",
+  "summary": "OpenAI 发布文章《People must remain in control of the future》，提出一套共享 AI 安全标准的起点框架，旨在随着 AI 能力提升，确保人类始终掌握控制权。内容属于治理与政策倡议，而非具体技术实现或模型发布，强调多方共同制定安全规范的必要性。",
+  "highlights": [
+    "OpenAI 提出共享 AI 安全标准的初步框架",
+    "核心主张是 AI 能力增强时人类须保持控制权",
+    "定位为政策与治理倡议，非技术产品或模型发布",
+    "呼吁多方协作共建安全规范"
+  ],
+  "tags": [
+    "AI Safety",
+    "Governance",
+    "Policy",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于重要机构的安全治理倡议，方向有价值但缺乏具体可执行技术细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

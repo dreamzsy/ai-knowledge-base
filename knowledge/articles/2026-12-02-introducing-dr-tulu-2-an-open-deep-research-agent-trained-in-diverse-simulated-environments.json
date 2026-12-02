@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "author": "huggingface_blog",
+  "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+  "collected_at": "2026-12-02T05:15:50.010268+00:00",
+  "summary": "DR Tulu 2 是 Allen AI 推出的开源深度研究智能体，通过在多样化的模拟环境中训练，提升了复杂研究任务中的信息检索、推理与规划能力。该模型基于 Tulu 系列，采用强化学习与模拟环境结合的方法，使智能体能够适应不同领域和任务结构。博客详细介绍了训练方法、环境设计及评估结果，展示了其在多跳问答和深度研究基准上的性能提升，并开源了模型与代码，为研究社区提供了可复现的深度研究智能体方案。",
+  "highlights": [
+    "在多样化模拟环境中训练，增强智能体对复杂研究任务的适应能力",
+    "结合强化学习与模拟环境，提升信息检索、推理与规划能力",
+    "在多跳问答和深度研究基准上取得性能提升",
+    "开源模型与代码，促进深度研究智能体的可复现研究"
+  ],
+  "tags": [
+    "Agent",
+    "Deep Research",
+    "Reinforcement Learning",
+    "Simulation",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "开源深度研究智能体在模拟环境训练上具有创新性，且提供可复现方案，对研究社区价值较高。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
