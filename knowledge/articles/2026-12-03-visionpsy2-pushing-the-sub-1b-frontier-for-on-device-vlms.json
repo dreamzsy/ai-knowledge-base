@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 03 Dec 2026 05:01:31 GMT",
+  "collected_at": "2026-12-03T09:39:35.710478+00:00",
+  "summary": "VisionPsy2 是面向端侧部署的亚 1B 参数视觉语言模型（VLM），目标是在手机、嵌入式等资源受限设备上实现多模态理解。该工作从模型架构、训练数据与蒸馏策略入手，在极小参数规模下尽量保留图文推理与视觉问答能力，并给出量化与推理优化方案，探索端侧 VLM 的性能边界。",
+  "highlights": [
+    "将 VLM 参数压到 1B 以下，面向手机与嵌入式端侧推理场景",
+    "通过蒸馏与数据配比在极小规模下保留图文理解与视觉问答能力",
+    "配套量化与推理优化，降低显存占用与延迟",
+    "在 Hugging Face 发布模型与博客，便于社区复现和端侧集成"
+  ],
+  "tags": [
+    "VLM",
+    "On-Device",
+    "Small Language Model",
+    "Model Compression",
+    "Multimodal"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "端侧亚 1B VLM 是实用方向且附带开源模型，但属工程优化型工作，方法创新度与通用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

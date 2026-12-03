@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-joint-statement-on-transition-to-post-quantum-cryptography",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "rss",
+  "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "author": "openai_blog",
+  "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
+  "collected_at": "2026-12-03T09:39:33.538428+00:00",
+  "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文联合发表声明，支持美国政府加快采用 NIST 后量子密码标准的呼吁。声明反映主流科技企业对量子计算威胁的共识，推动行业从现有公钥密码体系向后量子密码迁移，涉及基础设施、云服务与 AI 平台的长期安全布局。",
+  "highlights": [
+    "八大科技巨头联合背书 NIST 后量子密码标准",
+    "呼吁加快从传统公钥密码向后量子密码迁移",
+    "覆盖云服务、AI 平台与互联网基础设施厂商",
+    "体现量子计算威胁下的行业协同安全治理"
+  ],
+  "tags": [
+    "Post-Quantum Cryptography",
+    "Security",
+    "Standards",
+    "Infrastructure",
+    "Policy"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "行业联合声明具战略意义但偏政策倡议，短期技术落地细节有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

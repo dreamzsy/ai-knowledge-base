@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-03-alice-v0-6-0",
+  "title": "Alice v0.6.0",
+  "source": "rss",
+  "source_url": "https://www.alicecaml.org/blog/alice-v0-6-0/",
+  "author": "lobsters_ml",
+  "published_at": "Fri, 20 Nov 2026 10:44:09 -0600",
+  "collected_at": "2026-12-03T09:39:25.110985+00:00",
+  "summary": "Alice v0.6.0 是 OCaml 语言生态中 Alice 项目的新版本发布公告，该页面为 Lobste.rs 社区讨论的链接聚合，正文内容极少，仅包含跳转评论的链接，未提供具体功能变更、性能改进或破坏性变更等细节，因此难以评估其技术价值。",
+  "highlights": [
+    "Alice v0.6.0 版本发布公告",
+    "属于 OCaml 相关工具链/项目",
+    "页面内容以社区评论链接为主，缺少实质技术说明",
+    "需访问原文或评论页才能获取变更细节"
+  ],
+  "tags": [
+    "OCaml",
+    "Release",
+    "Toolchain",
+    "Community"
+  ],
+  "language": "zh",
+  "score": 0.25,
+  "score_reason": "仅有版本号与评论链接，缺乏可分析的技术内容，信息价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-the-demand-for-frontier-intelligence",
+  "title": "The demand for frontier intelligence",
+  "source": "rss",
+  "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "author": "openai_blog",
+  "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
+  "collected_at": "2026-12-03T09:39:28.432439+00:00",
+  "summary": "OpenAI 经济研究团队发布分析，考察企业对前沿推理模型的使用增长情况，以及不同岗位和模型能力下的使用差异。内容聚焦需求侧，揭示推理模型在商业场景中的渗透趋势与角色分布特征，属于 OpenAI 官方经济研究视角的行业观察，而非具体产品发布或技术论文。",
+  "highlights": [
+    "聚焦企业对前沿推理模型的商业使用需求增长",
+    "分析不同岗位角色对推理模型的使用差异",
+    "按模型能力维度拆解使用模式",
+    "由 OpenAI Economic Research 官方发布，具行业参考价值"
+  ],
+  "tags": [
+    "LLM",
+    "Reasoning",
+    "Enterprise",
+    "AI-Adoption",
+    "Economic-Research"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "提供官方视角的企业推理模型采用趋势洞察，但偏宏观观察，缺乏具体技术或数据细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

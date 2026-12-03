@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-an-introduction-to-probabilistic-programming-2021",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/1809.10756",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 30 Nov 2026 12:47:51 -0600",
+  "collected_at": "2026-12-03T09:39:16.344197+00:00",
+  "summary": "这是 arXiv 上的一篇概率编程入门综述（2021 年版），系统介绍了概率编程语言与推断方法。内容涵盖概率模型表达、贝叶斯推断、MCMC 与变分推断等核心算法，以及概率编程在建模与机器学习中的应用，适合作为该领域的基础性参考材料。",
+  "highlights": [
+    "系统梳理概率编程语言与概率模型的表达方式",
+    "覆盖 MCMC、变分推断等主流贝叶斯推断算法",
+    "面向入门读者，兼具理论框架与实践建模视角",
+    "作为 2021 年综述，是概率编程领域的经典参考"
+  ],
+  "tags": [
+    "Probabilistic Programming",
+    "Bayesian Inference",
+    "MCMC",
+    "Variational Inference",
+    "Survey"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容系统且具教学价值，但为综述性入门材料，时效性与新颖度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

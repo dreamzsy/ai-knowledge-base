@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-eva-bench-goes-multilingual-what-english-scores-don-apos-t-tell-you",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 02 Dec 2026 15:06:47 GMT",
+  "collected_at": "2026-12-03T09:39:39.559092+00:00",
+  "summary": "ServiceNow AI 团队将 EVA-Bench 扩展为多语言版本，用于评估语音 AI 智能体在不同语言下的表现。文章指出，仅凭英语基准分数会掩盖模型在非英语场景中的显著性能差异，多语言评测能揭示语言相关的失败模式与鲁棒性缺口，为语音 Agent 的跨语言部署提供更真实的评估依据。",
+  "highlights": [
+    "EVA-Bench 从英语单语扩展为多语言语音 Agent 评测基准",
+    "英语高分不能代表其他语种表现，跨语言性能差距明显",
+    "多语言评测可暴露语言相关的失败模式与鲁棒性问题",
+    "为语音 AI 智能体的全球化部署提供更可靠的评估参考"
+  ],
+  "tags": [
+    "Voice Agent",
+    "Benchmark",
+    "Multilingual",
+    "Evaluation",
+    "Speech"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "多语言语音 Agent 评测基准填补了英语中心评测的盲区，对跨语言部署有实用价值，但影响范围偏评估方法论层面。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

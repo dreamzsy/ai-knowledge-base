@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-to-chatgpt-and-dots",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "source": "rss",
+  "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "author": "openai_blog",
+  "published_at": "Wed, 02 Dec 2026 01:05:00 GMT",
+  "collected_at": "2026-12-03T09:39:31.977986+00:00",
+  "summary": "OpenAI 与 Salesforce 宣布扩大合作，通过更新后的插件把销售、营销和收入运营工作流接入 ChatGPT 与 dots。用户可在对话界面直接调用 Salesforce 的 CRM 数据与业务流程，减少系统切换，提升销售与营销团队效率。此举深化了 AI 助手与企业 SaaS 平台的集成，推动 Agent 化工作流落地。",
+  "highlights": [
+    "Salesforce 的销售、营销与收入运营工作流接入 ChatGPT 和 dots",
+    "通过更新版插件实现，用户可在对话中直接调用 CRM 数据与业务流程",
+    "减少跨系统切换，提升销售与营销团队日常操作效率",
+    "体现 AI 助手与企业 SaaS 深度集成、向 Agent 化工作流演进的趋势"
+  ],
+  "tags": [
+    "Agent",
+    "Enterprise",
+    "CRM",
+    "Integration",
+    "Workflow"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "头部 AI 与企业 SaaS 厂商的深度集成，对企业工作流自动化有实际推动价值，但属合作公告而非技术突破。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "author": "openai_blog",
+  "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
+  "collected_at": "2026-12-03T09:39:30.024819+00:00",
+  "summary": "OpenAI 商业客户案例：Leave a Nest 的 CIO George Yoshida 使用一款名为 dot 的 AI 设备，在研讨会前一天发现并纠正了过时的幻灯片内容，同时该设备还帮助他在 Slack 中处理 IT 请求，展示了 AI 硬件在企业日常办公与 IT 支持场景中的实际应用价值。",
+  "highlights": [
+    "CIO 借助 dot 设备在研讨会前发现过时幻灯片，体现 AI 辅助内容审查",
+    "dot 可接入 Slack 处理 IT 请求，扩展了 AI 硬件的企业协作场景",
+    "属于 OpenAI 商业客户故事，展示 AI 产品在企业中的落地方式",
+    "聚焦个人化 AI 助手在办公效率与信息准确性上的作用"
+  ],
+  "tags": [
+    "AI Hardware",
+    "Enterprise",
+    "Productivity",
+    "Slack",
+    "Customer Story"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于营销型客户案例，展示 AI 硬件在办公场景的实用价值，但技术深度与可复用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

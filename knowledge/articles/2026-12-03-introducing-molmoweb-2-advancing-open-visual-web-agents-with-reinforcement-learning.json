@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learning",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 02 Dec 2026 15:59:23 GMT",
+  "collected_at": "2026-12-03T09:39:37.803606+00:00",
+  "summary": "AllenAI 发布 MolmoWeb 2，基于强化学习推进开放视觉网页智能体。该工作聚焦让多模态模型直接在网页截图上理解并操作界面，通过 RL 训练提升任务完成率与泛化能力，并公开模型与数据以推动开放研究。相比前代，其在复杂网页导航、元素定位和长程任务上表现更稳健，为构建可复现的视觉 Web Agent 提供了新基线。",
+  "highlights": [
+    "采用强化学习训练视觉网页智能体，直接在网页截图上完成感知与操作",
+    "强调开放性，公开模型权重与训练数据以支持可复现研究",
+    "在复杂网页导航、元素定位和长程任务上较前代更稳健",
+    "为视觉 Web Agent 领域提供新的公开基线"
+  ],
+  "tags": [
+    "Agent",
+    "Multimodal",
+    "Reinforcement Learning",
+    "Web Automation",
+    "Vision-Language Model"
+  ],
+  "language": "zh",
+  "score": 0.82,
+  "score_reason": "开放权重与 RL 训练方法对视觉 Web Agent 研究有较高参考价值，但应用落地仍需验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
