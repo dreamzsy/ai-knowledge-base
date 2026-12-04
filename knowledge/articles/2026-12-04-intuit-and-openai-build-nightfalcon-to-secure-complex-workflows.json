@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/intuit",
+  "author": "openai_blog",
+  "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+  "collected_at": "2026-12-04T16:33:47.596843+00:00",
+  "summary": "Intuit 与 OpenAI 合作构建 NightFalcon，将 Intuit 的业务上下文与 OpenAI 的网络安全能力结合，用于自动化安全调查并指导修复，以保护复杂工作流。该方案面向企业级安全运营场景，通过 AI 自动化调查流程、缩短响应时间，并基于业务上下文给出修复建议，是 OpenAI 企业客户案例中安全领域的落地实践。",
+  "highlights": [
+    "Intuit 与 OpenAI 联合构建安全系统 NightFalcon",
+    "融合 Intuit 业务上下文与 OpenAI 网络安全能力",
+    "自动化安全调查流程并指导修复动作",
+    "面向复杂企业工作流的安全防护场景"
+  ],
+  "tags": [
+    "Security",
+    "Agent",
+    "Enterprise",
+    "Automation",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "展示了 LLM 在企业安全运营中自动化调查与修复的落地路径，但公开细节有限，可复用性偏案例层面。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-welcome-qwen-4-cutting-edge-intelligence-on-device",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-04T16:33:52.868999+00:00",
+  "summary": "Qwen 4 是阿里云推出的新一代大语言模型，主打在设备端（on-device）实现前沿智能。该模型通过架构优化和量化技术，在保持强大能力的同时大幅降低计算和内存需求，支持在手机、PC 等边缘设备上高效运行。博客详细介绍了模型的设计理念、性能基准和部署方案，展示了其在本地推理场景下的优势，为隐私敏感和低延迟应用提供了新选择。",
+  "highlights": [
+    "专为设备端优化，支持在手机、PC 等边缘设备上高效运行",
+    "通过架构创新和量化技术平衡性能与资源消耗",
+    "提供完整的本地部署方案，降低对云端的依赖",
+    "在多项基准测试中展现前沿智能水平"
+  ],
+  "tags": [
+    "LLM",
+    "On-Device",
+    "Edge AI",
+    "Quantization",
+    "Qwen"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "Qwen 4 推动大模型在边缘设备上的落地，兼具技术突破与实用价值，对隐私和低延迟场景意义重大。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

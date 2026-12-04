@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-rea",
+  "title": "morluto/rea",
+  "source": "github_trending",
+  "source_url": "https://github.com/morluto/rea",
+  "author": "morluto",
+  "published_at": "2026-04-14T00:51:32Z",
+  "collected_at": "2026-12-04T16:32:53.358569+00:00",
+  "summary": "morluto/rea 是一个面向逆向工程的开源 Agent 项目，目标是用智能体自动化完成从应用行为分析到原生二进制逆向的各类任务。项目将 Agent 编排与逆向工程工具链结合，让模型可自主规划并执行静态分析、动态行为观察与二进制拆解等步骤，降低人工逆向的门槛。当前仓库信息较少，主要价值在于提出“Agent 驱动逆向”的统一框架思路，适合安全研究与自动化分析场景参考。",
+  "highlights": [
+    "以 Agent 统一编排逆向流程，覆盖应用行为到原生二进制多个层次",
+    "强调自主规划与工具调用，减少人工逐步分析成本",
+    "面向安全研究、恶意样本分析与协议逆向等场景",
+    "仓库公开信息有限，成熟度与可用性仍需验证"
+  ],
+  "tags": [
+    "Agent",
+    "Reverse Engineering",
+    "Binary Analysis",
+    "Security",
+    "Automation"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "Agent 驱动逆向的思路有实用价值且方向新颖，但项目信息与工程成熟度有限，需进一步验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 489294,
+    "language": "TypeScript"
+  }
+}

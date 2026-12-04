@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "source": "rss",
+  "source_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "author": "hacker_news_best",
+  "published_at": "Wed, 02 Dec 2026 21:26:00 +0000",
+  "collected_at": "2026-12-04T16:33:31.139483+00:00",
+  "summary": "该内容为 WireGuard 邮件列表的一则讨论帖，标题涉及后量子 WireGuard、WireGuard v2 以及持续的 AI 发现等话题，在 Hacker News 上获得 990 分和 231 条评论，引发广泛关注。讨论核心围绕 WireGuard 协议的未来演进方向，包括引入后量子密码学以抵御量子计算威胁、v2 版本可能的设计变更，以及 AI 在协议分析或安全发现中的应用。",
+  "highlights": [
+    "讨论 WireGuard 引入后量子密码学（Post-Quantum）以应对量子计算威胁",
+    "涉及 WireGuard v2 的潜在协议演进与设计变更",
+    "提及 AI 在安全研究与协议发现中的持续应用",
+    "在 Hacker News 获 990 分、231 条评论，社区关注度高"
+  ],
+  "tags": [
+    "WireGuard",
+    "Post-Quantum",
+    "VPN",
+    "Security",
+    "Networking"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "涉及主流 VPN 协议的后量子演进与 v2 规划，技术前瞻性强且社区反响热烈，但内容为邮件列表讨论，落地细节有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-04-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/pillsbury",
+  "author": "openai_blog",
+  "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "collected_at": "2026-12-04T16:33:49.263853+00:00",
+  "summary": "OpenAI 发布 Pillsbury 律所客户案例：首席 AI 官 Oz Benamram 介绍如何用 AI 让律师调用律所既往工作成果（集体法律知识），同时把法律判断权保留在律师手中。案例聚焦知识检索与专业判断的人机分工，属于企业级 AI 落地实践，而非模型或技术细节披露。",
+  "highlights": [
+    "展示律所如何用 AI 检索和复用既往案件与文书积累的集体知识",
+    "强调 AI 辅助而非替代，最终法律判断仍由律师负责",
+    "由首席 AI 官视角阐述企业内 AI 落地路径与治理思路",
+    "属于 OpenAI 商业客户案例，偏应用叙事，缺少技术实现细节"
+  ],
+  "tags": [
+    "Enterprise AI",
+    "Knowledge Retrieval",
+    "Legal Tech",
+    "Human-in-the-loop"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "提供了专业服务领域 AI 知识复用的落地视角，但为营销型案例，技术深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

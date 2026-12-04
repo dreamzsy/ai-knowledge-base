@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-i-quit-big-tech-to-build-with-ai",
+  "title": "I quit big tech to build with AI",
+  "source": "rss",
+  "source_url": "https://drawsolve.com/blog/building-with-ai",
+  "author": "hacker_news_best",
+  "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
+  "collected_at": "2026-12-04T16:33:27.855199+00:00",
+  "summary": "一位拥有23年硬件经验的工程师离开大厂，独自用LLM编码代理构建第一性原理工程物理引擎。LLM负责生成符号残差方程，确定性求解器处理数学计算。在1000+会话、30万行代码后，他发现新版前沿模型使原有89步无状态流水线大部分过时，于是重构为15步并删除约10万行代码，引擎反而更强。他分享了防止架构漂移、求解器与LLM边界等经验。",
+  "highlights": [
+    "LLM仅用于生成符号方程，数学求解交给独立确定性求解器，实现职责分离",
+    "新版前沿模型使5个月89步流水线过时，重构为15步并删除10万行代码",
+    "在1000+代理会话中防止架构漂移的实践经验",
+    "测试套件规模约为产品的75%，强调测试驱动开发"
+  ],
+  "tags": [
+    "LLM",
+    "Agent",
+    "CodeGeneration",
+    "PhysicsEngine",
+    "SoftwareArchitecture"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "真实案例展示了LLM编码代理在复杂工程中的实际效果与架构演进，对AI辅助开发有重要参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2026-12-04T16:32:56.563550+00:00",
+  "summary": "mattpocock/skills 是知名 TypeScript 教育者 Matt Pocock 公开的个人 .agents 目录技能集合，面向真实工程场景，提供可直接复用的 AI Agent 技能定义与提示词配置。项目强调实用主义，覆盖代码审查、重构、测试编写等日常开发任务，帮助开发者把 Claude Code 等编码代理嵌入实际工作流，而非停留在演示层面。",
+  "highlights": [
+    "来自作者真实 .agents 目录，经过日常开发实践检验",
+    "聚焦真实工程任务而非玩具示例，实用性强",
+    "可直接复用于 Claude Code 等编码代理的技能配置",
+    "由知名 TypeScript 社区作者维护，参考价值高"
+  ],
+  "tags": [
+    "Agent",
+    "Coding",
+    "Prompt Engineering",
+    "Workflow",
+    "Developer Tools"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供来自一线开发者的真实 Agent 技能配置，实用且可复用，但规模较小、体系化程度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 339227,
+    "language": "Shell"
+  }
+}

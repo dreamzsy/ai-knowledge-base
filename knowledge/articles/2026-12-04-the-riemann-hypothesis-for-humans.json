@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-04-the-riemann-hypothesis-for-humans",
+  "title": "The Riemann Hypothesis for humans",
+  "source": "rss",
+  "source_url": "https://arxiv.org/html/2612.03144v1",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 03 Dec 2026 13:45:25 -0600",
+  "collected_at": "2026-12-04T16:33:32.579540+00:00",
+  "summary": "该内容指向 arXiv 上一篇题为《The Riemann Hypothesis for humans》的文章，并附有 Lobsters 社区讨论链接。文章旨在以面向普通读者的方式讲解黎曼猜想这一数学难题，可能涵盖其历史背景、核心表述、与素数分布的关系及研究意义。由于原始描述仅含评论链接，未提供具体技术细节，内容更偏向数学科普而非 AI 技术。",
+  "highlights": [
+    "面向非专业读者讲解黎曼猜想",
+    "涉及素数分布与解析数论核心问题",
+    "附带 Lobsters 社区讨论入口",
+    "属于数学科普内容，与 AI 技术关联较弱"
+  ],
+  "tags": [
+    "Mathematics",
+    "NumberTheory",
+    "ScienceCommunication",
+    "RiemannHypothesis"
+  ],
+  "language": "zh",
+  "score": 0.25,
+  "score_reason": "内容为数学科普，与 AI 技术知识库主题关联度低，参考价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

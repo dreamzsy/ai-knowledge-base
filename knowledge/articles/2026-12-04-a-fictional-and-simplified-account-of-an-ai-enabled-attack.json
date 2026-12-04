@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-a-fictional-and-simplified-account-of-an-ai-enabled-attack",
+  "title": "A fictional, and simplified, account of an AI-enabled attack",
+  "source": "rss",
+  "source_url": "https://ai-killchain.airwars.org",
+  "author": "hacker_news_best",
+  "published_at": "Thu, 03 Dec 2026 08:18:38 +0000",
+  "collected_at": "2026-12-04T16:33:29.649252+00:00",
+  "summary": "该文以虚构但简化的方式，讲述了一次由 AI 驱动的攻击过程，并借助 kill chain 框架展示从侦察、武器化到执行与影响评估的完整链路。文章由 Airwars 发布，在 Hacker News 上获得 543 分和 444 条评论，引发关于 AI 安全、攻击面与防御策略的广泛讨论。内容偏概念演示与风险叙事，而非真实事件复盘。",
+  "highlights": [
+    "用 kill chain 框架拆解 AI 赋能攻击的各阶段，便于理解攻击面",
+    "以虚构简化案例降低理解门槛，适合安全科普与风险沟通",
+    "在 Hacker News 引发高热度讨论，反映社区对 AI 攻防的关注",
+    "强调 AI 在侦察、自动化与社会工程等环节的放大效应"
+  ],
+  "tags": [
+    "AI Security",
+    "Kill Chain",
+    "Threat Modeling",
+    "Cyber Attack",
+    "Risk Analysis"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "以清晰框架呈现 AI 攻击链路，具科普与风险沟通价值，但为虚构简化案例，缺少可直接复用的技术细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
