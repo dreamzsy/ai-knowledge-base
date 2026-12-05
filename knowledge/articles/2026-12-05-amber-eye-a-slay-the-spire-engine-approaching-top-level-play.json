@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-05-amber-eye-a-slay-the-spire-engine-approaching-top-level-play",
+  "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "source": "rss",
+  "source_url": "https://8e9f.github.io/amber_eye/",
+  "author": "lobsters_ai",
+  "published_at": "Wed, 02 Dec 2026 12:31:50 -0600",
+  "collected_at": "2026-12-05T16:43:17.540232+00:00",
+  "summary": "Amber Eye 是一个针对卡牌构筑游戏《杀戮尖塔》的 AI 引擎，目标是达到顶级玩家水平。项目通过模拟游戏环境并结合搜索与策略决策，在复杂卡牌组合与随机性下实现高水平对局表现，展示了 AI 在策略类游戏中的推理与规划能力。",
+  "highlights": [
+    "面向《杀戮尖塔》的专用 AI 引擎，目标接近顶级人类玩家水平",
+    "需处理卡牌构筑、随机事件与长程策略规划等复杂决策",
+    "体现搜索与规划算法在策略游戏中的应用",
+    "提供项目主页与社区讨论，便于复现与交流"
+  ],
+  "tags": [
+    "Game AI",
+    "Planning",
+    "Search",
+    "Strategy",
+    "Reinforcement Learning"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "在复杂策略游戏中实现接近顶级水平的 AI 决策，具有较强技术参考价值，但应用范围偏垂直。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

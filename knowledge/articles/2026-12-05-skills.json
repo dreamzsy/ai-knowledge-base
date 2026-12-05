@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-05-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2026-12-05T16:42:35.930380+00:00",
+  "summary": "mattpocock/skills 是 TypeScript 专家 Matt Pocock 公开的个人 .agents 目录中的技能集合，面向真实工程场景。项目以可复用的 Agent 技能（skills）形式组织，供开发者直接接入自己的 AI 编码代理工作流，强调实用而非演示性质。内容源自作者日常开发实践，体现当前 AI 编程代理技能化、模块化的趋势，适合希望提升代理工程能力的开发者参考借鉴。",
+  "highlights": [
+    "由知名 TypeScript 教育者 Matt Pocock 开源，源自其真实 .agents 工作目录",
+    "以模块化 skills 形式组织，可直接复用于 AI 编码代理工作流",
+    "强调面向真实工程实践，而非演示性示例",
+    "反映 AI 编程代理技能化、可配置化的行业趋势"
+  ],
+  "tags": [
+    "Agent",
+    "Coding",
+    "Workflow",
+    "TypeScript",
+    "Prompt Engineering"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "来自一线开发者的真实代理技能实践，实用性强但规模与生态影响尚待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 340202,
+    "language": "Shell"
+  }
+}

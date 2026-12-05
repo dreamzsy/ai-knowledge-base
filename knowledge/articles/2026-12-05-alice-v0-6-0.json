@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-05-alice-v0-6-0",
+  "title": "Alice v0.6.0",
+  "source": "rss",
+  "source_url": "https://www.alicecaml.org/blog/alice-v0-6-0/",
+  "author": "lobsters_ml",
+  "published_at": "Fri, 20 Nov 2026 10:44:09 -0600",
+  "collected_at": "2026-12-05T16:43:24.530739+00:00",
+  "summary": "Alice v0.6.0 是 OCaml 生态中 Alice 项目的版本更新公告，该博客文章介绍了新版本内容，并在 Lobste.rs 上引发讨论。Alice 是 OCaml 的轻量级 Web 框架与工具集，本次更新涉及框架功能改进与维护。由于原文描述仅包含评论链接，具体变更细节需查阅博客正文。",
+  "highlights": [
+    "Alice 是 OCaml 语言生态中的 Web 框架/工具集",
+    "v0.6.0 为版本迭代更新，聚焦框架功能与维护",
+    "发布信息在 Lobste.rs 社区引发技术讨论",
+    "面向 OCaml 开发者，属于小众语言生态的工程实践"
+  ],
+  "tags": [
+    "OCaml",
+    "Web Framework",
+    "Release",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.35,
+  "score_reason": "属于小众语言生态的常规版本发布，受众有限且缺乏突破性技术信息。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

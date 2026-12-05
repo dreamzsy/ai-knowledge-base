@@ -1,0 +1,182 @@
+[
+  {
+    "source": "rss",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 965 # Comments: 646",
+    "published_at": "Fri, 04 Dec 2026 16:00:11 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 609 # Comments: 343",
+    "published_at": "Fri, 04 Dec 2026 13:35:38 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 645 # Comments: 435",
+    "published_at": "Fri, 04 Dec 2026 07:24:44 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "author": "hacker_news_best",
+    "summary_raw": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 857 # Comments: 474",
+    "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The Riemann Hypothesis for humans",
+    "url": "https://arxiv.org/html/2612.03144v1",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 03 Dec 2026 13:45:25 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 03 Dec 2026 13:21:28 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 02 Dec 2026 12:31:50 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 30 Nov 2026 12:47:51 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Alice v0.6.0",
+    "url": "https://www.alicecaml.org/blog/alice-v0-6-0/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/18c0lq/alice_v0_6_0\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 20 Nov 2026 10:44:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "ML Modules for Mere Mortals",
+    "url": "https://thunderseethe.dev/posts/ml-modules-for-mere-mortals/intro/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/mgiv0i/ml_modules_for_mere_mortals\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 13 Nov 2026 05:33:56 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "author": "openai_blog",
+    "summary_raw": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "author": "openai_blog",
+    "summary_raw": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "author": "openai_blog",
+    "summary_raw": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "author": "openai_blog",
+    "summary_raw": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 03 Dec 2026 05:01:31 GMT",
+    "extra": {}
+  }
+]

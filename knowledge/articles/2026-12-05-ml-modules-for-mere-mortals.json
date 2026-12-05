@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-05-ml-modules-for-mere-mortals",
+  "title": "ML Modules for Mere Mortals",
+  "source": "rss",
+  "source_url": "https://thunderseethe.dev/posts/ml-modules-for-mere-mortals/intro/",
+  "author": "lobsters_ml",
+  "published_at": "Fri, 13 Nov 2026 05:33:56 -0600",
+  "collected_at": "2026-12-05T16:43:25.893000+00:00",
+  "summary": "该文章是面向普通开发者的 ML 模块入门讲解，介绍 ML 语言家族（OCaml、Standard ML 等）中模块系统的核心概念，如签名、结构体与函子，帮助不熟悉该语言的读者理解模块化编程思想。",
+  "highlights": [
+    "以通俗方式讲解 ML 语言模块系统的基本概念",
+    "介绍签名、结构体与函子等核心机制",
+    "面向无 ML 背景的开发者，降低学习门槛",
+    "讨论模块化编程对代码组织与抽象的价值"
+  ],
+  "tags": [
+    "ML",
+    "Module System",
+    "Functional Programming",
+    "OCaml",
+    "Tutorial"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "内容偏教学科普，对函数式编程学习者有价值，但受众较窄且非前沿技术。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-05-autogpt",
+  "title": "Significant-Gravitas/AutoGPT",
+  "source": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "author": "Significant-Gravitas",
+  "published_at": "2023-03-16T09:21:07Z",
+  "collected_at": "2026-12-05T16:42:56.240803+00:00",
+  "summary": "AutoGPT 是一个开源 AI 智能体平台，提供研究、内容、销售和运营等领域的 AI 专家团队。用户可使用托管平台，也可自托管并接入自有模型。该项目旨在让 AI 自主执行复杂任务，降低自动化门槛，是智能体领域的重要参考实现。",
+  "highlights": [
+    "提供多领域 AI 专家团队，覆盖研究、内容、销售和运营",
+    "支持托管平台与自托管两种部署方式，灵活适配不同需求",
+    "可接入自有模型访问，便于定制和隐私控制",
+    "作为知名开源项目，持续推动 AI 智能体技术发展"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Automation",
+    "OpenSource",
+    "AI"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "项目知名度高、功能实用且部署灵活，对智能体应用落地有较强参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 188289,
+    "language": "Python"
+  }
+}

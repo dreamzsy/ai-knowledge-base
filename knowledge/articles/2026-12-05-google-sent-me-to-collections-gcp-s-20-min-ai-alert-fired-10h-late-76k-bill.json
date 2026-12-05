@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-05-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k-bill",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "rss",
+  "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "author": "hacker_news_best",
+  "published_at": "Fri, 04 Dec 2026 13:35:38 +0000",
+  "collected_at": "2026-12-05T16:43:07.984472+00:00",
+  "summary": "一名用户因 Google Cloud Vertex AI 的 20 分钟告警延迟 10 小时触发，产生 7.6 万美元账单并被催收。事件在 Hacker News 引发 609 分、343 条评论的热议，暴露了云厂商计费告警机制与客户保护措施的严重缺陷。",
+  "highlights": [
+    "GCP Vertex AI 的 20 分钟预算告警实际延迟约 10 小时才触发，导致费用失控累积至 7.6 万美元",
+    "用户因未及时收到告警而被 Google 移交催收，凸显云计费保护机制的失效",
+    "Hacker News 上引发 609 分、343 条评论的广泛讨论，反映社区对云成本风险的普遍担忧",
+    "事件暴露了云厂商在异常消费检测、告警及时性和客户沟通方面的系统性不足"
+  ],
+  "tags": [
+    "Cloud",
+    "GCP",
+    "Billing",
+    "Alerting",
+    "Incident"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "事件揭示了云计费告警延迟的严重风险，对使用 GCP 的团队具有直接警示价值，但属于个案而非技术突破。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
