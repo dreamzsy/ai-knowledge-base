@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-06-agency-agents",
+  "title": "msitarzewski/agency-agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/msitarzewski/agency-agents",
+  "author": "msitarzewski",
+  "published_at": "2025-10-13T12:12:29Z",
+  "collected_at": "2026-12-06T16:43:41.166935+00:00",
+  "summary": "该项目提供了一套完整的AI代理集合，覆盖前端开发、社区运营、创意注入和现实检查等多种角色。每个代理都具备独特的个性、工作流程和经过验证的交付物，旨在模拟一个完整的AI机构，让用户能够便捷地调用不同领域的专家代理来完成多样化任务。",
+  "highlights": [
+    "提供多种专业化的AI代理角色，如前端专家和社区运营",
+    "每个代理拥有独特的个性、工作流程和交付物",
+    "旨在模拟完整AI机构，一站式满足不同任务需求",
+    "强调代理的实用性和经过验证的成果"
+  ],
+  "tags": [
+    "AI Agents",
+    "Multi-Agent",
+    "Role-Playing",
+    "Automation",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "项目概念新颖，覆盖多角色代理，实用性强，但具体实现和效果需进一步验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 173365,
+    "language": "Shell"
+  }
+}

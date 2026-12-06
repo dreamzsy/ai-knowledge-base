@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-06-donkey-sentences-and-ml-modules",
+  "title": "Donkey Sentences and ML Modules",
+  "source": "rss",
+  "source_url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+  "collected_at": "2026-12-06T16:43:59.143923+00:00",
+  "summary": "该文章基于Christine的观察，结合1ML入门文章，探讨形式语义学中的驴子句（donkey sentences）与ML模块系统之间的类比关系。作者指出两者在变量绑定和量词辖域处理上存在相似结构，可能为模块系统的类型理论提供语言学视角的启发。内容偏理论，适合对编程语言语义和类型系统感兴趣的读者。",
+  "highlights": [
+    "将形式语义学中的驴子句现象与ML模块系统的类型理论进行类比",
+    "基于1ML模块系统的入门介绍展开，强调变量绑定和量词辖域的相似性",
+    "为模块系统的设计提供语言学视角的启发，属于跨学科理论观察",
+    "内容偏学术理论，适合编程语言语义和类型系统研究者"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Type Theory",
+    "Formal Semantics",
+    "ML Modules"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "跨学科理论观察有启发性，但受众窄且偏学术，实用价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

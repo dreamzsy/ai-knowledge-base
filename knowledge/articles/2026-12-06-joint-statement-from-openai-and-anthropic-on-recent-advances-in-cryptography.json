@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-06-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "rss",
+  "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "author": "openai_blog",
+  "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+  "collected_at": "2026-12-06T16:44:03.664781+00:00",
+  "summary": "OpenAI 与 Anthropic 发布联合声明，指出当前互联网部分加密技术存在弱点，并呼吁加快采用 NIST 后量子密码标准。声明强调 NIST 后量子标准不受上述弱点影响，两家公司支持加速迁移。该声明聚焦密码学安全与 AI 行业协同，未涉及具体模型或产品发布。",
+  "highlights": [
+    "OpenAI 与 Anthropic 罕见发布联合声明",
+    "指出部分在线加密技术存在弱点",
+    "呼吁加速采用 NIST 后量子密码标准",
+    "强调 NIST 后量子标准不受影响"
+  ],
+  "tags": [
+    "Cryptography",
+    "Post-Quantum",
+    "Security",
+    "NIST",
+    "AI Safety"
+  ],
+  "language": "zh",
+  "score": 0.65,
+  "score_reason": "涉及 AI 头部公司联合推动后量子密码迁移，具行业安全风向意义，但内容偏声明性、技术细节有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

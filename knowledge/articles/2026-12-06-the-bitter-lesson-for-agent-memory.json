@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-06-the-bitter-lesson-for-agent-memory",
+  "title": "The bitter lesson for agent memory",
+  "source": "rss",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "author": "hacker_news_best",
+  "published_at": "Sun, 06 Dec 2026 00:06:28 +0000",
+  "collected_at": "2026-12-06T16:43:47.364561+00:00",
+  "summary": "文章借用 Sutton 的「苦涩教训」讨论 AI Agent 记忆机制：与其手工设计复杂的记忆结构与检索规则，不如依赖可扩展的通用学习与更大模型容量，让记忆能力随算力增长自然涌现。作者批评当前 Agent 记忆方案过度工程化，主张以端到端学习和规模化替代人工启发式，引发 HN 上关于记忆架构与工程实用性的讨论。",
+  "highlights": [
+    "以「苦涩教训」类比 Agent 记忆设计，反对过度手工工程化",
+    "主张规模化通用学习优于人工设计的记忆结构与检索规则",
+    "讨论现有记忆方案（摘要、向量检索、结构化存储）的局限",
+    "HN 上 453 分、143 条评论，反映社区对 Agent 记忆路线的分歧"
+  ],
+  "tags": [
+    "Agent",
+    "Memory",
+    "LLM",
+    "Scaling",
+    "RAG"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "观点鲜明且具争议性，为 Agent 记忆设计提供反直觉的规模化视角，但偏理念探讨、缺少实证细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

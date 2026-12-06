@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-06-welcome-qwen-4-cutting-edge-intelligence-on-device",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-06T16:44:11.915278+00:00",
+  "summary": "该博客宣布发布 Qwen 4，主打在设备端（on-device）运行的前沿智能能力，强调将高性能模型压缩到本地设备执行，兼顾隐私、低延迟与离线可用性。内容属于模型发布公告，未提供具体参数规模、基准测试或部署细节，因此实际能力与适用范围仍需结合后续技术文档验证。",
+  "highlights": [
+    "Qwen 4 定位为可在设备端直接运行的前沿智能模型",
+    "强调本地推理带来的隐私保护、低延迟与离线可用",
+    "属于官方模型发布公告，技术细节披露有限",
+    "对端侧 AI 与轻量化部署方向具有参考价值"
+  ],
+  "tags": [
+    "LLM",
+    "On-Device",
+    "Edge AI",
+    "Model Release"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "端侧前沿模型发布具有较高关注度与实用潜力，但缺乏具体技术细节和基准数据，价值需后续验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

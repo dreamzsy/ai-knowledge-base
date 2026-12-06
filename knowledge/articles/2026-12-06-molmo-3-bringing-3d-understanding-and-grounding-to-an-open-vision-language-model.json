@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-06-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-vision-language-model",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmo3",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 03 Dec 2026 15:55:32 GMT",
+  "collected_at": "2026-12-06T16:44:13.737205+00:00",
+  "summary": "AllenAI 发布 Molmo 3，在开源视觉语言模型（VLM）中引入 3D 理解与 grounding 能力。该模型不仅能识别图像中的物体，还能在三维空间中定位、推理物体位置与关系，并支持指向式交互。Molmo 3 延续 Molmo 系列的开源路线，公开模型权重与训练细节，为机器人、具身智能、空间推理等场景提供可复现的 3D 视觉语言基础模型，推动开源多模态模型从 2D 感知向 3D 空间理解演进。",
+  "highlights": [
+    "在开源 VLM 中首次系统性地引入 3D 理解与空间 grounding 能力",
+    "支持对图像中物体的三维定位与空间关系推理，可用于具身智能与机器人场景",
+    "延续 Molmo 系列开源策略，公开模型权重与训练方法，便于复现与二次开发",
+    "由 AllenAI 发布，具备较强的学术与工程参考价值"
+  ],
+  "tags": [
+    "VLM",
+    "3D Understanding",
+    "Grounding",
+    "Open Source",
+    "Embodied AI"
+  ],
+  "language": "zh",
+  "score": 0.82,
+  "score_reason": "将 3D 空间理解与 grounding 引入开源 VLM，方向前沿且开放权重，对具身智能研究有较高实用价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
