@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-the-riemann-hypothesis-for-humans",
+  "title": "The Riemann Hypothesis for humans",
+  "source": "rss",
+  "source_url": "https://arxiv.org/html/2612.03144v1",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 03 Dec 2026 13:45:25 -0600",
+  "collected_at": "2026-12-07T21:13:15.918180+00:00",
+  "summary": "该内容指向一篇题为《The Riemann Hypothesis for humans》的 arXiv 文章，旨在以面向普通读者的方式讲解黎曼猜想这一数学难题。条目本身仅包含标题、链接和 Lobste.rs 评论页，未提供正文细节，因此分析主要基于标题所暗示的科普定位：降低理解门槛、面向非专业读者解释猜想背景与意义。",
+  "highlights": [
+    "以通俗化方式讲解黎曼猜想，降低数学门槛",
+    "发布在 arXiv，属于预印本形式的数学科普/阐释",
+    "附带 Lobste.rs 社区讨论链接，便于查看读者反馈",
+    "原始描述信息极少，缺乏具体方法与结论细节"
+  ],
+  "tags": [
+    "Mathematics",
+    "Riemann Hypothesis",
+    "Science Communication",
+    "arXiv"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "选题有科普价值且社区有讨论，但提供的信息仅为标题与链接，缺乏实质内容支撑更高评分。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

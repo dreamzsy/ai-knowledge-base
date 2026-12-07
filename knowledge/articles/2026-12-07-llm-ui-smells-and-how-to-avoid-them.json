@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-07-llm-ui-smells-and-how-to-avoid-them",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "rss",
+  "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "author": "hacker_news_best",
+  "published_at": "Sun, 06 Dec 2026 13:36:11 +0000",
+  "collected_at": "2026-12-07T21:13:10.676105+00:00",
+  "summary": "该 Gist 文章总结了 LLM 应用界面中常见的设计与交互反模式（UI smells），例如流式输出抖动、无意义的加载动画、过度暴露 token 与参数、错误提示含糊等，并给出对应的改进建议。文章在 Hacker News 获得 1075 分与 346 条评论，说明 LLM 产品体验设计已成为开发者社区高度关注的实践话题，对构建聊天、Agent 与 RAG 类前端具有直接参考价值。",
+  "highlights": [
+    "系统梳理 LLM 界面常见反模式，如流式渲染抖动、加载状态缺失、错误信息不可操作",
+    "强调面向不确定输出的交互设计：可中断生成、重试、引用溯源与置信度提示",
+    "讨论避免过度暴露模型参数与 token 细节，聚焦用户任务而非技术内部状态",
+    "HN 高热度讨论反映 LLM 产品化中 UX 设计正成为与模型能力同等重要的环节"
+  ],
+  "tags": [
+    "LLM",
+    "UX",
+    "ProductDesign",
+    "Frontend",
+    "BestPractices"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "面向 LLM 应用落地的实用 UX 反模式清单，社区验证度高，但偏经验总结而非系统性研究。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

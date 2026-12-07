@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-donkey-sentences-and-ml-modules",
+  "title": "Donkey Sentences and ML Modules",
+  "source": "rss",
+  "source_url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+  "collected_at": "2026-12-07T21:13:23.111486+00:00",
+  "summary": "该文章基于1ML介绍，探讨了语言学中的驴子句（donkey sentences）与ML模块系统之间的有趣类比。作者Christine观察到，驴子句中的回指现象与ML模块中的类型抽象和路径依赖有相似之处，揭示了编程语言理论中模块系统与自然语言语义的深层联系。文章适合对类型系统和形式语义学感兴趣的读者。",
+  "highlights": [
+    "将自然语言中的驴子句回指现象与ML模块系统的类型抽象进行类比",
+    "基于1ML（一种统一的模块系统理论）展开分析",
+    "揭示了模块系统中路径依赖类型与驴子句语义的相似性",
+    "为编程语言理论提供了跨学科视角"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Type Systems",
+    "ML Modules",
+    "Formal Semantics"
+  ],
+  "language": "zh",
+  "score": 0.65,
+  "score_reason": "文章提供了有趣的跨学科观察，但主题较为小众，对模块系统或形式语义学不熟悉的读者价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

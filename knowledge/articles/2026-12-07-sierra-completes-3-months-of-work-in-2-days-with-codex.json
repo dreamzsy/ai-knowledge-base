@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "author": "openai_blog",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-07T21:13:31.151755+00:00",
+  "summary": "Sierra 公司利用 OpenAI Codex 构建并扩展内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。通过 Codex，Sierra 在两天内完成了原本需要三个月的工作量，显著提升了内部效率。该案例展示了 Codex 在企业内部工具开发中的实际应用价值。",
+  "highlights": [
+    "Sierra 使用 Codex 将三个月的工作量压缩至两天完成",
+    "内部 AI 平台支持员工查找答案、准备会议和交付代码",
+    "Codex 助力 Sierra 构建并扩展内部 AI 平台",
+    "案例展示了 Codex 在企业效率提升方面的实际效果"
+  ],
+  "tags": [
+    "Codex",
+    "AI Platform",
+    "Enterprise",
+    "Productivity"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "案例展示了 Codex 在企业内部工具开发中的显著效率提升，具有参考价值但缺乏技术细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-07-how-we-measure-alignment",
+  "title": "How we measure alignment",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-we-measure-alignment",
+  "author": "openai_blog",
+  "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+  "collected_at": "2026-12-07T21:13:33.033582+00:00",
+  "summary": "OpenAI 发布文章介绍其对齐测量方法，涵盖三类手段：静态评估、训练与部署期间的监控、对抗性审计。文章说明每种方法能揭示哪些对齐问题，以及在覆盖范围、真实性和可扩展性上的局限，强调需组合使用多种手段才能较全面评估模型行为与意图的一致性。",
+  "highlights": [
+    "提出静态评估、训练/部署监控、对抗性审计三层对齐测量框架",
+    "分别说明各方法可发现的对齐风险类型与信息价值",
+    "明确指出每种方法的盲区和失效场景",
+    "强调多方法互补而非单一指标判断对齐程度"
+  ],
+  "tags": [
+    "Alignment",
+    "Evaluation",
+    "Safety",
+    "Monitoring",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "系统梳理对齐评估方法论并坦承局限，对安全评测实践有参考价值，但偏概念性、缺少具体指标细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

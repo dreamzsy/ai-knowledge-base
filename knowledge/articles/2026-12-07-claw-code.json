@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-07-claw-code",
+  "title": "ultraworkers/claw-code",
+  "source": "github_trending",
+  "source_url": "https://github.com/ultraworkers/claw-code",
+  "author": "ultraworkers",
+  "published_at": "2026-03-31T08:58:08Z",
+  "collected_at": "2026-12-07T21:12:54.924162+00:00",
+  "summary": "ultraworkers/claw-code 是一个用 Rust 构建、由 AI 代理全程管理的博物馆展品项目，基于 Gajae-Code / LazyCodex 工具链开发与维护，宣称无任何人工干预。项目展示了代理自主完成代码编写、迭代与运维的完整闭环，是探索全自动软件工程与自主 Agent 协作的实践样例，对研究 Agent 驱动开发流程具有参考价值。",
+  "highlights": [
+    "用 Rust 实现，由 AI 代理自主开发与维护，无人工介入",
+    "基于 Gajae-Code / LazyCodex 代理工具链构建",
+    "以博物馆展品形式呈现，兼具演示与实验性质",
+    "可作为全自动软件工程与自主 Agent 闭环的参考案例"
+  ],
+  "tags": [
+    "Agent",
+    "Rust",
+    "Autonomous Coding",
+    "Multi-Agent",
+    "Software Engineering"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "展示了代理全自动开发运维的完整闭环，具实验与演示价值，但实际工程深度与可复用性有待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 194637,
+    "language": "Rust"
+  }
+}

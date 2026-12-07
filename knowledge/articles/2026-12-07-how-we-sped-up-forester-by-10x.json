@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-how-we-sped-up-forester-by-10x",
+  "title": "How we sped up Forester by 10x",
+  "source": "rss",
+  "source_url": "https://www.forester-notes.org/K9UX/",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+  "collected_at": "2026-12-07T21:13:21.207070+00:00",
+  "summary": "文章介绍 Forester 项目性能优化实践，通过分析瓶颈并改进实现，将整体运行速度提升约 10 倍，属于工程性能调优经验分享。",
+  "highlights": [
+    "实现约 10 倍性能提升",
+    "聚焦性能瓶颈定位与优化",
+    "面向文档/静态站点生成工具 Forester",
+    "提供可借鉴的工程优化经验"
+  ],
+  "tags": [
+    "Performance",
+    "Optimization",
+    "StaticSiteGenerator",
+    "Engineering"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "实用的性能优化案例，但领域较窄，通用价值中等。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

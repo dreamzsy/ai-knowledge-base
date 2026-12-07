@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-07-the-bitter-lesson-for-agent-memory",
+  "title": "The bitter lesson for agent memory",
+  "source": "rss",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "author": "hacker_news_best",
+  "published_at": "Sun, 06 Dec 2026 00:06:28 +0000",
+  "collected_at": "2026-12-07T21:13:12.772160+00:00",
+  "summary": "该文借Sutton「苦涩教训」反思AI Agent记忆机制：业界热衷为Agent外挂向量库、知识图谱、摘要压缩等复杂记忆模块，但长期看，随模型上下文与推理能力提升，这些手工设计可能被通用学习能力取代。作者主张少做记忆架构的工程堆砌，多让模型自身在更大上下文与更强学习中解决记忆问题，引发HN 685分、204条评论热议。",
+  "highlights": [
+    "以「苦涩教训」类比：手工设计的Agent记忆架构可能被规模化通用模型淘汰",
+    "批评当前RAG、向量库、摘要压缩等外挂记忆方案的工程复杂度",
+    "主张扩大上下文窗口与模型自身学习能力，而非堆叠外部记忆模块",
+    "在Hacker News引发高分讨论，反映Agent记忆设计路线之争"
+  ],
+  "tags": [
+    "Agent",
+    "Memory",
+    "LLM",
+    "RAG",
+    "ContextWindow"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "观点鲜明且切中Agent记忆设计的核心路线争议，讨论热度高，但偏理念思辨、缺少实证方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
