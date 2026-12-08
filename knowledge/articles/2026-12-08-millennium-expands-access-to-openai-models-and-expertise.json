@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-millennium-expands-access-to-openai-models-and-expertise",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "source": "rss",
+  "source_url": "https://openai.com/index/millennium-expands-openai-access",
+  "author": "openai_blog",
+  "published_at": "Tue, 08 Dec 2026 05:00:00 GMT",
+  "collected_at": "2026-12-08T19:56:07.267144+00:00",
+  "summary": "Millennium 与 OpenAI 达成多年协议，扩大对 ChatGPT 和 Codex 的访问权限，OpenAI 工程师将持续与该投资公司的团队合作，把模型能力嵌入其业务流程。这体现 OpenAI 面向企业客户的深度定制与驻场服务模式，而非单纯 API 调用。",
+  "highlights": [
+    "Millennium 通过多年协议扩大对 ChatGPT 与 Codex 的企业级访问",
+    "OpenAI 工程师将长期驻场，与 Millennium 团队协同落地",
+    "反映 OpenAI 从 API 供应转向深度企业合作与定制服务",
+    "Codex 进入金融投资机构，指向代码自动化在量化与投研场景的应用"
+  ],
+  "tags": [
+    "Enterprise",
+    "Codex",
+    "ChatGPT",
+    "Partnership",
+    "Finance"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于企业合作新闻，对了解 OpenAI 商业化路径有参考价值，但缺乏技术细节与可复用方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

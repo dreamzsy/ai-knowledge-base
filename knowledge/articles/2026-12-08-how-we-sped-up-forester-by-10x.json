@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-how-we-sped-up-forester-by-10x",
+  "title": "How we sped up Forester by 10x",
+  "source": "rss",
+  "source_url": "https://www.forester-notes.org/K9UX/",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+  "collected_at": "2026-12-08T19:55:58.806446+00:00",
+  "summary": "文章介绍 Forester（一个基于树语法的静态站点/笔记生成工具）的性能优化实践，通过剖析瓶颈并改进实现，将构建速度提升约 10 倍，涉及解析、索引与增量构建等环节的工程优化。",
+  "highlights": [
+    "通过性能剖析定位 Forester 构建流程中的主要瓶颈",
+    "优化后整体构建速度提升约 10 倍",
+    "涉及解析、索引与增量构建等核心环节的工程改进",
+    "对静态站点生成器与文档工具的性能优化有参考价值"
+  ],
+  "tags": [
+    "StaticSiteGenerator",
+    "Performance",
+    "Profiling",
+    "IncrementalBuild",
+    "TreeGrammar"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "属于具体工具的工程性能优化案例，思路可借鉴但适用范围较窄。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

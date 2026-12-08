@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-harness-adapters-for-all-now",
+  "title": "Harness Adapters for All, Now!",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "author": "huggingface_blog",
+  "published_at": "Mon, 07 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-08T19:56:13.395113+00:00",
+  "summary": "Hugging Face 发布博客介绍 Harness Adapters，使各类评测框架（harness）能够通用地加载适配器，简化模型在不同评测基准间的接入流程。该方案统一了适配器接口，降低为每个 harness 单独适配的成本，提升模型评测的可复用性与一致性，对开源模型评测生态有实际推动作用。",
+  "highlights": [
+    "统一适配器接口，让模型可跨多个评测 harness 复用",
+    "减少为每个评测框架单独编写适配代码的重复工作",
+    "提升模型评测结果的一致性与可比性",
+    "由 Hugging Face 推动，利于开源评测生态标准化"
+  ],
+  "tags": [
+    "Evaluation",
+    "Adapter",
+    "HuggingFace",
+    "Benchmark",
+    "OpenSource"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "解决评测适配碎片化的实用工程改进，但影响范围主要限于评测环节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-intel-xe3-vs-apple-m2-bfloat16-gap",
+  "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+  "source": "rss",
+  "source_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+  "author": "lobsters_ai",
+  "published_at": "Sun, 06 Dec 2026 05:46:49 -0600",
+  "collected_at": "2026-12-08T19:55:57.385942+00:00",
+  "summary": "文章对比了 Intel Xe3 与 Apple M2 在 bfloat16 计算上的性能差距，基于实际基准测试分析两者在矩阵运算和 AI 推理场景下的表现差异，并探讨了驱动、编译器与硬件架构对结果的影响。",
+  "highlights": [
+    "对比 Intel Xe3 与 Apple M2 的 bfloat16 算力表现",
+    "揭示硬件架构与软件栈对 bf16 性能的影响",
+    "提供实际基准测试数据与差距分析",
+    "讨论 GPU 在 AI 推理场景下的适用性"
+  ],
+  "tags": [
+    "GPU",
+    "bfloat16",
+    "Benchmark",
+    "Hardware",
+    "AI-Inference"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "提供了有价值的跨平台 bf16 性能实测对比，但受众较窄且缺乏更广泛的模型级验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

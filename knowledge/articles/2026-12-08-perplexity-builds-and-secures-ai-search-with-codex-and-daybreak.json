@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "author": "openai_blog",
+  "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+  "collected_at": "2026-12-08T19:56:05.677851+00:00",
+  "summary": "该案例介绍 Perplexity 如何借助 OpenAI 的 Codex 与 Daybreak 构建并保障其 AI 搜索产品：终端用户通过 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务，工程师则用 Codex 编写软件、用 Daybreak 强化安全。内容属于 OpenAI 企业客户故事，展示大模型在搜索产品与研发流程中的落地方式，但偏营销宣传，缺少具体技术细节与量化数据。",
+  "highlights": [
+    "Perplexity 用户借助 GPT-6 Astra 与 GPT-6 Sol 完成复杂搜索与任务",
+    "工程师使用 Codex 辅助软件开发，提升编码效率",
+    "Daybreak 用于安全相关能力建设，保障 AI 搜索产品",
+    "属于 OpenAI 官方企业客户案例，偏重成果展示而非技术实现"
+  ],
+  "tags": [
+    "LLM",
+    "AI Search",
+    "Codex",
+    "Security",
+    "Case Study"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "展示了头部 AI 搜索产品的模型选型与研发实践，有参考价值，但为营销型客户故事，缺乏可复用的技术细节与数据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

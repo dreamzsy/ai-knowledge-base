@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "source": "rss",
+  "source_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "author": "hacker_news_best",
+  "published_at": "Sun, 06 Dec 2026 20:29:13 +0000",
+  "collected_at": "2026-12-08T19:55:51.429919+00:00",
+  "summary": "路透社报道称，美国国家安全局（NSA）正在考虑对 AI 辅助的密码学研究与密码分析工作施加限制，涉及是否管控先进模型在密码破译、漏洞发现等敏感领域的应用。该消息在 Hacker News 引发近 500 条讨论，焦点集中在国家安全与开放科研之间的张力、AI 双用途风险，以及对学术密码学和开源安全研究的潜在影响。",
+  "highlights": [
+    "NSA 拟限制 AI 在密码学与密码分析领域的应用，涉及模型能力管控",
+    "事件触及 AI 双用途（dual-use）风险与国家安全审查边界",
+    "可能影响学术密码学研究、开源安全工具与漏洞发现工作",
+    "Hacker News 高热度讨论，反映业界对科研自由受限的担忧"
+  ],
+  "tags": [
+    "AI Safety",
+    "Cryptography",
+    "Policy",
+    "Security",
+    "Regulation"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "涉及 AI 安全监管与密码学政策交叉的重要动向，对安全研究和开源生态有实际影响，但尚处讨论阶段、缺乏具体细则。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

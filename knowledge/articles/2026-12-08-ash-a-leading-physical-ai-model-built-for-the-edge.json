@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-ash-a-leading-physical-ai-model-built-for-the-edge",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 04 Dec 2026 15:30:06 GMT",
+  "collected_at": "2026-12-08T19:56:15.217081+00:00",
+  "summary": "Multiverse Computing 发布 Ash，一款面向边缘设备部署的紧凑型物理 AI（Physical AI）模型。该模型针对机器人等具身智能场景优化，强调在算力受限的边缘硬件上直接运行，减少对云端推理的依赖，从而降低延迟并提升隐私与实时响应能力。博客介绍了模型的设计思路、紧凑架构与在机器人任务上的应用定位，属于小参数、可本地部署的具身智能基础模型方向。",
+  "highlights": [
+    "面向边缘计算的紧凑型 Physical AI 模型，主打本地低延迟推理",
+    "定位机器人等具身智能场景，减少云端依赖",
+    "由 Multiverse Computing 发布，强调小体积与可部署性",
+    "代表具身智能模型向小型化、边缘化演进的趋势"
+  ],
+  "tags": [
+    "Physical AI",
+    "Edge AI",
+    "Robotics",
+    "Compact Model",
+    "Embodied AI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "边缘具身智能是明确增长方向，紧凑模型具备实际部署价值，但缺乏详细基准数据支撑其领先性。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

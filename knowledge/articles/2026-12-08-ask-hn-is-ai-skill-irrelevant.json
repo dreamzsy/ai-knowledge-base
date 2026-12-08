@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-ask-hn-is-ai-skill-irrelevant",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50796504",
+  "author": "hacker_news_best",
+  "published_at": "Mon, 07 Dec 2026 15:39:06 +0000",
+  "collected_at": "2026-12-08T19:55:49.731638+00:00",
+  "summary": "Hacker News 讨论帖探讨 AI 技能是否无关紧要。发帖人认为，工作质量主要由用户领域知识和模型能力决定，而 AI 工具、工作流、知识库等所谓技能并不能显著提升最终输出。评论中观点分歧，有人认同领域知识优先，也有人强调提示工程和工具使用仍有价值。",
+  "highlights": [
+    "核心观点：AI 技能可能不存在，输出质量由用户领域知识和模型能力主导",
+    "工作流和工具（如 wiki、图数据库）对最终产出的影响有限",
+    "承认完全不会用 AI 工具（如不提供上下文）会导致失败",
+    "社区讨论热烈，422 条评论反映观点分歧"
+  ],
+  "tags": [
+    "LLM",
+    "Prompt Engineering",
+    "AI Workflow",
+    "Domain Knowledge",
+    "Hacker News"
+  ],
+  "language": "zh",
+  "score": 0.65,
+  "score_reason": "话题引发广泛讨论，触及 AI 使用本质，但缺乏实证数据，观点主观性较强。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

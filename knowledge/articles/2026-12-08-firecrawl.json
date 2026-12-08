@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-08-firecrawl",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "author": "firecrawl",
+  "published_at": "2024-04-15T21:02:29Z",
+  "collected_at": "2026-12-08T19:55:30.756033+00:00",
+  "summary": "Firecrawl 是一个为 AI 智能体提供知识基础设施的开源项目，旨在让智能体更智能。它通过连接智能体与网络，以及名为 Alexandria 的综合性知识库，为智能体提供丰富的外部知识来源。该项目帮助智能体获取实时网络信息和结构化知识，从而增强其推理和响应能力，适用于需要外部知识增强的 AI 应用场景。",
+  "highlights": [
+    "为 AI 智能体提供连接网络的能力，实时获取外部信息",
+    "集成 Alexandria 知识库，扩展智能体的知识范围",
+    "作为知识基础设施，简化智能体与外部数据的集成",
+    "开源项目，支持开发者构建更智能的 AI 应用"
+  ],
+  "tags": [
+    "Agent",
+    "Knowledge Base",
+    "Web Scraping",
+    "AI Infrastructure"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "项目为智能体提供关键的知识连接基础设施，具有较高的实用价值和生态潜力。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 218327,
+    "language": "TypeScript"
+  }
+}

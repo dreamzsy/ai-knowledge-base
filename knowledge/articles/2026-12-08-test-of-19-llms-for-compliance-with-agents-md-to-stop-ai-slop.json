@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-test-of-19-llms-for-compliance-with-agents-md-to-stop-ai-slop",
+  "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+  "source": "rss",
+  "source_url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 07 Dec 2026 05:15:07 -0600",
+  "collected_at": "2026-12-08T19:55:56.076443+00:00",
+  "summary": "该文章测试了 19 个大语言模型对 AGENTS.md 规范的遵循程度，目标是抑制 AI 生成的低质量内容（AI-slop）。作者通过基准测试比较各模型在遵循项目级指令文件时的表现，评估其指令遵从能力与输出质量差异，为开发者选择模型和编写约束规范提供参考。",
+  "highlights": [
+    "对 19 个主流 LLM 进行 AGENTS.md 指令遵循基准测试",
+    "聚焦抑制 AI 生成低质内容（AI-slop）的实际效果",
+    "对比不同模型在项目级约束下的遵从度差异",
+    "为开发者编写 AGENTS.md 规范与选型提供实证参考"
+  ],
+  "tags": [
+    "LLM",
+    "Benchmark",
+    "InstructionFollowing",
+    "Evaluation",
+    "CodeAgent"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了多模型指令遵循的实证对比，对使用 AGENTS.md 约束 AI 编码有实用参考价值，但覆盖面与深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

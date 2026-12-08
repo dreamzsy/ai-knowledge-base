@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-08-superpowers",
+  "title": "obra/superpowers",
+  "source": "github_trending",
+  "source_url": "https://github.com/obra/superpowers",
+  "author": "obra",
+  "published_at": "2025-10-09T19:45:18Z",
+  "collected_at": "2026-12-08T19:55:23.347034+00:00",
+  "summary": "obra/superpowers 是一个面向 AI 智能体的技能框架与软件开发方法论，旨在让智能体具备可复用、可组合的技能，并按结构化流程完成软件开发任务。项目强调工程化实践，将技能定义、调用与开发流程结合，提升智能体执行复杂任务的稳定性与可维护性，适合构建自动化编码与工作流类应用。",
+  "highlights": [
+    "提供智能体技能（skills）框架，支持技能复用与组合",
+    "内置面向软件开发的工程化方法论与流程",
+    "强调可落地、可维护的 agentic 工作流",
+    "适合自动化编码与多步骤任务编排场景"
+  ],
+  "tags": [
+    "Agent",
+    "Framework",
+    "Workflow",
+    "SoftwareEngineering"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "将智能体技能框架与开发方法论结合，工程实践价值较高，但生态与成熟度仍需验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 334953,
+    "language": "Shell"
+  }
+}
