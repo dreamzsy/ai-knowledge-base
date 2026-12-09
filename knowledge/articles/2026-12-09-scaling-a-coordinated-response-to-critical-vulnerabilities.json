@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-scaling-a-coordinated-response-to-critical-vulnerabilities",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "source": "rss",
+  "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "author": "openai_blog",
+  "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-09T22:59:18.650266+00:00",
+  "summary": "OpenAI 介绍其利用 Codex 协调关键漏洞响应的方法：借助 AI 跨软件产品评估风险、在补丁发布前测试防御措施，从而加速漏洞发现、研判与修复流程，提升安全响应的规模化与协同效率。",
+  "highlights": [
+    "使用 Codex 辅助跨产品漏洞风险评估",
+    "在补丁可用前预先测试防御方案",
+    "以 AI 协调多方漏洞响应流程",
+    "体现 AI 在安全运营中的规模化应用"
+  ],
+  "tags": [
+    "Security",
+    "Codex",
+    "Vulnerability",
+    "AI",
+    "DevSecOps"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "展示了 AI 编码模型在漏洞响应与安全防御中的实际落地路径，对安全工程实践有参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

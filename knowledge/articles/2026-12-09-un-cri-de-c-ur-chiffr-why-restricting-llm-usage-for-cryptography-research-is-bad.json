@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-un-cri-de-c-ur-chiffr-why-restricting-llm-usage-for-cryptography-research-is-bad",
+  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+  "source": "rss",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 08 Dec 2026 21:39:36 -0600",
+  "collected_at": "2026-12-09T22:59:02.482771+00:00",
+  "summary": "该文章由密歇根大学研究者撰写，批评对密码学研究中使用大语言模型施加限制的做法。作者认为，一刀切禁止或过度限制 LLM 在密码学学术研究中的应用，会阻碍代码审计、文献梳理、协议分析等正当用途，且无法真正防范滥用；更合理的做法是区分风险场景、建立使用规范，而非简单封禁。",
+  "highlights": [
+    "指出限制 LLM 用于密码学研究将损害学术效率与安全分析能力",
+    "主张按风险场景区分 LLM 使用，而非一刀切封禁",
+    "强调 LLM 在代码审计、文献综述、协议分析中的正当价值",
+    "呼吁学界与政策制定者建立细化的使用规范与责任机制"
+  ],
+  "tags": [
+    "LLM",
+    "Cryptography",
+    "AI Policy",
+    "Security",
+    "Research Ethics"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "议题具有政策讨论价值，观点清晰，但属立场性评论文章，缺乏实证数据支撑。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-can-your-agent-apos-s-memory-find-the-answer-introducing-recall-eval",
+  "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/recall-eval",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-09T22:59:23.531038+00:00",
+  "summary": "Hugging Face 博客介绍 recall-eval，一个用于评估 Agent 记忆检索能力的工具。它关注 Agent 能否从历史记忆中准确找到回答问题所需的信息，而非仅测试生成质量。文章说明记忆召回在长对话与多轮任务中的重要性，并给出可复现的评测方法，帮助开发者量化记忆系统的检索准确度，从而定位 Agent 在上下文管理上的薄弱环节。",
+  "highlights": [
+    "提出针对 Agent 记忆召回能力的专项评测工具 recall-eval",
+    "强调记忆检索准确度是长对话与多轮任务的关键瓶颈",
+    "提供可复现的评测流程，便于量化记忆系统表现",
+    "帮助开发者定位上下文管理与记忆检索的薄弱环节"
+  ],
+  "tags": [
+    "Agent",
+    "Memory",
+    "Evaluation",
+    "Retrieval",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "为 Agent 记忆检索提供了实用的量化评测手段，但属于评测工具层面的增量贡献。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

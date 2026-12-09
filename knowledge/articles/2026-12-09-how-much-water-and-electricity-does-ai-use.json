@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use?",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "author": "openai_blog",
+  "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
+  "collected_at": "2026-12-09T22:59:17.548316+00:00",
+  "summary": "OpenAI 发布研究，估算回答 ChatGPT 与 Codex 单次查询所消耗的电力、水资源及产生的排放，并公开测算方法与局限。该研究试图量化 AI 推理环节的环境足迹，为理解大模型日常使用的资源成本提供数据参考，同时说明估算边界与不确定性，对 AI 可持续性讨论具有基准意义。",
+  "highlights": [
+    "量化 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放",
+    "公开测算方法论，并明确说明估算的局限与不确定性",
+    "聚焦推理阶段而非训练阶段的环境成本",
+    "为 AI 环境足迹讨论提供可引用的基准数据"
+  ],
+  "tags": [
+    "Sustainability",
+    "LLM",
+    "Inference",
+    "Energy",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供官方口径的 AI 资源消耗量化数据与方法说明，对可持续性评估有参考价值，但属估算性质、结论受假设限制。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

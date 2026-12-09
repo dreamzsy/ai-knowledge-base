@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "rss",
+  "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 07 Dec 2026 18:14:13 -0600",
+  "collected_at": "2026-12-09T22:59:03.922111+00:00",
+  "summary": "Vitalik Buterin 撰文以“次 n log n 乘法算法”为案例，剖析 AI 辅助数学研究的工作方式：AI 能快速检索、重组并验证已知技巧，在算法设计与复杂度分析中提出可行思路，但关键洞察与正确性判断仍需人类把关。文章借此说明 AI 在数学发现中的实际角色——高效协作者而非独立发现者。",
+  "highlights": [
+    "以次 n log n 乘法算法为具体案例，展示 AI 参与数学推导的真实过程",
+    "指出 AI 擅长检索、重组与验证已有数学技巧，加速探索",
+    "强调关键洞察与正确性判断仍依赖人类研究者",
+    "讨论 AI 辅助数学研究的边界与可信度问题"
+  ],
+  "tags": [
+    "LLM",
+    "Math",
+    "Algorithm",
+    "AI4Science"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "以具体算法案例揭示 AI 辅助数学研究的真实能力与局限，对理解 AI4Science 有参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

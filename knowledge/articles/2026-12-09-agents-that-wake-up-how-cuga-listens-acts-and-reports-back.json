@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-agents-that-wake-up-how-cuga-listens-acts-and-reports-back",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 09 Dec 2026 17:04:49 GMT",
+  "collected_at": "2026-12-09T22:59:21.896792+00:00",
+  "summary": "IBM Research 在 Hugging Face 博客介绍 CUGA（可能为一种具备主动唤醒能力的 Agent 框架），阐述其如何通过监听事件、自主决策行动并向用户回传结果，形成“唤醒—感知—执行—汇报”的闭环。文章强调 Agent 不应只在被调用时被动响应，而应能持续监听环境信号、按需触发任务并主动反馈进展，从而提升自动化协作的实时性与可控性。",
+  "highlights": [
+    "提出“可被唤醒”的 Agent 设计理念，从被动调用转向事件驱动的主动响应",
+    "拆解 CUGA 的监听、行动与回传三段式工作流，形成完整执行闭环",
+    "强调 Agent 主动向用户汇报结果与状态，提升过程透明度与可控性",
+    "由 IBM Research 发布，面向实际自动化协作场景的工程化探索"
+  ],
+  "tags": [
+    "Agent",
+    "Event-Driven",
+    "Automation",
+    "Human-in-the-loop",
+    "IBM Research"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提出了事件驱动、主动唤醒的 Agent 架构思路并给出可落地的工作流拆解，对构建实时自动化 Agent 有参考价值，但偏概念性介绍、缺少量化评测。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

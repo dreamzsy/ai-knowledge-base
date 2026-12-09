@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-understanding-is-compression-problem-solving-is-search-intuition-is-pattern-matching",
+  "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+  "source": "rss",
+  "source_url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 07 Dec 2026 18:11:48 -0600",
+  "collected_at": "2026-12-09T22:59:05.429505+00:00",
+  "summary": "论文提出 ALEXNOT，一个纯符号 AI 的极简实验，不使用神经网络，旨在挑战 ARC-AGI 流体推理测试。它基于全局工作空间理论和认知科学三原则：理解即压缩、问题求解即搜索、直觉即模式匹配，实现离散程序归纳。该工作探索深度学习缺失的能力，为符号推理与神经方法对比提供新视角。",
+  "highlights": [
+    "纯符号 AI 系统，完全摒弃神经网络，直接针对 ARC-AGI 流体推理基准。",
+    "受全局工作空间理论启发，融合认知科学三原则：压缩、搜索、模式匹配。",
+    "采用离散程序归纳方法，探索深度学习缺失的推理机制。",
+    "为神经与符号 AI 的对比研究提供极简实验平台和理论框架。"
+  ],
+  "tags": [
+    "Symbolic AI",
+    "Program Induction",
+    "ARC-AGI",
+    "Cognitive Science",
+    "Global Workspace Theory"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "提出新颖的纯符号方法挑战 ARC-AGI，理论框架清晰，但实验规模和效果尚待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

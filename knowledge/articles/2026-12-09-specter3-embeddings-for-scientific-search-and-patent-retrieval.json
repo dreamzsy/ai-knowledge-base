@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-specter3-embeddings-for-scientific-search-and-patent-retrieval",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/specter3",
+  "author": "huggingface_blog",
+  "published_at": "Tue, 08 Dec 2026 20:06:21 GMT",
+  "collected_at": "2026-12-09T22:59:24.932946+00:00",
+  "summary": "Allen AI 发布 SPECTER3，面向科学文献搜索与专利检索的文本嵌入模型。作为 SPECTER 系列迭代，它针对学术论文与专利文本的领域特性优化向量表示，提升语义检索与相似度匹配效果，并通过 Hugging Face 开放模型权重，便于研究者和检索系统集成使用。",
+  "highlights": [
+    "面向科学文献与专利检索的领域专用嵌入模型",
+    "SPECTER 系列迭代版本，优化学术与专利文本的向量表示",
+    "通过 Hugging Face 开放权重，便于直接集成到检索系统",
+    "适用于语义搜索、相似文献推荐与专利匹配等场景"
+  ],
+  "tags": [
+    "Embedding",
+    "Retrieval",
+    "Scientific NLP",
+    "Patent Search",
+    "Hugging Face"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "领域专用嵌入模型实用性强且开放权重，但应用范围相对垂直，创新性属渐进式改进。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-anthropic-ceo-approved-torrenting-pirated-books-for-ai-training",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "source": "rss",
+  "source_url": "https://twitter.com/i/trending/2130681329087906197",
+  "author": "hacker_news_best",
+  "published_at": "Wed, 09 Dec 2026 18:43:50 +0000",
+  "collected_at": "2026-12-09T22:58:56.074945+00:00",
+  "summary": "该推文话题指向一则争议报道：据称 Anthropic CEO 批准通过 BT 种子下载盗版书籍用于 AI 训练。Hacker News 上相关讨论获得 390 分、184 条评论，反映出社区对头部大模型公司训练数据来源合法性、版权合规与高管责任的强烈关注。事件本身属于法律与伦理争议，而非技术发布。",
+  "highlights": [
+    "涉及 Anthropic 训练数据获取方式的版权合规争议",
+    "CEO 层面被指批准使用盗版书籍，触及高管责任问题",
+    "Hacker News 高热度讨论（390 分、184 评论），社区关注度高",
+    "反映大模型训练数据来源透明度与合法性的行业普遍问题"
+  ],
+  "tags": [
+    "LLM",
+    "Copyright",
+    "Training Data",
+    "AI Ethics",
+    "Compliance"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于行业合规与伦理层面的重要争议事件，对理解大模型训练数据风险有参考价值，但缺乏技术细节与一手证据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

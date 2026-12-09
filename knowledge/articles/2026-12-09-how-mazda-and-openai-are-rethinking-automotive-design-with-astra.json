@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "author": "openai_blog",
+  "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
+  "collected_at": "2026-12-09T22:59:15.920148+00:00",
+  "summary": "OpenAI 与马自达合作，探索将 AI 智能体用于汽车设计。项目 Astra 通过仿真测试碰撞部件、优化空气动力学，并推动未来研究。这展示了 AI 智能体在工业设计流程中的落地潜力，从概念验证走向工程实践。",
+  "highlights": [
+    "OpenAI 与马自达联合探索 AI 智能体在汽车设计中的应用",
+    "利用仿真测试碰撞部件并优化空气动力学",
+    "Astra 项目定位为面向未来研究的探索性合作",
+    "体现 AI 智能体从通用能力向垂直工业场景渗透"
+  ],
+  "tags": [
+    "Agent",
+    "Simulation",
+    "Automotive",
+    "IndustrialAI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "头部 AI 公司与传统车企的智能体落地案例，具备行业示范价值，但细节与可复用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

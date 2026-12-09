@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-violence-related-harm",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "source": "rss",
+  "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "author": "openai_blog",
+  "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-09T22:59:14.676221+00:00",
+  "summary": "OpenAI 与 Moonshot 合作，在 ChatGPT 中引入更早的干预机制，通过聊天内警告和临时账户暂停来预防与暴力相关的伤害。该举措旨在强化安全防护，在风险行为升级前及时介入，平衡用户体验与平台安全责任。",
+  "highlights": [
+    "OpenAI 与 Moonshot 联合推出聊天内暴力风险预警机制",
+    "对高风险账户实施临时暂停以阻止伤害升级",
+    "强调在伤害发生前进行早期干预而非事后处理",
+    "体现 AI 平台在安全治理上的主动防护思路"
+  ],
+  "tags": [
+    "AI Safety",
+    "Content Moderation",
+    "ChatGPT",
+    "Risk Intervention"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "体现主流 AI 平台在安全治理上的实质性合作与主动干预机制，对行业安全实践有参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
