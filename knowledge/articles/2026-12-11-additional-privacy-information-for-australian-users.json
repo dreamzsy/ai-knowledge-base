@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-additional-privacy-information-for-australian-users",
+  "title": "Additional privacy information for Australian users",
+  "source": "rss",
+  "source_url": "https://openai.com/policies/au-privacy-information",
+  "author": "openai_blog",
+  "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
+  "collected_at": "2026-12-11T00:55:42.724131+00:00",
+  "summary": "该页面是 OpenAI 面向澳大利亚用户发布的补充隐私说明，介绍其计算机程序在账户管理和服务个性化过程中可能使用的个人信息类型、使用目的及相关隐私安排。内容属于合规与政策披露文件，不涉及新的模型能力、产品功能或技术架构，对技术选型与研发的参考价值有限，主要面向关注数据合规与隐私政策的读者。",
+  "highlights": [
+    "属于 OpenAI 针对澳大利亚地区的补充隐私政策披露，而非技术或产品发布",
+    "说明账户管理与服务个性化场景下可能收集和使用的个人信息类型",
+    "面向合规与隐私关注者，帮助理解 OpenAI 在澳洲的数据处理安排",
+    "不包含模型能力、性能指标或工程实现等可复用技术信息"
+  ],
+  "tags": [
+    "Privacy",
+    "Policy",
+    "Compliance",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.15,
+  "score_reason": "属于区域性隐私合规声明，缺乏技术内容与工程参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

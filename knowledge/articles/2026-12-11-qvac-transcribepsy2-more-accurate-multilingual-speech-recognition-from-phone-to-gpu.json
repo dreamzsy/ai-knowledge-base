@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from-phone-to-gpu",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 10 Dec 2026 09:18:08 GMT",
+  "collected_at": "2026-12-11T00:55:51.166590+00:00",
+  "summary": "QVAC 团队发布 TranscribePsy2 多语言语音识别模型，主打更高准确率与跨设备部署能力，可从手机端运行到 GPU 服务器。该模型在 Hugging Face 博客中介绍了其架构改进与多语言识别表现，强调在移动端和 GPU 上的一致性与效率，适合需要离线或低延迟语音转写的应用场景。",
+  "highlights": [
+    "多语言语音识别准确率提升，覆盖多种语言场景",
+    "支持从手机到 GPU 的跨设备部署，兼顾端侧与服务器",
+    "面向离线/低延迟语音转写应用，强调效率与一致性",
+    "在 Hugging Face 发布，便于社区获取与集成"
+  ],
+  "tags": [
+    "Speech Recognition",
+    "Multilingual",
+    "Edge AI",
+    "ASR",
+    "Model Release"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "多语言 ASR 模型具备端到端跨设备部署价值，但缺乏详细基准数据与开源许可信息，实用价值需进一步验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

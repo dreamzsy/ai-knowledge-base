@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-non-higher-order-construction-of-anf-via-mutable-holes",
+  "title": "Flat/non-higher-order construction of ANF via mutable holes",
+  "source": "rss",
+  "source_url": "https://blueberrywren.dev/blog/anf-mutable/",
+  "author": "lobsters_ml",
+  "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+  "collected_at": "2026-12-11T00:55:36.014809+00:00",
+  "summary": "该文章介绍了一种用可变洞（mutable holes）以扁平、非高阶方式构造 ANF（A-Normal Form，A 正规形式）的方法。作者指出传统 ANF 转换常依赖高阶函数或 CPS 风格，导致代码复杂、性能开销大；通过引入可变占位符，可在单次遍历中就地填充子表达式，避免高阶抽象，实现更直接、高效的编译器中间表示构造。文中给出实现思路与权衡分析，属于编译器前端/中间表示构造的工程实践分享。",
+  "highlights": [
+    "用可变洞替代高阶函数/CPS 实现 ANF 转换，降低实现复杂度",
+    "支持单次遍历就地填充子表达式，减少中间结构与性能开销",
+    "讨论扁平化构造在编译器中间表示（IR）中的权衡与适用场景",
+    "属于编译器前端/IR 构造的工程实践分享，附带社区讨论"
+  ],
+  "tags": [
+    "Compiler",
+    "ANF",
+    "IR",
+    "FunctionalProgramming",
+    "CodeGeneration"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "面向编译器 IR 构造的具体工程技巧，思路实用但受众较窄、影响范围有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

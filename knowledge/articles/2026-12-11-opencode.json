@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-11-opencode",
+  "title": "anomalyco/opencode",
+  "source": "github_trending",
+  "source_url": "https://github.com/anomalyco/opencode",
+  "author": "anomalyco",
+  "published_at": "2025-04-30T20:08:00Z",
+  "collected_at": "2026-12-11T00:54:54.273553+00:00",
+  "summary": "anomalyco/opencode 是一个开源编码智能体项目，定位为可自主理解代码库、执行开发任务的 AI 编程助手。它面向开发者提供命令行或集成式交互，借助大模型完成代码生成、修改与调试等操作，强调开放源码与可扩展性，可作为构建自定义编码 Agent 工作流的基础设施。",
+  "highlights": [
+    "开源编码智能体，可自主执行代码生成与修改任务",
+    "面向开发者，支持在真实代码库中完成开发操作",
+    "开放源码，便于二次开发与自定义 Agent 工作流",
+    "可作为 AI 编程助手基础设施集成到开发流程"
+  ],
+  "tags": [
+    "Agent",
+    "Coding",
+    "OpenSource",
+    "LLM",
+    "DevTools"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "开源编码 Agent 方向实用且可扩展，但项目信息有限，成熟度与生态影响尚待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 232321,
+    "language": "TypeScript"
+  }
+}

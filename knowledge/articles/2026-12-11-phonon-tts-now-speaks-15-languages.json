@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-phonon-tts-now-speaks-15-languages",
+  "title": "Phonon TTS now speaks 15 languages",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/phonon-15-languages",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 10 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-11T00:55:52.585740+00:00",
+  "summary": "Hugging Face 博客宣布 Phonon TTS 语音合成模型新增多语言支持，现可合成 15 种语言。该更新扩展了模型的语言覆盖范围，使同一 TTS 系统能服务更广泛的语种用户，降低多语言语音应用的部署成本，对开源语音合成生态和多语言内容生产有实用价值。",
+  "highlights": [
+    "Phonon TTS 支持语言数量扩展至 15 种",
+    "基于 Hugging Face 开源生态发布与分发",
+    "单一模型覆盖多语种，降低多语言语音应用部署成本",
+    "利好多语言内容生产、配音与无障碍朗读场景"
+  ],
+  "tags": [
+    "TTS",
+    "Speech Synthesis",
+    "Multilingual",
+    "Open Source",
+    "Hugging Face"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "多语言 TTS 能力扩展实用性强，但属于增量更新，缺乏架构层面的突破性信息。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

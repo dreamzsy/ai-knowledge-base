@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-donkey-sentences-and-ml-modules",
+  "title": "Donkey Sentences and ML Modules",
+  "source": "rss",
+  "source_url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+  "collected_at": "2026-12-11T00:55:33.171139+00:00",
+  "summary": "文章探讨了语言学中的驴子句（donkey sentences）与 ML 模块系统之间的有趣类比，基于作者此前对 1ML 模块系统的介绍。驴子句的指代依赖问题与模块系统中类型和值的依赖关系存在结构相似性，为理解模块化编程的语义提供了新视角。",
+  "highlights": [
+    "将语言学中的驴子句指代现象与 ML 模块系统的依赖关系进行类比",
+    "基于 1ML 模块系统介绍展开，探讨模块化编程的语义基础",
+    "揭示自然语言量词辖域与模块类型依赖之间的结构对应",
+    "为编程语言理论中模块系统的设计提供跨学科启发"
+  ],
+  "tags": [
+    "Programming Languages",
+    "ML Modules",
+    "Type Theory",
+    "Semantics"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "跨学科观察有趣但偏理论小众，对模块系统研究者有启发，实用价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-should-you-read-ai-code",
+  "title": "Should you read AI code",
+  "source": "rss",
+  "source_url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 10 Dec 2026 17:12:51 -0600",
+  "collected_at": "2026-12-11T00:55:20.641440+00:00",
+  "summary": "文章探讨开发者是否应阅读 AI 生成的代码。作者从可维护性、信任与理解成本出发，分析阅读 AI 代码的收益与风险，指出盲目信任或完全忽略都可能带来隐患，主张按场景决定审查深度，并强调理解关键逻辑与建立验证机制的重要性。",
+  "highlights": [
+    "讨论阅读 AI 生成代码的必要性与边界",
+    "分析盲目信任 AI 代码带来的可维护性风险",
+    "提出按场景决定审查深度的实践建议",
+    "强调理解关键逻辑与建立验证机制"
+  ],
+  "tags": [
+    "AI Coding",
+    "Code Review",
+    "Software Engineering",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "话题贴近日常开发实践，观点有参考价值，但偏经验性讨论、缺乏系统性方法。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

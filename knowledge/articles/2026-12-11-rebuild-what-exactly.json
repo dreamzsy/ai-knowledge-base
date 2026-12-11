@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-rebuild-what-exactly",
+  "title": "Rebuild What, Exactly?",
+  "source": "rss",
+  "source_url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 10 Dec 2026 05:42:37 -0600",
+  "collected_at": "2026-12-11T00:55:22.826760+00:00",
+  "summary": "该文章《Rebuild What, Exactly?》讨论软件工程中“重建”这一常见主张的模糊性，质疑团队在提出重写或重构系统时是否真正明确要重建什么、为何重建以及代价何在。作者从工程实践角度剖析盲目重建的风险，强调应先厘清问题边界与目标，而非以技术债为名轻率推倒重来。",
+  "highlights": [
+    "质疑“重建系统”口号背后的目标模糊性",
+    "分析盲目重写/重构带来的工程与组织风险",
+    "强调重建前应先界定问题边界与真实动机",
+    "从实践视角给出更审慎的决策思路"
+  ],
+  "tags": [
+    "SoftwareEngineering",
+    "Refactoring",
+    "Architecture",
+    "TechDebt"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "观点有启发但偏评论性，缺乏可直接落地的技术方案，对架构决策者有一定参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

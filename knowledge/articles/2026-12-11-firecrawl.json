@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-11-firecrawl",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "author": "firecrawl",
+  "published_at": "2024-04-15T21:02:29Z",
+  "collected_at": "2026-12-11T00:54:55.830698+00:00",
+  "summary": "Firecrawl 是一个面向 AI Agent 的知识基础设施项目，核心能力是将 Agent 连接到 Web 以及名为 Alexandria 的知识库，帮助 Agent 获取更丰富的外部知识以提升智能水平。项目以开源形式提供网页抓取与知识接入能力，可作为 RAG 与 Agent 系统的数据层组件，降低构建联网智能体的工程成本。",
+  "highlights": [
+    "为 AI Agent 提供连接 Web 的知识基础设施",
+    "内置 Alexandria 知识库，扩展 Agent 可访问的信息来源",
+    "可作为 RAG/Agent 系统的数据采集与接入层",
+    "开源项目，便于集成到现有智能体工作流"
+  ],
+  "tags": [
+    "Agent",
+    "RAG",
+    "Web Scraping",
+    "Knowledge Base",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "切中 Agent 联网与知识接入的刚需场景，开源可复用性高，但描述较简略、生态成熟度仍需验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 219051,
+    "language": "TypeScript"
+  }
+}

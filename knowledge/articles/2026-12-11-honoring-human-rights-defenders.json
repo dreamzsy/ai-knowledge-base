@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-honoring-human-rights-defenders",
+  "title": "Honoring human rights defenders",
+  "source": "rss",
+  "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+  "author": "openai_blog",
+  "published_at": "Thu, 10 Dec 2026 14:00:00 GMT",
+  "collected_at": "2026-12-11T00:55:40.385405+00:00",
+  "summary": "OpenAI 在国际人权日发布面向人权捍卫者的资源指南，介绍如何在使用 AI 工具时保护账户安全、管理数据并报告问题。内容属于安全与合规指引，而非技术或产品发布，重点在于帮助高风险用户降低数字风险、提升隐私保护意识。",
+  "highlights": [
+    "国际人权日发布，面向人权捍卫者群体",
+    "提供账户安全加固与数据管理建议",
+    "说明问题反馈与举报渠道",
+    "属于安全合规指引，非技术发布"
+  ],
+  "tags": [
+    "Safety",
+    "Privacy",
+    "AI Governance",
+    "Security"
+  ],
+  "language": "zh",
+  "score": 0.35,
+  "score_reason": "属于安全合规宣传性内容，对技术选型与研发参考价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

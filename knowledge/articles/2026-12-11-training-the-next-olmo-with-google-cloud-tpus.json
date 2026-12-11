@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-training-the-next-olmo-with-google-cloud-tpus",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 10 Dec 2026 15:05:52 GMT",
+  "collected_at": "2026-12-11T00:55:48.535811+00:00",
+  "summary": "该博客介绍 Allen Institute for AI（Ai2）如何利用 Google Cloud TPU 训练下一代 Olmo 开源大语言模型，涵盖训练基础设施选型、TPU 集群上的分布式训练工程实践，以及与 Hugging Face 生态的模型发布与协作流程，展示了开放模型在非 GPU 硬件栈上的可复现训练路径。",
+  "highlights": [
+    "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 开源大模型",
+    "介绍 TPU 集群上的大规模分布式训练工程实践",
+    "强调开放模型的可复现性与训练透明度",
+    "与 Hugging Face 生态协作发布模型与训练资料"
+  ],
+  "tags": [
+    "LLM",
+    "TPU",
+    "Distributed Training",
+    "Open Source",
+    "Hugging Face"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "对关注开源大模型训练基础设施与 TPU 路线的团队有较高参考价值，但偏工程实践分享，通用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
