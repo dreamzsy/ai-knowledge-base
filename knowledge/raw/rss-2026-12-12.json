@@ -1,51 +1,6 @@
 [
   {
     "source": "rss",
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "author": "hacker_news_best",
-    "summary_raw": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 858 # Comments: 176",
-    "published_at": "Fri, 11 Dec 2026 08:57:01 +0000",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "author": "hacker_news_best",
-    "summary_raw": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1089 # Comments: 191",
-    "published_at": "Fri, 11 Dec 2026 05:00:21 +0000",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "author": "hacker_news_best",
-    "summary_raw": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 925 # Comments: 478",
-    "published_at": "Fri, 11 Dec 2026 02:39:54 +0000",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "author": "hacker_news_best",
-    "summary_raw": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 445 # Comments: 348",
-    "published_at": "Thu, 10 Dec 2026 04:24:35 +0000",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
-    "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
-    "author": "lobsters_ai",
-    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
-    "published_at": "Fri, 11 Dec 2026 18:53:08 -0600",
-    "extra": {}
-  },
-  {
-    "source": "rss",
     "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
     "url": "https://arxiv.org/abs/2509.24372",
     "author": "lobsters_ai",
@@ -69,6 +24,15 @@
     "author": "lobsters_ai",
     "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
     "published_at": "Tue, 08 Dec 2026 21:39:36 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 07 Dec 2026 18:14:13 -0600",
     "extra": {}
   },
   {

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-12-ui-ux-pro-max-skill",
+  "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "author": "nextlevelbuilder",
+  "published_at": "2025-11-30T11:36:31Z",
+  "collected_at": "2026-12-12T23:32:12.150256+00:00",
+  "summary": "nextlevelbuilder/ui-ux-pro-max-skill 是一个面向 AI 编码助手的设计智能技能包，旨在帮助开发者在多平台上构建专业级 UI/UX。它通过结构化设计知识（布局、配色、组件规范等）注入 AI 工作流，让模型生成的界面更符合设计规范，减少返工。项目以 skill 形式分发，可接入 Claude 等支持技能机制的 Agent 工具链，适合前端与全栈开发者提升 AI 辅助设计产出质量。",
+  "highlights": [
+    "以 AI skill 形式封装 UI/UX 设计知识，可直接接入编码 Agent 工作流",
+    "覆盖多平台界面设计，强调专业级视觉与交互规范",
+    "降低 AI 生成界面的随意性，提升设计一致性与可用性",
+    "面向开发者，无需深厚设计背景即可获得设计决策支持"
+  ],
+  "tags": [
+    "Agent",
+    "UI/UX",
+    "Design System",
+    "Prompt Engineering",
+    "Frontend"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "将设计知识工程化为可复用 AI 技能，实用性强，但生态依赖特定 Agent 平台且缺乏量化效果验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 162968,
+    "language": "Python"
+  }
+}
