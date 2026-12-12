@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-introducing-gpt-6-3-astra",
+  "title": "Introducing GPT‑6.3 Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "author": "openai_blog",
+  "published_at": "Fri, 11 Dec 2026 19:00:00 GMT",
+  "collected_at": "2026-12-12T01:01:06.811193+00:00",
+  "summary": "OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，官方定位为处理最困难任务的主力模型。页面仅提供发布公告与简要描述，未披露参数规模、上下文长度、基准测试成绩、定价或 API 可用性等技术细节，因此目前只能确认其为 GPT 系列的一次版本迭代，具体能力提升幅度与适用场景仍需等待官方技术文档和第三方评测验证。",
+  "highlights": [
+    "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，定位为应对最复杂任务的主力模型",
+    "官方公告信息量有限，未公布参数规模、上下文窗口、基准测试与定价等关键细节",
+    "作为 GPT 系列版本迭代，预计在推理、长任务处理等方向延续能力升级路线",
+    "实际能力与可用性需等待技术文档、API 开放情况及第三方评测进一步验证"
+  ],
+  "tags": [
+    "LLM",
+    "OpenAI",
+    "Foundation Model",
+    "Model Release"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于头部厂商旗舰模型发布，行业关注度高，但公开信息过少、缺乏可验证的技术细节与评测数据，暂不宜给高分。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-why-agentic-coding-feels-more-draining-than-manual-coding",
+  "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+  "source": "rss",
+  "source_url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 18:53:08 -0600",
+  "collected_at": "2026-12-12T01:00:49.381783+00:00",
+  "summary": "Google 研究文章探讨为何智能体编程（Agentic Coding）比手动编程更令人疲惫。文章从认知负荷角度分析：开发者需持续监督 AI 智能体的多步执行、频繁切换上下文、验证不确定输出，导致注意力碎片化与决策疲劳，尽管体力编码减少，但心智负担反而上升。",
+  "highlights": [
+    "指出智能体编程的疲劳源于持续监督与上下文切换，而非代码输入量",
+    "强调验证 AI 输出的不确定性带来额外认知负荷",
+    "揭示人机协作中注意力碎片化与决策疲劳问题",
+    "对 AI 辅助开发工具的人因设计提出反思"
+  ],
+  "tags": [
+    "Agent",
+    "Human-AI Interaction",
+    "Developer Productivity",
+    "Cognitive Load"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "选题切中 AI 编程工具落地中的真实人因痛点，对工具设计与团队实践有参考价值，但偏观点性研究、缺乏具体量化方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

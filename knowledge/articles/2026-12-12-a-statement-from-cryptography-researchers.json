@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-a-statement-from-cryptography-researchers",
+  "title": "A Statement from Cryptography Researchers",
+  "source": "rss",
+  "source_url": "https://cryptography-letter.ai/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 11:05:35 -0600",
+  "collected_at": "2026-12-12T01:00:54.188111+00:00",
+  "summary": "该链接指向一封由密码学研究者联合发布的声明，讨论 AI 对密码学的冲击，尤其是大模型在密码分析、协议实现与安全评估中的潜在风险与机遇。声明呼吁学界与工业界加强合作，建立 AI 安全评估标准，并关注 AI 辅助密码分析对现有加密体系的影响。",
+  "highlights": [
+    "密码学研究者联合发声，聚焦 AI 与密码学交叉领域的安全议题",
+    "关注大模型在密码分析、协议实现与安全评估中的风险与机遇",
+    "呼吁学界与工业界合作，建立 AI 安全评估与治理标准",
+    "提示 AI 辅助密码分析可能对现有加密体系构成新挑战"
+  ],
+  "tags": [
+    "Cryptography",
+    "LLM",
+    "AI Safety",
+    "Security"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "议题重要且具前瞻性，但内容为立场声明，缺少具体技术细节与可操作方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

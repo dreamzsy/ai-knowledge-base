@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-how-we-sped-up-forester-by-10x",
+  "title": "How we sped up Forester by 10x",
+  "source": "rss",
+  "source_url": "https://www.forester-notes.org/K9UX/",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+  "collected_at": "2026-12-12T01:00:59.330541+00:00",
+  "summary": "本文介绍 Forester（一个基于树状结构的笔记/文档发布工具）的性能优化实践，作者通过剖析瓶颈、改进数据结构与算法、优化渲染与缓存策略，将整体运行速度提升约 10 倍，并分享了定位热点、验证优化效果的方法与经验。",
+  "highlights": [
+    "系统性地定位性能瓶颈并量化优化前后差异",
+    "通过算法与数据结构改进实现约 10 倍加速",
+    "优化渲染与缓存策略，减少重复计算",
+    "总结可复用的性能调优方法论与验证手段"
+  ],
+  "tags": [
+    "Performance",
+    "Optimization",
+    "Documentation",
+    "Tooling"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "实用的性能优化案例与方法论，但领域较窄，主要对文档工具开发者有参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-12-agency-agents",
+  "title": "msitarzewski/agency-agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/msitarzewski/agency-agents",
+  "author": "msitarzewski",
+  "published_at": "2025-10-13T12:12:29Z",
+  "collected_at": "2026-12-12T01:00:31.222737+00:00",
+  "summary": "agency-agents 是一个开源的多智能体集合项目，将 AI 能力按职能拆分为前端开发、社区运营、创意注入、现实校验等专业化角色，每个 agent 具备独立人格、工作流程和可交付成果，目标是让用户像拥有一家完整 AI 代理机构一样按需调用专家型智能体。",
+  "highlights": [
+    "按职能划分多个专家型 agent，覆盖前端、Reddit 社区运营、创意与批判性校验等角色",
+    "每个 agent 定义了个性化人格、工作流程和可交付成果，强调角色扮演与产出导向",
+    "定位为“一站式 AI agency”，支持按任务类型选择对应专家智能体",
+    "以开源仓库形式提供，便于扩展和自定义新的 agent 角色"
+  ],
+  "tags": [
+    "Agent",
+    "Multi-Agent",
+    "Prompt-Engineering",
+    "Open-Source"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "角色化多智能体设计思路清晰、易上手，但以提示词人格封装为主，技术深度和工程化能力有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 174251,
+    "language": "Shell"
+  }
+}

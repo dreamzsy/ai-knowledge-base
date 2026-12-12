@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-12-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 18:40:38 -0600",
+  "collected_at": "2026-12-12T01:00:52.439931+00:00",
+  "summary": "该论文研究将进化策略（ES）扩展到大规模 LLM 微调，作为强化学习之外的替代方案。作者在参数空间直接做无梯度式随机搜索优化，借助分布式并行与种群评估降低显存与通信开销，并在指令跟随等任务上验证其可扩展性与效果，探讨 ES 在 RLHF/RLVR 场景中的可行性与局限。",
+  "highlights": [
+    "提出可扩展的进化策略框架用于 LLM 微调，绕开反向传播与策略梯度",
+    "采用种群式扰动评估与分布式并行，降低显存和通信瓶颈",
+    "在指令跟随等任务上与强化学习方法进行对比实验",
+    "讨论 ES 在 RLHF/RLVR 流程中的适用边界与超参敏感性"
+  ],
+  "tags": [
+    "LLM",
+    "Fine-Tuning",
+    "Evolution Strategies",
+    "Reinforcement Learning",
+    "Scalability"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "为 LLM 后训练提供了 RL 之外的可扩展优化路径，实验价值明确，但工程成本与效果优势仍需更多验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
