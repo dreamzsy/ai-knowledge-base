@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 11 Dec 2026 18:40:38 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtl2h5/statement_from_cryptography\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 11 Dec 2026 11:05:35 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 21:39:36 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 07 Dec 2026 18:14:13 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "author": "openai_blog",
+    "summary_raw": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "published_at": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "author": "openai_blog",
+    "summary_raw": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "author": "openai_blog",
+    "summary_raw": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "published_at": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 10 Dec 2026 19:15:09 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 10 Dec 2026 15:05:52 GMT",
+    "extra": {}
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-13-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 18:40:38 -0600",
+  "collected_at": "2026-12-13T23:21:33.101598+00:00",
+  "summary": "该论文研究大规模进化策略（ES）用于大语言模型微调，探索其作为强化学习替代方案的可行性。作者在规模化设置下系统比较 ES 与 RL 的微调效果，分析其在奖励优化、样本效率与稳定性方面的表现，论证 ES 在 LLM 后训练中可超越或补充 RL 的潜力，为无需梯度的黑盒优化路线提供实证依据。",
+  "highlights": [
+    "将进化策略扩展到 LLM 微调规模，作为强化学习的替代后训练范式",
+    "系统对比 ES 与 RL 在奖励优化、样本效率和训练稳定性上的差异",
+    "探讨黑盒、无梯度优化在大模型对齐与微调中的可行性与局限",
+    "为 LLM 后训练提供 RL 之外的新技术路线参考"
+  ],
+  "tags": [
+    "LLM",
+    "Evolution Strategies",
+    "Fine-Tuning",
+    "Reinforcement Learning",
+    "Optimization"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "为 LLM 后训练提供 RL 之外的可扩展优化路线，具研究价值但工程落地仍需验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

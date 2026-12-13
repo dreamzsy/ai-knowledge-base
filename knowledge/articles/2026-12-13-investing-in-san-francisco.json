@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-13-investing-in-san-francisco",
+  "title": "Investing in San Francisco",
+  "source": "rss",
+  "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "author": "openai_blog",
+  "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
+  "collected_at": "2026-12-13T23:21:46.833359+00:00",
+  "summary": "OpenAI 宣布向旧金山住房加速基金提供最高 1 亿美元贷款，用于帮助当地因资金问题停滞的住房项目重新开工。这是 OpenAI 对总部所在城市基础设施与社会议题的直接资金投入，属于企业社会责任与社区投资举措，而非技术产品发布。",
+  "highlights": [
+    "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款",
+    "资金用于推动停滞的住房项目破土动工",
+    "属于企业社区投资与社会责任行动，与 AI 技术研发无直接关联",
+    "体现 AI 公司对总部所在地住房危机的回应"
+  ],
+  "tags": [
+    "OpenAI",
+    "SocialImpact",
+    "Housing",
+    "CorporateInvestment"
+  ],
+  "language": "zh",
+  "score": 0.35,
+  "score_reason": "属于企业社会责任与地方投资新闻，与 AI 技术进展关联较弱，对技术从业者参考价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

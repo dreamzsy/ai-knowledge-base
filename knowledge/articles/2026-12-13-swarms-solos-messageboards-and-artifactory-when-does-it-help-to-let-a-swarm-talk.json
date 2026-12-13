@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-13-swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-13T23:21:49.441838+00:00",
+  "summary": "本文探讨了在多智能体系统（swarm）中引入通信机制（如消息板）的利弊，并介绍了 Artifactory 工具。通过实验对比不同通信模式，分析了何时让 swarm 中的智能体相互交流能提升协作效率，何时反而带来开销。文章为设计多智能体协作系统提供了实践指导。",
+  "highlights": [
+    "探讨了 swarm 中智能体通信（消息板）对协作效果的影响",
+    "介绍了 Artifactory 工具用于管理多智能体交互",
+    "对比了 solo 与 swarm 通信模式在不同任务中的表现",
+    "给出了何时启用智能体间通信的实践建议"
+  ],
+  "tags": [
+    "Multi-Agent",
+    "Swarm",
+    "Communication",
+    "Artifactory",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "文章对多智能体通信机制进行了实证分析，为系统设计提供了有价值的参考，但应用范围较特定。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

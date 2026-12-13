@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-13-a-statement-from-cryptography-researchers",
+  "title": "A Statement from Cryptography Researchers",
+  "source": "rss",
+  "source_url": "https://cryptography-letter.ai/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 11:05:35 -0600",
+  "collected_at": "2026-12-13T23:21:34.510635+00:00",
+  "summary": "这是一份由密码学研究者联合发布的公开声明，发布在 cryptography-letter.ai 上，并通过 Lobsters 社区讨论传播。由于原始描述仅包含评论链接，声明具体内容未在给定材料中展开，推测涉及 AI 时代密码学安全、后量子密码或对相关政策的学术立场。其价值在于汇集密码学领域专家对 AI 与密码学交叉议题的集体意见，为技术社区提供权威参考。",
+  "highlights": [
+    "由密码学研究者联合署名发布的公开声明",
+    "通过 Lobsters 技术社区引发讨论与传播",
+    "议题可能涉及 AI 对密码学安全的影响或后量子密码",
+    "为技术社区提供领域专家的集体立场参考"
+  ],
+  "tags": [
+    "Cryptography",
+    "AI Security",
+    "Post-Quantum",
+    "Community Statement"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "专家集体声明具一定参考价值，但给定材料未披露实质内容，信息完整度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
