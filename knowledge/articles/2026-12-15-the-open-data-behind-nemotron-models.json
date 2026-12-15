@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-the-open-data-behind-nemotron-models",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 10 Dec 2026 19:15:09 GMT",
+  "collected_at": "2026-12-15T04:17:56.145254+00:00",
+  "summary": "英伟达在 Hugging Face 博客中介绍 Nemotron 系列模型背后的开放数据实践，说明其训练数据的来源、筛选与许可策略，强调通过公开数据集与数据配方提升模型透明度与可复现性，为开源社区提供可审计的模型训练基础。",
+  "highlights": [
+    "披露 Nemotron 模型训练所用开放数据的构成与筛选流程",
+    "强调数据许可与合规性，提升模型透明度与可复现性",
+    "提供可复用的数据配方，便于社区审计与二次开发",
+    "体现英伟达在开放模型生态中的数据开放策略"
+  ],
+  "tags": [
+    "Open Data",
+    "LLM",
+    "Model Training",
+    "Data Governance"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "对关注模型数据透明度与开源训练配方的团队有参考价值，但偏重实践说明而非技术突破。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

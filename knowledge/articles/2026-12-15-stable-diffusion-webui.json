@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-15-stable-diffusion-webui",
+  "title": "AUTOMATIC1111/stable-diffusion-webui",
+  "source": "github_trending",
+  "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "author": "AUTOMATIC1111",
+  "published_at": "2022-08-22T14:05:26Z",
+  "collected_at": "2026-12-15T04:17:32.112151+00:00",
+  "summary": "AUTOMATIC1111/stable-diffusion-webui 是 Stable Diffusion 的 Web 用户界面，提供文生图、图生图、局部重绘、模型管理、扩展插件等完整功能，是开源图像生成领域最流行的前端工具之一，支持本地部署与丰富的自定义选项。",
+  "highlights": [
+    "提供完整的 Stable Diffusion 图形化操作界面，支持文生图、图生图、局部重绘等核心功能",
+    "支持模型切换、LoRA、ControlNet 等扩展插件，生态丰富且社区活跃",
+    "内置提示词管理、批量生成、图像后期处理等实用工具，降低使用门槛",
+    "支持本地部署与多种硬件加速，适合个人研究与二次开发"
+  ],
+  "tags": [
+    "Stable Diffusion",
+    "WebUI",
+    "Image Generation",
+    "Diffusion Models",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.9,
+  "score_reason": "作为 Stable Diffusion 生态中最主流的 Web 前端，功能全面、社区活跃且扩展性强，具有很高的实用价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 165444,
+    "language": "Python"
+  }
+}

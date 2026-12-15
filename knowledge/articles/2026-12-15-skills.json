@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-15-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2026-12-15T04:17:11.092448+00:00",
+  "summary": "mattpocock/skills 是 Matt Pocock 公开的个人 .agents 目录，汇集面向真实工程师的 AI Agent 技能集合。内容以提示词与工作流配置为主，强调实用性和工程场景落地，而非通用框架。项目轻量、可直接复用，适合作为 Agent 技能设计的参考模板。",
+  "highlights": [
+    "来自作者真实 .agents 目录，非理论示例，具备一线工程实践背景",
+    "以技能（Skills）为单位组织，便于按需复用和组合到自有 Agent 工作流",
+    "定位“Real Engineers”，偏向开发、调试、代码审查等实际工程任务",
+    "仓库轻量、结构直观，可作为 Agent 提示词与技能配置的参考模板"
+  ],
+  "tags": [
+    "Agent",
+    "Prompt Engineering",
+    "AI Workflow",
+    "Developer Tools"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "实用性强且可直接借鉴，但内容偏个人经验集合，缺乏系统化文档与规模化验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 347355,
+    "language": "Shell"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-15-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/hf-s3ream",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-15T04:17:54.785473+00:00",
+  "summary": "Hugging Face 发布 hf-s3ream 工具，支持从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制。该方案无需本地落盘，通过流式传输与并行分片实现高吞吐迁移，适用于大规模数据集和模型权重的跨平台搬运，降低了存储成本与迁移复杂度。",
+  "highlights": [
+    "支持 PB 级数据从 S3 到 Hugging Face Buckets 的流式复制，无需本地暂存",
+    "采用流式传输与并行分片设计，提升大规模迁移吞吐",
+    "面向数据集与模型权重等大文件场景，简化跨平台数据搬运",
+    "降低存储成本与迁移运维复杂度，适合大规模 ML 数据管道"
+  ],
+  "tags": [
+    "Data Migration",
+    "Streaming",
+    "S3",
+    "Hugging Face",
+    "MLOps"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "解决大规模 ML 数据跨平台迁移的实际痛点，工程价值明确，但适用场景相对垂直。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

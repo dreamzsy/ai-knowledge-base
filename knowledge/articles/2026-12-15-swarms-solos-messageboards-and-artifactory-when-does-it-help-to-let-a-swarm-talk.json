@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-15-swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-15T04:17:53.445884+00:00",
+  "summary": "该文是 Hugging Face 关于训练“蜂群”式多智能体系统的系列文章第二部分，探讨让多个智能体通过消息板进行通信何时真正有益。文章对比了群体（swarm）、单体（solo）与消息板等协作形态，并引入“Artifactory”概念，分析通信带来的收益与开销，给出何时值得让蜂群对话的实践判断。",
+  "highlights": [
+    "对比 swarm、solo 与 messageboard 三种多智能体协作形态的差异",
+    "提出 Artifactory 概念，用于组织与共享智能体产物",
+    "分析智能体间通信的收益与成本，给出何时值得开启对话的判断",
+    "基于 Hugging Face 训练蜂群系统的实践经验总结"
+  ],
+  "tags": [
+    "Multi-Agent",
+    "LLM",
+    "Agent Communication",
+    "Swarm",
+    "Training"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "对多智能体通信的收益边界给出实践性分析，但属于系列文章的一部分，独立完整度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

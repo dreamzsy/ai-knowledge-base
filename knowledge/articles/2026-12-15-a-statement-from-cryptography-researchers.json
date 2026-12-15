@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-a-statement-from-cryptography-researchers",
+  "title": "A Statement from Cryptography Researchers",
+  "source": "rss",
+  "source_url": "https://cryptography-letter.ai/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 11 Dec 2026 11:05:35 -0600",
+  "collected_at": "2026-12-15T04:17:39.200248+00:00",
+  "summary": "这是一份由密码学研究者联合发布的公开声明，针对 AI 在密码学领域的应用与风险表达立场。声明强调密码学安全需经严格审查，警示 AI 生成或辅助设计的密码方案可能引入隐蔽漏洞，并呼吁在 AI 时代坚持可验证的安全标准与学术规范。",
+  "highlights": [
+    "密码学研究者集体发声，聚焦 AI 对密码学安全的影响",
+    "警示 AI 辅助密码设计可能带来难以察觉的安全缺陷",
+    "呼吁坚持可验证、可审查的密码学安全标准",
+    "强调学术规范与负责任披露在 AI 时代的重要性"
+  ],
+  "tags": [
+    "Cryptography",
+    "AI Safety",
+    "Security",
+    "Policy"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "议题重要且具行业警示意义，但内容为立场声明而非技术方案，直接工程价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

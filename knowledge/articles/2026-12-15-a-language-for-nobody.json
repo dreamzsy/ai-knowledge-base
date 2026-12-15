@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-a-language-for-nobody",
+  "title": "A Language For Nobody",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 14 Dec 2026 00:21:04 -0600",
+  "collected_at": "2026-12-15T04:17:36.264936+00:00",
+  "summary": "文章《A Language For Nobody》讨论一种“无人使用”的编程语言设计：作者反思为何某些语言在语法、工具链与生态上做出合理取舍，却因缺乏社区、库和实际需求而难以被采用，并探讨语言设计者应如何面对“为谁而设计”的问题。",
+  "highlights": [
+    "探讨编程语言设计中“目标用户”缺失的困境",
+    "分析语法优雅与生态、社区支持之间的取舍",
+    "反思语言设计动机与实际采用率之间的落差",
+    "对语言设计者与工具链建设者具有借鉴意义"
+  ],
+  "tags": [
+    "Programming Language",
+    "Language Design",
+    "Developer Tools",
+    "Software Engineering"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "观点有启发性但偏随笔评论，缺乏可落地的技术方案或数据支撑。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

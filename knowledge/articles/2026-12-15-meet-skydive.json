@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-15-meet-skydive",
+  "title": "Meet Skydive",
+  "source": "rss",
+  "source_url": "https://openai.com/index/meet-skydive",
+  "author": "openai_blog",
+  "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-15T04:17:47.726566+00:00",
+  "summary": "OpenAI 发布 Skydive，一款让 ChatGPT 实时查看并操作 Mac 的工具。用户可通过文字或语音下达指令，并在其执行过程中进行引导。该产品将多模态理解与桌面自动化结合，标志着 AI 助手从对话走向实际设备操控。",
+  "highlights": [
+    "支持 ChatGPT 实时查看 Mac 屏幕并执行操作",
+    "提供文字与语音两种指令输入方式",
+    "用户可在任务执行过程中进行引导和干预",
+    "代表 AI 助手向桌面自动化与设备操控延伸"
+  ],
+  "tags": [
+    "AI Agent",
+    "Computer Use",
+    "Multimodal",
+    "Desktop Automation",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.82,
+  "score_reason": "将多模态模型落地为实时桌面操控能力，产品形态新颖且具实用潜力，但生态与安全性仍待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

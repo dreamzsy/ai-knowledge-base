@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-15-is-insurance-the-answer",
+  "title": "Is insurance the answer?",
+  "source": "rss",
+  "source_url": "https://openai.com/index/is-insurance-the-answer",
+  "author": "openai_blog",
+  "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-15T04:17:50.409209+00:00",
+  "summary": "OpenAI 发布 Dean Ball 的评论文章，探讨保险机制能否应对前沿 AI 代理失控风险。文章提出，保险公司可通过独立评估对研究实验室内部前沿 AI 代理的失控风险进行定价，将保险作为风险治理与责任分配的工具，而非单纯依赖监管或技术防护。",
+  "highlights": [
+    "提出用保险机制为前沿 AI 代理失控风险定价的新思路",
+    "强调独立评估在风险量化与承保中的关键作用",
+    "将保险定位为 AI 安全治理的补充手段，而非替代监管",
+    "聚焦研究实验室内部部署场景，而非通用 AI 应用"
+  ],
+  "tags": [
+    "AI Safety",
+    "AI Governance",
+    "Risk Assessment",
+    "Insurance",
+    "Frontier AI"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "提出了将保险与独立风险评估引入前沿 AI 治理的务实视角，但属于观点性评论，缺乏具体实施框架与实证支撑。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

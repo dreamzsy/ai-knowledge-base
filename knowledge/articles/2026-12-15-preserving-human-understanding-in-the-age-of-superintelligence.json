@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-15-preserving-human-understanding-in-the-age-of-superintelligence",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "source": "rss",
+  "source_url": "https://openai.com/index/preserving-human-understanding",
+  "author": "openai_blog",
+  "published_at": "Mon, 14 Dec 2026 12:00:00 GMT",
+  "collected_at": "2026-12-15T04:17:49.003176+00:00",
+  "summary": "OpenAI 发布文章阐述其在超级智能时代保持人类理解力的计划，强调将 AI 研究置于人类指导之下，并明确表示不会追求完全递归式自我改进。文章旨在回应外界对 AI 失控的担忧，重申人类对技术发展的主导权。",
+  "highlights": [
+    "OpenAI 承诺 AI 研究始终由人类指导，确保人类理解力不被削弱。",
+    "明确拒绝追求完全递归式自我改进，避免 AI 脱离人类控制。",
+    "文章聚焦超级智能时代的人类主导权与安全边界。"
+  ],
+  "tags": [
+    "AI Safety",
+    "Superintelligence",
+    "Governance",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.65,
+  "score_reason": "该内容体现了头部 AI 机构对安全治理的公开立场，具有政策参考价值，但缺乏具体技术细节与可验证承诺。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
