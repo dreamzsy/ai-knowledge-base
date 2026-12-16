@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-tokenizers-v1-0-0-faster-correct-everywhere",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-16T18:33:25.415367+00:00",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，这是该分词库的首个稳定版本。新版本在性能、正确性和跨平台支持上做了全面改进，统一了各语言绑定（Rust/Python/Node）的行为，修复了长期存在的边界问题，并提升了训练与编码速度，为 LLM 预处理提供更可靠的底层基础设施。",
+  "highlights": [
+    "首个稳定 1.0 版本，API 趋于稳定，适合生产环境依赖",
+    "性能显著提升，训练与编码速度更快，内存占用优化",
+    "修复分词边界与特殊 token 处理等正确性问题，行为更一致",
+    "跨语言绑定（Rust/Python/Node）统一，支持更多平台与架构"
+  ],
+  "tags": [
+    "Tokenization",
+    "NLP",
+    "LLM",
+    "Rust",
+    "HuggingFace"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "作为 LLM 生态核心预处理库的里程碑版本，稳定性和性能改进对工程实践价值较高，但属于基础设施更新而非范式突破。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

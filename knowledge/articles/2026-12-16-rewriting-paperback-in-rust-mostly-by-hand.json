@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-rewriting-paperback-in-rust-mostly-by-hand",
+  "title": "Rewriting Paperback in Rust, mostly by hand",
+  "source": "rss",
+  "source_url": "https://quin.fyi/posts/paperback-rust.html",
+  "author": "lobsters_ai",
+  "published_at": "Wed, 16 Dec 2026 05:11:30 -0600",
+  "collected_at": "2026-12-16T18:33:07.432064+00:00",
+  "summary": "作者分享将 Paperback 项目用 Rust 重写的经验，强调主要靠手工完成而非自动迁移。文章讨论了重写过程中的设计取舍、Rust 语言特性带来的挑战与收益，以及手工重写相比自动转换在代码质量和可维护性上的优势，为其他考虑语言迁移的开发者提供了实践参考。",
+  "highlights": [
+    "手工重写 Paperback 项目为 Rust，而非依赖自动转换工具",
+    "讨论 Rust 语言特性在迁移中的挑战与收益",
+    "强调手工重写在代码质量和可维护性上的优势",
+    "为语言迁移项目提供实践经验和设计取舍参考"
+  ],
+  "tags": [
+    "Rust",
+    "Rewrite",
+    "Migration",
+    "Software Engineering"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了语言迁移的实战经验与设计思考，对考虑 Rust 重写的开发者有参考价值，但属于个人经验分享，普适性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

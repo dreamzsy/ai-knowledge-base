@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-hugging-face-memo-series",
+  "title": "Hugging Face Memo Series",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 16 Dec 2026 12:20:44 GMT",
+  "collected_at": "2026-12-16T18:33:23.752795+00:00",
+  "summary": "Hugging Face 发布 Memo 系列安全主题文章，聚焦开源模型与数据集生态中的安全风险与防护实践，涵盖模型供应链安全、恶意模型检测、访问控制与合规治理等议题，为平台用户和模型发布者提供可操作的安全建议。",
+  "highlights": [
+    "围绕 Hugging Face 生态的安全议题展开系列化说明，覆盖模型与数据集供应链风险",
+    "涉及恶意模型/文件检测、权限与访问控制等平台安全机制",
+    "面向模型发布者与使用者给出安全实践与合规建议",
+    "属于官方博客的科普与治理类内容，而非新模型或工具发布"
+  ],
+  "tags": [
+    "Security",
+    "Model Supply Chain",
+    "Hugging Face",
+    "Open Source",
+    "Governance"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "内容对开源模型生态安全治理有参考价值，但属科普与政策说明类文章，技术深度和可直接落地的工程信息有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

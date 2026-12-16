@@ -1,6 +1,24 @@
 [
   {
     "source": "rss",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.&lt;/p&gt; &lt;p&gt;Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional endomorphisms) than P-256 and Ec25519.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 16 Dec 2026 06:11:31 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Rewriting Paperback in Rust, mostly by hand",
+    "url": "https://quin.fyi/posts/paperback-rust.html",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 16 Dec 2026 05:11:30 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
     "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
     "url": "https://modus-lisp.github.io/",
     "author": "lobsters_ai",
@@ -15,24 +33,6 @@
     "author": "lobsters_ai",
     "summary_raw": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
     "published_at": "Tue, 15 Dec 2026 16:02:29 -0600",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "horb of the mivvel",
-    "url": "https://dn42.burble.com/additional/horb/",
-    "author": "lobsters_ai",
-    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbxemn/horb_mivvel\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
-    "published_at": "Mon, 14 Dec 2026 03:48:46 -0600",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "A Language For Nobody",
-    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "author": "lobsters_ai",
-    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/byrvks/language_for_nobody\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
-    "published_at": "Mon, 14 Dec 2026 00:21:04 -0600",
     "extra": {}
   },
   {
@@ -73,11 +73,20 @@
   },
   {
     "source": "rss",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "author": "openai_blog",
-    "summary_raw": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "summary_raw": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "author": "openai_blog",
+    "summary_raw": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
     "extra": {}
   },
   {
@@ -91,20 +100,29 @@
   },
   {
     "source": "rss",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "author": "openai_blog",
-    "summary_raw": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "summary_raw": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
     "extra": {}
   },
   {
     "source": "rss",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "author": "openai_blog",
-    "summary_raw": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Wed, 16 Dec 2026 12:20:44 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
     "extra": {}
   },
   {
@@ -123,24 +141,6 @@
     "author": "huggingface_blog",
     "summary_raw": "",
     "published_at": "Tue, 15 Dec 2026 15:47:52 GMT",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "author": "huggingface_blog",
-    "summary_raw": "",
-    "published_at": "Tue, 15 Dec 2026 15:13:08 GMT",
-    "extra": {}
-  },
-  {
-    "source": "rss",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "url": "https://huggingface.co/blog/diffusersjs",
-    "author": "huggingface_blog",
-    "summary_raw": "",
-    "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
     "extra": {}
   }
 ]

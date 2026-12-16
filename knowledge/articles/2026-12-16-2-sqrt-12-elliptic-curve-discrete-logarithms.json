@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-2-sqrt-12-elliptic-curve-discrete-logarithms",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "source": "rss",
+  "source_url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "author": "lobsters_ai",
+  "published_at": "Wed, 16 Dec 2026 06:11:31 -0600",
+  "collected_at": "2026-12-16T18:33:06.104027+00:00",
+  "summary": "该论文提出一种新的椭圆曲线离散对数（ECDL）算法，声称达到真正的 L[1/2] 亚指数复杂度，但常数极大。算法为确定性，可通过随机化或启发式优化加速。分析指出 secp256k1 因额外自同态而更易受攻击（L[1/2,√6]），弱于 P-256 和 Curve25519。",
+  "highlights": [
+    "首次实现真正的 L[1/2] 亚指数 ECDL 算法，突破此前仅勉强亚指数的局限",
+    "算法为确定性，存在通过随机化或启发式方法进一步加速的潜力",
+    "secp256k1 因额外自同态而更脆弱，复杂度为 L[1/2,√6]，弱于 P-256 和 Curve25519",
+    "当前常数极大（galactic constants），实际攻击尚不现实，但理论意义重大"
+  ],
+  "tags": [
+    "Cryptography",
+    "Elliptic Curve",
+    "Discrete Logarithm",
+    "Algorithm",
+    "Security"
+  ],
+  "language": "zh",
+  "score": 0.85,
+  "score_reason": "该成果在椭圆曲线密码分析理论上具有突破性意义，虽当前常数过大尚不构成实际威胁，但可能影响未来曲线选择与安全评估。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
