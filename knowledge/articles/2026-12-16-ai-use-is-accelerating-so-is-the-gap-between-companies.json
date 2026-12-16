@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-ai-use-is-accelerating-so-is-the-gap-between-companies",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "source": "rss",
+  "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+  "author": "openai_blog",
+  "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
+  "collected_at": "2026-12-16T03:22:15.254615+00:00",
+  "summary": "OpenAI 发布企业 AI 趋势报告，指出 2026 年企业 AI 使用量翻倍以上，智能体（Agent）已扩散至各行业。报告对比了前沿企业与普通企业的 AI 应用差距，并给出面向 2027 年「智能体企业」的准备建议，强调领先者与落后者之间的能力鸿沟正在扩大。",
+  "highlights": [
+    "2026 年企业 AI 使用量增长超过一倍，Agent 应用跨行业普及",
+    "前沿企业与普通企业之间的 AI 应用差距持续扩大",
+    "报告给出面向 2027 年智能体企业的落地准备路径",
+    "内容偏向趋势洞察与战略建议，非技术实现细节"
+  ],
+  "tags": [
+    "Enterprise AI",
+    "Agent",
+    "AI Adoption",
+    "Industry Report"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "提供企业级 AI 采用趋势与 Agent 落地的宏观洞察，但缺少具体技术方案与可验证数据细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

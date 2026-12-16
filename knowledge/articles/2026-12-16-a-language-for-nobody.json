@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-a-language-for-nobody",
+  "title": "A Language For Nobody",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 14 Dec 2026 00:21:04 -0600",
+  "collected_at": "2026-12-16T03:22:04.513022+00:00",
+  "summary": "本文是 Armin Ronacher 对“为无人设计的语言”这一现象的评论，讨论编程语言与工具在缺乏真实用户反馈时的设计困境，强调语言设计应围绕具体使用场景和真实用户需求，而非抽象完美或假想受众，并反思社区驱动与个人项目中的设计取舍。",
+  "highlights": [
+    "指出为假想用户设计语言容易导致过度抽象和脱离实际需求",
+    "强调真实使用场景和早期用户反馈对语言演进的重要性",
+    "讨论社区治理、个人项目与语言设计决策之间的张力",
+    "反思工具设计中“无人使用”的根源在于缺乏明确目标用户"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Language Design",
+    "Developer Tools",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "观点有启发性但偏评论性，适合语言设计者参考，缺乏可直接落地的技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

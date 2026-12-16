@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss",
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 15 Dec 2026 16:52:29 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 15 Dec 2026 16:02:29 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "horb of the mivvel",
+    "url": "https://dn42.burble.com/additional/horb/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbxemn/horb_mivvel\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 14 Dec 2026 03:48:46 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "A Language For Nobody",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/byrvks/language_for_nobody\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 14 Dec 2026 00:21:04 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "author": "openai_blog",
+    "summary_raw": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "author": "openai_blog",
+    "summary_raw": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "author": "openai_blog",
+    "summary_raw": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Tue, 15 Dec 2026 18:00:53 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  }
+]

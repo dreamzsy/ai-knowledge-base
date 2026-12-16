@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-horb-of-the-mivvel",
+  "title": "horb of the mivvel",
+  "source": "rss",
+  "source_url": "https://dn42.burble.com/additional/horb/",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 14 Dec 2026 03:48:46 -0600",
+  "collected_at": "2026-12-16T03:22:02.949947+00:00",
+  "summary": "该链接指向 dn42.burble.com 上名为“horb of the mivvel”的页面，仅附带 Lobste.rs 讨论链接，正文内容缺失，无法判断其技术主题或实际价值。",
+  "highlights": [
+    "页面仅包含指向 Lobste.rs 评论帖的链接",
+    "标题与描述语义不明，疑似占位或玩笑内容",
+    "域名 dn42.burble.com 与 dn42 实验性网络相关",
+    "缺乏可验证的技术细节或代码资源"
+  ],
+  "tags": [
+    "dn42",
+    "Networking",
+    "Link-Only",
+    "Unclear"
+  ],
+  "language": "zh",
+  "score": 0.05,
+  "score_reason": "内容几乎为空且无实质技术信息，无法评估其工程价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

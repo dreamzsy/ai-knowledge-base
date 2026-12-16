@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-the-judgement-bubble",
+  "title": "The judgement bubble",
+  "source": "rss",
+  "source_url": "https://openai.com/index/the-judgement-bubble",
+  "author": "openai_blog",
+  "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-16T03:22:12.123787+00:00",
+  "summary": "OpenAI 发布文章《The judgement bubble》，作者 Hemanth Asirvatham 与 Elliott Mokski 探讨即使面对超级智能 AI，获取建议的成本仍为人类判断留出空间。文章从经济学视角分析建议的获取成本与判断价值，指出 AI 虽能提供海量建议，但筛选、验证与决策的责任仍由人类承担，从而形成“判断泡沫”。",
+  "highlights": [
+    "探讨超级智能 AI 时代人类判断的不可替代性",
+    "从建议成本角度分析 AI 辅助决策的边界",
+    "提出“判断泡沫”概念，强调筛选与验证的价值",
+    "OpenAI 官方观点性文章，非技术实现类内容"
+  ],
+  "tags": [
+    "AI",
+    "Decision Making",
+    "Human-AI Collaboration",
+    "Economics"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "观点性短文，概念有启发性但缺乏技术细节与实证数据，适合作为思考素材而非工程参考。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

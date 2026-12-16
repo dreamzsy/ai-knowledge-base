@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-it-s-not-wasted-data-difference-in-training-data-for-humans-vs-ai",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "rss",
+  "source_url": "https://www.namtao.com/it-s-not-wasted-data",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 15 Dec 2026 16:02:29 -0600",
+  "collected_at": "2026-12-16T03:22:01.799666+00:00",
+  "summary": "文章探讨人类与AI在训练数据上的本质差异，指出人类学习依赖少量高质量、具身交互的数据，而AI依赖海量静态文本。作者认为这种差异并非浪费，而是反映了不同的学习范式，并讨论了数据效率、泛化能力与未来训练策略的启示。",
+  "highlights": [
+    "对比人类与AI训练数据的规模、质量与交互方式差异",
+    "指出人类学习的高效性源于具身经验与主动选择，而非数据量",
+    "讨论AI训练中“浪费数据”的误解，强调数据多样性与结构的重要性",
+    "提出对数据效率、课程学习及未来训练范式的思考"
+  ],
+  "tags": [
+    "Training Data",
+    "Data Efficiency",
+    "Machine Learning",
+    "Cognitive Science",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "观点有启发性，但偏重概念讨论，缺乏实证或可落地方法，适合作为思考素材而非直接技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

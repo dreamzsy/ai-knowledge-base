@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "rss",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "author": "openai_blog",
+  "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-16T03:22:13.915388+00:00",
+  "summary": "OpenAI 使用 GPT-6 Cyber 与动态怪异机器编程（Dynamic Weird Machine Programming）评估 NGINX HTTP/2 漏洞，发现部分缺陷的可利用性可能高于此前认知。该方法将程序执行中的非预期状态组合视为可利用的“怪异机器”路径，借助模型动态探索并构造利用链，为漏洞评估与安全研究提供新范式。",
+  "highlights": [
+    "提出动态怪异机器编程方法，将非预期状态组合视为可利用路径进行系统化探索",
+    "GPT-6 Cyber 被用于自动化漏洞评估与利用链构造，展示模型在安全攻防场景的能力",
+    "以 NGINX HTTP/2 漏洞为案例，发现部分缺陷比既有认知更易被可靠利用",
+    "体现 AI 辅助漏洞挖掘从静态分析向动态、组合式利用推理的转变"
+  ],
+  "tags": [
+    "LLM",
+    "Security",
+    "Vulnerability Assessment",
+    "Automated Exploitation",
+    "AI Agent"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "将大模型与怪异机器理论结合用于真实协议漏洞评估，方法新颖且具实践价值，但公开细节有限、可复现性待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

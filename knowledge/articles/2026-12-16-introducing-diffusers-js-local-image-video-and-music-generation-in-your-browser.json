@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/diffusersjs",
+  "author": "huggingface_blog",
+  "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-16T03:22:22.368541+00:00",
+  "summary": "Hugging Face 发布 Diffusers.js，将 Diffusers 生态带到浏览器端，支持在本地进行图像、视频和音乐生成。它基于 WebGPU/ONNX 等浏览器推理能力，让开发者无需后端即可运行扩散模型，兼顾隐私与低延迟，并提供与 Diffusers 风格一致的 API，降低前端集成门槛。",
+  "highlights": [
+    "在浏览器本地运行扩散模型，支持图像、视频、音乐三类生成任务",
+    "无需后端服务器，数据不出本地，兼顾隐私与低延迟",
+    "提供类 Diffusers 的 JavaScript API，便于前端开发者集成",
+    "依托 WebGPU/ONNX 等浏览器推理技术，推动端侧生成式 AI 落地"
+  ],
+  "tags": [
+    "Diffusion",
+    "WebGPU",
+    "ONNX",
+    "Browser AI",
+    "JavaScript"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "将扩散模型推理下沉到浏览器端，隐私友好且降低部署成本，但受限于端侧算力与模型规模，实际生成质量与速度仍待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
