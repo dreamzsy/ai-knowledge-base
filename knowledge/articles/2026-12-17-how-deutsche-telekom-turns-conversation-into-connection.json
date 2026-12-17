@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-how-deutsche-telekom-turns-conversation-into-connection",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "author": "openai_blog",
+  "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-17T14:46:44.622218+00:00",
+  "summary": "德国电信利用 OpenAI 模型和 Codex 将实时 AI 翻译集成到电话通话中，打破语言障碍并加速创新。该案例展示了电信运营商如何借助大模型改造传统语音通信体验，实现跨语言实时沟通，同时通过 AI 辅助开发提升工程效率。",
+  "highlights": [
+    "将 OpenAI 模型嵌入电话通话链路，实现实时语音翻译",
+    "使用 Codex 辅助开发，加速 AI 功能落地与迭代",
+    "面向真实电信场景，解决跨语言通话沟通障碍",
+    "体现企业级 AI 从实验走向生产环境的落地路径"
+  ],
+  "tags": [
+    "LLM",
+    "Speech Translation",
+    "Codex",
+    "Enterprise AI",
+    "Telecom"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "案例展示了实时语音翻译与 AI 辅助开发在电信生产场景的落地，具有参考价值但技术细节披露有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

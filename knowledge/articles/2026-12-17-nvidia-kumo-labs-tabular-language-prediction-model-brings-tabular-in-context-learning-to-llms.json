@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "author": "huggingface_blog",
+  "published_at": "Tue, 15 Dec 2026 18:00:53 GMT",
+  "collected_at": "2026-12-17T14:46:52.382468+00:00",
+  "summary": "NVIDIA 发布 Kumo-Labs 表格语言预测模型，将表格数据转化为语言序列，使 LLM 能通过上下文学习直接处理表格预测任务，无需针对每个数据集重新训练。该模型支持零样本与少样本表格推理，覆盖分类与回归场景，为结构化数据与生成式 AI 的融合提供了新路径。",
+  "highlights": [
+    "将表格行/列序列化为语言 token，实现表格数据的 in-context learning",
+    "无需针对每个数据集微调，支持零样本与少样本预测",
+    "覆盖分类与回归等常见表格任务，可与 LLM 生态直接集成",
+    "由 NVIDIA 发布，面向企业级结构化数据分析场景"
+  ],
+  "tags": [
+    "LLM",
+    "Tabular Data",
+    "In-Context Learning",
+    "Foundation Model"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "将表格预测统一到语言建模范式，工程价值高且落地路径清晰，但尚需验证大规模真实数据上的精度与成本。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

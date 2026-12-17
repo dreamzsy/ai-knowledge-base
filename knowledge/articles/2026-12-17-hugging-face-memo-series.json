@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-hugging-face-memo-series",
+  "title": "Hugging Face Memo Series",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 16 Dec 2026 12:20:44 GMT",
+  "collected_at": "2026-12-17T14:46:49.396802+00:00",
+  "summary": "Hugging Face 发布 Memo 系列安全主题博客，聚焦其平台在模型与数据集托管中的安全实践，涵盖恶意模型检测、供应链风险防护及用户安全使用建议，为开源 AI 生态提供安全参考。",
+  "highlights": [
+    "介绍 Hugging Face 平台针对恶意模型与数据集的检测机制",
+    "讨论开源 AI 供应链中的安全风险与防护策略",
+    "提供用户上传与使用模型时的安全最佳实践",
+    "属于 Memo 系列，强调平台安全透明度与生态治理"
+  ],
+  "tags": [
+    "Security",
+    "Model Hub",
+    "Supply Chain",
+    "Open Source AI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容对开源 AI 平台安全实践有参考价值，但偏重平台自身说明，技术深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

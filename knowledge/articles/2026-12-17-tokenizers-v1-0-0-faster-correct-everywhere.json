@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-tokenizers-v1-0-0-faster-correct-everywhere",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "author": "huggingface_blog",
+  "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-17T14:46:50.908286+00:00",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，这是该分词库的首个稳定版本，主打更快、更正确、跨平台一致。新版本重构了核心实现，提升分词速度与正确性，并统一了各语言绑定与运行环境的行为，为 LLM 训练和推理提供更可靠的基础设施。",
+  "highlights": [
+    "首个稳定版 v1.0.0，API 趋于稳定，适合生产环境使用",
+    "性能优化：分词速度显著提升，降低大模型训练与推理的数据预处理开销",
+    "正确性改进：修复边界情况与编码一致性问题，减少分词错误",
+    "跨平台一致：各语言绑定与运行环境行为统一，便于多端部署"
+  ],
+  "tags": [
+    "Tokenization",
+    "LLM",
+    "NLP",
+    "HuggingFace",
+    "Library"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "作为 LLM 生态关键基础库的首个稳定版本，性能与正确性提升具有广泛实用价值，但属于基础设施更新而非范式创新。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

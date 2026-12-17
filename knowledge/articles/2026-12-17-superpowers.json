@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-superpowers",
+  "title": "obra/superpowers",
+  "source": "github_trending",
+  "source_url": "https://github.com/obra/superpowers",
+  "author": "obra",
+  "published_at": "2025-10-09T19:45:18Z",
+  "collected_at": "2026-12-17T14:45:59.880480+00:00",
+  "summary": "obra/superpowers 是一个面向 AI 编程代理的技能框架与软件开发方法论，旨在让代理以可复用、可组合的技能完成真实工程任务。项目强调将开发流程拆解为结构化技能，配合工作流与规范，使代理在编码、测试、重构等环节更可靠、可验证，而非依赖一次性提示词。",
+  "highlights": [
+    "提出以“技能”为核心的代理能力组织方式，支持复用与组合",
+    "将软件开发方法论编码进代理工作流，提升任务可验证性",
+    "面向真实工程场景，强调流程规范而非单次提示词",
+    "开源项目，可作为构建自定义代理技能体系的参考实现"
+  ],
+  "tags": [
+    "Agent",
+    "Framework",
+    "AI Coding",
+    "Workflow",
+    "Methodology"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "思路清晰且切中代理工程化痛点，但项目成熟度与生态影响仍需观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 339545,
+    "language": "Shell"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-perfectted-is-making-ai-everyone-s-advantage",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/perfectted",
+  "author": "openai_blog",
+  "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-17T14:46:43.151391+00:00",
+  "summary": "PerfectTed 是一家全球抹茶品牌，利用 ChatGPT、Codex 和 OpenAI API 提升团队创造力、自动化工作流程，并赋能团队规模化运营。该案例展示了 AI 工具在消费品品牌中的实际应用，强调 AI 如何成为全员优势。",
+  "highlights": [
+    "使用 ChatGPT 和 Codex 激发创意并自动化日常任务",
+    "通过 OpenAI API 集成 AI 能力到业务流程中",
+    "赋能团队协作，支持全球品牌规模化扩张",
+    "案例体现 AI 在非技术型消费品公司中的落地价值"
+  ],
+  "tags": [
+    "LLM",
+    "OpenAI API",
+    "Workflow Automation",
+    "Business Case"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "案例展示了 AI 在消费品品牌中的实用场景，但技术深度有限，主要作为营销型客户故事。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

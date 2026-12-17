@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-horb-of-the-mivvel",
+  "title": "horb of the mivvel",
+  "source": "rss",
+  "source_url": "https://dn42.burble.com/additional/horb/",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 14 Dec 2026 03:48:46 -0600",
+  "collected_at": "2026-12-17T14:46:33.224040+00:00",
+  "summary": "该链接指向 dn42 社区（burble.com）的一个附加页面，标题为“horb of the mivvel”，内容仅包含指向 lobste.rs 讨论帖的 Comments 链接，未提供实质技术说明。dn42 是一个基于 VPN 的实验性去中心化网络，但本条目本身信息量极低，难以判断具体主题。",
+  "highlights": [
+    "页面仅含一个指向 lobste.rs 讨论帖的 Comments 链接",
+    "托管于 dn42 实验性去中心化网络相关域名",
+    "缺乏正文描述，无法确认具体技术内容",
+    "信息密度极低，需依赖外部讨论帖获取上下文"
+  ],
+  "tags": [
+    "dn42",
+    "Decentralized Network",
+    "Link Only",
+    "Low Information"
+  ],
+  "language": "zh",
+  "score": 0.12,
+  "score_reason": "内容几乎为空，仅有外部评论链接，缺乏可分析的技术实质。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

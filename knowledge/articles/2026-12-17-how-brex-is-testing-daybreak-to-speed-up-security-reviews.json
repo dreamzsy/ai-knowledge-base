@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-how-brex-is-testing-daybreak-to-speed-up-security-reviews",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "author": "openai_blog",
+  "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-17T14:46:46.120863+00:00",
+  "summary": "Brex 正在应用安全团队中测试 OpenAI 的 Daybreak 工具，用于加速安全审查流程。其信任负责人分享了工程师在早期审查阶段如何利用该工具对告警进行优先级排序的经验，展示了 AI 辅助安全运营的初步实践。",
+  "highlights": [
+    "Brex 在应用安全场景中试点 Daybreak，探索 AI 加速安全审查",
+    "重点在于早期审查阶段对安全告警进行优先级排序",
+    "由 Brex 信任负责人分享工程师的实际使用经验与学习",
+    "属于 OpenAI 企业客户案例，体现 AI 在安全运营中的落地"
+  ],
+  "tags": [
+    "AI Security",
+    "Security Review",
+    "Alert Triage",
+    "Enterprise AI",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于企业客户案例分享，展示了 AI 在安全告警排序中的实际应用，但缺乏具体技术细节与量化效果数据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

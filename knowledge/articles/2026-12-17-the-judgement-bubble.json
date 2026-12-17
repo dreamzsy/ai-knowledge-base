@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-the-judgement-bubble",
+  "title": "The judgement bubble",
+  "source": "rss",
+  "source_url": "https://openai.com/index/the-judgement-bubble",
+  "author": "openai_blog",
+  "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+  "collected_at": "2026-12-17T14:46:47.969720+00:00",
+  "summary": "OpenAI 发布文章《The judgement bubble》，作者 Hemanth Asirvatham 与 Elliott Mokski 探讨在超级智能 AI 时代，获取建议的成本下降为何反而为人类判断力留出空间。文章提出“判断力泡沫”概念，认为 AI 虽能提供海量建议，但采纳建议的代价与责任仍由人类承担，因此人类判断的价值不会被完全替代，反而可能被放大。",
+  "highlights": [
+    "提出“判断力泡沫”概念，讨论超级智能 AI 下人类判断力的定位",
+    "核心论点：获取建议成本降低，但采纳建议的代价与责任仍由人类承担",
+    "强调 AI 建议与人类决策责任之间的结构性差异",
+    "从经济学视角分析 AI 时代人类判断力的不可替代性"
+  ],
+  "tags": [
+    "AI",
+    "Human Judgment",
+    "Decision Making",
+    "Superintelligence",
+    "AI Economics"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "观点具有启发性，从责任与成本角度重新审视人机分工，但属概念性论述，缺乏实证数据与可落地方法。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

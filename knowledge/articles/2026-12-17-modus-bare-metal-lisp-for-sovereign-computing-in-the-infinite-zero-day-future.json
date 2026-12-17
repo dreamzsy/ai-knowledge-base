@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-modus-bare-metal-lisp-for-sovereign-computing-in-the-infinite-zero-day-future",
+  "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+  "source": "rss",
+  "source_url": "https://modus-lisp.github.io/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 15 Dec 2026 16:52:29 -0600",
+  "collected_at": "2026-12-17T14:46:30.021646+00:00",
+  "summary": "modus 是一个自举的 Common Lisp 实现，可直接在裸机或 QEMU 上启动进入 Lisp REPL，内置网络、SSH 与密码学支持，无需底层操作系统；同时可作为 SBCL 兼容命令运行于 Linux、Windows 和 macOS。其编译器面向可移植虚拟机 MVM，并提供九种 CPU 架构的原生翻译器。",
+  "highlights": [
+    "裸机启动：直接在硬件或 QEMU 上运行，无操作系统层，进入带网络/SSH/加密的 Lisp REPL",
+    "自举 Common Lisp：编译器与运行时自托管，兼容 SBCL 命令接口",
+    "可移植虚拟机 MVM：编译器目标为 MVM，支持九种 CPU 架构的原生翻译",
+    "跨平台宿主运行：可在 Linux、Windows、macOS 上作为普通命令使用"
+  ],
+  "tags": [
+    "Lisp",
+    "Bare Metal",
+    "Compiler",
+    "Virtual Machine",
+    "Self-Hosting"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "在裸机 Lisp 与多架构编译器方向具有较高技术新颖性和自举完整性，但生态与实用性仍待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
