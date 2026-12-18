@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-it-s-not-wasted-data-difference-in-training-data-for-humans-vs-ai",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "rss",
+  "source_url": "https://www.namtao.com/it-s-not-wasted-data",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 15 Dec 2026 16:02:29 -0600",
+  "collected_at": "2026-12-18T14:31:59.928775+00:00",
+  "summary": "文章探讨人类与AI在训练数据上的本质差异，指出为人类设计的教育数据（如教材、习题）未必适合AI训练，反之亦然。作者强调应重新审视“浪费数据”的观念，理解不同学习主体的数据需求，对数据策展与模型训练策略具有启发意义。",
+  "highlights": [
+    "对比人类学习与AI训练在数据选择、结构与目标上的根本差异",
+    "指出直接套用人类教育数据训练AI可能低效甚至误导",
+    "提出“数据是否浪费”取决于学习主体与任务目标，而非数据本身",
+    "为数据策展、课程设计与模型训练策略提供反思视角"
+  ],
+  "tags": [
+    "Training Data",
+    "Data Curation",
+    "LLM",
+    "Machine Learning",
+    "AI Education"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "观点有启发性但偏概念性讨论，缺乏实证或可复现方法，适合作为数据策略的思考参考。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

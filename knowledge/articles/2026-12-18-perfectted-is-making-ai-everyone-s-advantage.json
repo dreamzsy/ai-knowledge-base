@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-perfectted-is-making-ai-everyone-s-advantage",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/perfectted",
+  "author": "openai_blog",
+  "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-18T14:32:10.066723+00:00",
+  "summary": "OpenAI 商业客户案例，介绍抹茶品牌 PerfectTed 如何借助 ChatGPT、Codex 和 OpenAI API 提升创意、自动化工作流并赋能团队，以支撑全球业务扩张。内容偏营销叙事，展示 AI 在品牌运营、内容创作与流程自动化中的实际应用，但缺少技术架构与量化效果细节。",
+  "highlights": [
+    "展示 ChatGPT、Codex 与 OpenAI API 在品牌运营中的组合使用场景",
+    "强调 AI 赋能团队创意与工作流自动化，而非单点工具替代",
+    "面向全球扩张的抹茶品牌，体现 AI 在中小企业规模化中的应用",
+    "属于客户故事型内容，技术实现与效果数据披露有限"
+  ],
+  "tags": [
+    "LLM",
+    "OpenAI API",
+    "Codex",
+    "Workflow Automation",
+    "Case Study"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "案例展示了 AI 在品牌运营中的落地方式，但缺乏技术细节与可量化收益，参考价值中等。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss",
+    "title": "What are the Countermeasures?",
+    "url": "https://www.massicotte.org/blog/countermeasures/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 17 Dec 2026 14:08:36 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.&lt;/p&gt; &lt;p&gt;Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional endomorphisms) than P-256 and Ec25519.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 16 Dec 2026 06:11:31 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 15 Dec 2026 16:52:29 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 15 Dec 2026 16:02:29 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "author": "openai_blog",
+    "summary_raw": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "author": "openai_blog",
+    "summary_raw": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "author": "openai_blog",
+    "summary_raw": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "extra": {}
+  }
+]

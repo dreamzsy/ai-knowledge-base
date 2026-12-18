@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-global-post-election-report",
+  "title": "Global post-election report",
+  "source": "rss",
+  "source_url": "https://openai.com/index/global-post-election-report",
+  "author": "openai_blog",
+  "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+  "collected_at": "2026-12-18T14:32:08.527380+00:00",
+  "summary": "OpenAI 发布全球选举后报告，回顾 ChatGPT 在 2026 年选举期间如何帮助选民获取可靠信息，并介绍其遏制 AI 滥用、保护选举系统的相关举措。",
+  "highlights": [
+    "总结 ChatGPT 在选举期间为选民提供可靠信息的作用",
+    "披露 OpenAI 遏制 AI 滥用、防范选举干预的具体措施",
+    "聚焦 AI 平台与选举系统安全之间的协作与治理",
+    "属于政策与安全透明度报告，而非技术发布"
+  ],
+  "tags": [
+    "AI Safety",
+    "Election Integrity",
+    "Policy",
+    "ChatGPT",
+    "Misinformation"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "内容偏政策与安全透明度，对 AI 治理有参考价值，但缺乏可直接复用的技术细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
