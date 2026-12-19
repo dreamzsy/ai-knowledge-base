@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-19-what-are-the-countermeasures",
+  "title": "What are the Countermeasures?",
+  "source": "rss",
+  "source_url": "https://www.massicotte.org/blog/countermeasures/",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 17 Dec 2026 14:08:36 -0600",
+  "collected_at": "2026-12-19T13:45:07.495411+00:00",
+  "summary": "该文为 Lobsters 社区讨论帖，标题为“What are the Countermeasures?”，正文仅含指向讨论页的链接，未提供实质技术内容。",
+  "highlights": [
+    "内容为社区讨论入口链接，缺乏正文信息",
+    "标题指向“对策”主题，但具体领域未说明",
+    "无可提取的技术方案、代码或数据",
+    "信息量极低，无法判断实际技术价值"
+  ],
+  "tags": [
+    "Discussion",
+    "Community",
+    "Link-Only"
+  ],
+  "language": "zh",
+  "score": 0.05,
+  "score_reason": "仅有标题和讨论链接，无任何可分析的技术实质内容。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

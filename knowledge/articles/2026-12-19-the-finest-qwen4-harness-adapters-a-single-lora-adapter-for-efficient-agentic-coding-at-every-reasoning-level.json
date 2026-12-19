@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-19-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-coding-at-every-reasoning-level",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "author": "huggingface_blog",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-19T13:45:24.196231+00:00",
+  "summary": "该博客介绍面向 Qwen4 的 harness 适配器方案：通过单个 LoRA 适配器，在不同推理强度（reasoning level）下实现高效的 agentic coding。核心思路是用一个轻量适配器替代多套专用模型，降低部署与切换成本，同时保持代码智能体在规划、工具调用和代码生成上的表现。",
+  "highlights": [
+    "单一 LoRA 适配器覆盖多个推理强度档位，避免为每档维护独立模型",
+    "面向 agentic coding 场景，兼顾规划、工具调用与代码生成能力",
+    "以参数高效微调降低显存与部署开销，便于在 harness 中动态切换推理预算",
+    "提供 Hugging Face 上的适配器与使用方式，可直接接入现有推理框架"
+  ],
+  "tags": [
+    "LoRA",
+    "Agent",
+    "Code Generation",
+    "PEFT",
+    "Qwen"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "思路实用且工程价值明确，但属于适配器层面的优化，影响范围限于 Qwen4 生态与 agentic coding 场景。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

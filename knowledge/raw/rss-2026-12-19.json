@@ -1,0 +1,164 @@
+[
+  {
+    "source": "rss",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 591 # Comments: 618",
+    "published_at": "Sat, 19 Dec 2026 01:45:19 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Lies, damned lies, and AI benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 534 # Comments: 188",
+    "published_at": "Fri, 18 Dec 2026 08:44:07 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "What Was AlphaFold?",
+    "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/rwmfbm/what_was_alphafold\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 18 Dec 2026 20:15:37 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 18 Dec 2026 20:07:26 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "A Cascaded Approach to Duplex Problems",
+    "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 18 Dec 2026 17:29:52 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "What are the Countermeasures?",
+    "url": "https://www.massicotte.org/blog/countermeasures/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 17 Dec 2026 14:08:36 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "author": "openai_blog",
+    "summary_raw": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "author": "openai_blog",
+    "summary_raw": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "author": "openai_blog",
+    "summary_raw": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "extra": {}
+  }
+]

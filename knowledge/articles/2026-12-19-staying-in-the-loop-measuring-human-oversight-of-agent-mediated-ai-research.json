@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-19-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": "rss",
+  "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+  "author": "openai_blog",
+  "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
+  "collected_at": "2026-12-19T13:45:15.986615+00:00",
+  "summary": "OpenAI 发布研究，量化人类对 AI 研究代理的监督程度。通过追踪 Codex 在设计实验时做出的决策，并统计研究人员能识别这些决策的频率，评估人类能否有效保持对代理介导的 AI 研究的控制。",
+  "highlights": [
+    "提出衡量人类对 AI 研究代理监督程度的方法框架",
+    "追踪 Codex 在实验设计中的具体决策过程",
+    "统计研究人员识别代理决策的频率，量化监督有效性",
+    "关注代理介导研究中的可控性与透明度问题"
+  ],
+  "tags": [
+    "AI Safety",
+    "Human Oversight",
+    "Agent",
+    "Evaluation",
+    "Codex"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "该研究为 AI 代理监督提供了可量化的评估视角，对安全与可控性有实际意义，但具体方法细节与结论尚需更多公开数据验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-lies-damned-lies-and-ai-benchmarks",
+  "title": "Lies, damned lies, and AI benchmarks",
+  "source": "rss",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "author": "hacker_news_best",
+  "published_at": "Fri, 18 Dec 2026 08:44:07 +0000",
+  "collected_at": "2026-12-19T13:45:01.269795+00:00",
+  "summary": "本文批评当前 AI 基准测试的失真问题，指出排行榜分数常被过度解读，模型在真实场景中的表现与基准成绩存在显著差距。作者结合案例说明基准设计、数据污染和评测方式如何扭曲结论，呼吁关注实际任务验证而非单一分数，并给出更审慎的评估建议。",
+  "highlights": [
+    "基准分数与真实场景表现脱节，排行榜易误导选型决策",
+    "数据污染与评测设计缺陷会系统性抬高模型成绩",
+    "呼吁以任务级验证和人工评估替代单一基准指标",
+    "强调基准应服务于工程决策，而非营销叙事"
+  ],
+  "tags": [
+    "AI Benchmarks",
+    "LLM Evaluation",
+    "Model Assessment",
+    "Data Contamination"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "对 AI 评测失真问题有实践价值，但属观点性评论而非可复现的技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
