@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-20-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2026-12-20T13:57:17.180684+00:00",
+  "summary": "mattpocock/skills 是工程师 Matt Pocock 公开的个人 .agents 目录，汇集了用于 AI 编程代理的实用技能（Skills）。这些技能以 Markdown 文件形式组织，旨在让 AI 代理更高效地完成代码生成、重构、测试等真实工程任务，体现了“面向真实工程师”的务实风格。项目结构清晰，可直接复用或参考，适合希望定制 AI 代理工作流的开发者。",
+  "highlights": [
+    "来自资深工程师真实 .agents 目录的实战技能集合",
+    "以 Markdown 形式组织，便于 AI 代理直接读取和执行",
+    "聚焦代码生成、重构、测试等真实工程场景",
+    "结构清晰，可直接复用或作为自定义代理工作流的参考"
+  ],
+  "tags": [
+    "AI Agent",
+    "Prompt Engineering",
+    "Developer Tools",
+    "Workflow"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容实用且来自一线工程师实践，但规模较小、偏向个人配置，通用性和影响力有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 353534,
+    "language": "Shell"
+  }
+}

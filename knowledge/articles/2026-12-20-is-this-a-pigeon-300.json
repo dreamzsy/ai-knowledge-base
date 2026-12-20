@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-20-is-this-a-pigeon-300",
+  "title": "Is this a pigeon? (×300)",
+  "source": "rss",
+  "source_url": "https://johnlian.net/posts/wingdex/",
+  "author": "lobsters_ai",
+  "published_at": "Sat, 19 Dec 2026 20:30:47 -0600",
+  "collected_at": "2026-12-20T13:57:47.074681+00:00",
+  "summary": "作者用约300张鸟类图片构建了一个“翼指数”（Wingdex）图像检索/分类小项目，通过特征提取与相似度匹配实现“这是鸽子吗”的识别，并分享了数据收集、模型选择与工程实现中的经验与踩坑。",
+  "highlights": [
+    "以约300张鸟类图片构建轻量级图像检索/分类数据集",
+    "实现“这是鸽子吗”的相似度匹配与识别流程",
+    "分享数据采集、特征提取与模型选型的实践经验",
+    "展示个人项目级别的端到端图像识别工程实现"
+  ],
+  "tags": [
+    "Computer Vision",
+    "Image Retrieval",
+    "Classification",
+    "Side Project"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "内容为有趣的个人图像识别实践，工程经验有一定参考价值，但规模小、技术深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

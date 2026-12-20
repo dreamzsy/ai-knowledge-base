@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-20-granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+  "collected_at": "2026-12-20T13:58:11.455143+00:00",
+  "summary": "IBM 发布 Granite Switch 4.1.2，一个用于增强前沿大模型的模型切换/路由组件。它通过判断请求复杂度，将简单任务交给轻量模型、复杂任务交给前沿模型，从而在保持输出质量的同时降低推理成本与延迟，并支持与现有模型栈集成。",
+  "highlights": [
+    "提供模型切换/路由能力，按任务难度动态选择轻量或前沿模型",
+    "目标是在不牺牲质量的前提下降低推理成本与延迟",
+    "面向前沿模型的增强组件，可与现有模型调用栈集成",
+    "属于 IBM Granite 开源模型家族的新版本迭代"
+  ],
+  "tags": [
+    "LLM",
+    "Model Routing",
+    "Inference Optimization",
+    "Granite",
+    "Cost Reduction"
+  ],
+  "language": "zh",
+  "score": 0.68,
+  "score_reason": "模型路由是降低大模型推理成本的有效工程手段，但该版本为小版本迭代，创新性与影响范围有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

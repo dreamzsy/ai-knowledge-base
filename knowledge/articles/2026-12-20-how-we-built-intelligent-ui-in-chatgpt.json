@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-20-how-we-built-intelligent-ui-in-chatgpt",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "author": "openai_blog",
+  "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+  "collected_at": "2026-12-20T13:58:00.505092+00:00",
+  "summary": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的构建方式：采用新的响应格式，配合服务端编译器、客户端运行时和平台原生渲染器，实现模型输出到界面组件的端到端链路，使 ChatGPT 能按需生成并渲染交互式 UI。",
+  "highlights": [
+    "提出新的响应格式，用于描述模型生成的界面结构与交互意图",
+    "服务端编译器将模型输出转换为可执行的 UI 描述",
+    "客户端运行时负责解析、状态管理与事件处理",
+    "平台原生渲染器保证跨端一致性与性能"
+  ],
+  "tags": [
+    "LLM",
+    "UI",
+    "Generative UI",
+    "Compiler",
+    "Runtime"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "展示了生成式 UI 的完整工程架构，对构建模型驱动界面有较高参考价值，但细节深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

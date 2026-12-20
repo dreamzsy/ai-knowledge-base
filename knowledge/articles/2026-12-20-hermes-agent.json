@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-20-hermes-agent",
+  "title": "NousResearch/hermes-agent",
+  "source": "github_trending",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "author": "NousResearch",
+  "published_at": "2025-07-22T22:22:28Z",
+  "collected_at": "2026-12-20T13:57:24.009449+00:00",
+  "summary": "NousResearch 开源的 hermes-agent 是一个强调可扩展与持续演进的通用智能体项目，主打“随你成长”的理念。仓库提供智能体框架与工具调用能力，面向开发者构建可定制、可迭代的 Agent 应用，适合研究型与实验性场景。",
+  "highlights": [
+    "NousResearch 官方开源，聚焦通用 Agent 能力",
+    "强调可扩展与持续演进，支持按需定制智能体行为",
+    "面向开发者，适合研究与实验性 Agent 应用构建"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Framework",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "来自知名研究机构的 Agent 框架，理念清晰但仓库描述简略、生态与文档成熟度尚待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 274735,
+    "language": "Python"
+  }
+}

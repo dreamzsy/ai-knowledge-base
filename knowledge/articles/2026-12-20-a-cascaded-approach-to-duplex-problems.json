@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-20-a-cascaded-approach-to-duplex-problems",
+  "title": "A Cascaded Approach to Duplex Problems",
+  "source": "rss",
+  "source_url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 18 Dec 2026 17:29:52 -0600",
+  "collected_at": "2026-12-20T13:57:51.977996+00:00",
+  "summary": "文章介绍一种级联式（cascaded）方法来解决语音对话中的双工（duplex）问题，即模型需在持续聆听用户输入的同时生成响应。作者讨论了将任务拆分为多个阶段或模块的架构思路，以降低全双工建模的复杂度，并分析其延迟、打断处理与工程权衡。",
+  "highlights": [
+    "提出级联式架构处理全双工语音交互问题",
+    "将双工任务拆解为多个阶段以降低建模复杂度",
+    "讨论延迟、用户打断与实时响应等工程权衡",
+    "面向语音 Agent 的实用架构设计思路"
+  ],
+  "tags": [
+    "Speech",
+    "Duplex",
+    "Voice Agent",
+    "Architecture",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.68,
+  "score_reason": "对全双工语音交互的架构设计有实用参考价值，但属于工程经验分享而非突破性技术。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

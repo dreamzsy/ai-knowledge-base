@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-20-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "author": "openai_blog",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-20T13:58:04.206810+00:00",
+  "summary": "OpenAI 商业客户案例：小型财富管理公司 Abundance Wealth Counselors 将 ChatGPT、Codex 与 dots 结合，用于自动化文书处理、构建定制工具，并在问题扩大前提前发现风险，展示了中小型金融机构落地 AI 的实践路径。",
+  "highlights": [
+    "以 ChatGPT 处理日常文书与信息整理，降低人工重复劳动",
+    "借助 Codex 构建内部定制工具，弥补小团队工程能力不足",
+    "通过 dots 等工具在问题演变为风险前进行早期识别",
+    "面向小型财富管理机构的 AI 落地场景，强调流程自动化与风险前置"
+  ],
+  "tags": [
+    "LLM",
+    "Codex",
+    "Enterprise AI",
+    "Automation",
+    "FinTech"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "案例具体展示了中小金融机构组合使用多种 AI 工具的实际做法，但偏营销叙事、缺少量化效果数据，参考价值中等。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

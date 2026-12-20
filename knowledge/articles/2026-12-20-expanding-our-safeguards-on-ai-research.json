@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-20-expanding-our-safeguards-on-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "source": "rss",
+  "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "author": "hacker_news_best",
+  "published_at": "Sat, 19 Dec 2026 01:45:19 +0000",
+  "collected_at": "2026-12-20T13:57:45.764091+00:00",
+  "summary": "Anthropic 宣布扩展其 AI 研究安全防护措施，针对可能被滥用的研究领域（如生物、网络攻击等）建立更严格的访问与审查机制。文章引发 Hacker News 上 800 余条评论，讨论集中在安全与开放研究之间的平衡、审查边界及对学术自由的影响。",
+  "highlights": [
+    "Anthropic 扩大对高风险 AI 研究领域的访问限制与审查范围",
+    "涉及生物安全、网络攻击等潜在滥用场景的防护升级",
+    "HN 讨论热烈（789 分、802 条评论），争议聚焦安全与开放研究的张力",
+    "反映头部 AI 实验室在能力提升同时强化滥用防护的趋势"
+  ],
+  "tags": [
+    "AI Safety",
+    "Policy",
+    "LLM",
+    "Research Governance"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "头部实验室的安全政策动向具有行业参考价值，但内容偏政策声明而非技术突破，且争议性较强。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

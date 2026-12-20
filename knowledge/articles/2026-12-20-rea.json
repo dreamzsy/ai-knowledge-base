@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-20-rea",
+  "title": "morluto/rea",
+  "source": "github_trending",
+  "source_url": "https://github.com/morluto/rea",
+  "author": "morluto",
+  "published_at": "2026-04-14T00:51:32Z",
+  "collected_at": "2026-12-20T13:57:13.794713+00:00",
+  "summary": "morluto/rea 是一个面向逆向工程的开源工具项目，宣称可对应用行为乃至原生二进制文件进行逆向分析，并支持“重新构想”一切。项目提供 Discord 社区支持，但当前描述较为宽泛，缺乏具体技术细节和文档说明。",
+  "highlights": [
+    "支持从应用行为到原生二进制文件的多层次逆向工程",
+    "项目定位为通用逆向工具，强调“RE anything”的广泛适用性",
+    "提供 Discord 社区用于交流与支持",
+    "仓库描述简略，具体功能与实现细节尚不明确"
+  ],
+  "tags": [
+    "Reverse Engineering",
+    "Binary Analysis",
+    "Security",
+    "Tooling"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "项目概念有吸引力但描述过于笼统，缺乏可验证的技术细节与文档，实际价值有待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 505285,
+    "language": "TypeScript"
+  }
+}
