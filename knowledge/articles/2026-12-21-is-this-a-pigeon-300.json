@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-is-this-a-pigeon-300",
+  "title": "Is this a pigeon? (×300)",
+  "source": "rss",
+  "source_url": "https://johnlian.net/posts/wingdex/",
+  "author": "lobsters_ai",
+  "published_at": "Sat, 19 Dec 2026 20:30:47 -0600",
+  "collected_at": "2026-12-21T17:26:35.784762+00:00",
+  "summary": "这是一篇个人技术博客文章，标题为“Is this a pigeon? (×300)”，内容围绕对300张鸽子图片进行识别或分类的实践展开，涉及图像识别、数据集处理或机器学习实验。文章链接来自 Lobsters 社区讨论，属于开发者分享的趣味性技术实验记录，具体技术细节需访问原文获取。",
+  "highlights": [
+    "以300张鸽子图片为对象的图像识别/分类实验",
+    "来自 Lobsters 社区的技术讨论与分享",
+    "个人博客形式记录机器学习或计算机视觉实践",
+    "标题借用经典“Is this a pigeon?”梗，兼具趣味性与技术性"
+  ],
+  "tags": [
+    "Computer Vision",
+    "Image Classification",
+    "Machine Learning",
+    "Blog"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "属于趣味性个人实验记录，技术深度和通用参考价值有限，但作为图像分类实践案例有一定启发意义。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

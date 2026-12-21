@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-what-was-alphafold",
+  "title": "What Was AlphaFold?",
+  "source": "rss",
+  "source_url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 18 Dec 2026 20:15:37 -0600",
+  "collected_at": "2026-12-21T17:26:38.078421+00:00",
+  "summary": "文章回顾 AlphaFold 的历史与影响，探讨其从蛋白质结构预测突破到成为科学基础设施的过程，并反思其在生物医学研究中的实际价值与局限。",
+  "highlights": [
+    "梳理 AlphaFold 从竞赛到实用工具的演进路径",
+    "分析其对结构生物学研究范式的改变",
+    "讨论 AlphaFold 的局限性与未解决问题",
+    "反思 AI 在基础科学中的角色与影响"
+  ],
+  "tags": [
+    "AlphaFold",
+    "Protein Structure",
+    "AI for Science",
+    "Bioinformatics"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容具有回顾与反思价值，但偏重观点讨论，技术细节和可操作性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

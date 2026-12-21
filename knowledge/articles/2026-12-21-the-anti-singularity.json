@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-the-anti-singularity",
+  "title": "The Anti-Singularity",
+  "source": "rss",
+  "source_url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+  "author": "lobsters_ai",
+  "published_at": "Mon, 21 Dec 2026 10:39:23 -0600",
+  "collected_at": "2026-12-21T17:26:34.431894+00:00",
+  "summary": "这是哥伦比亚大学数学教授 Peter Woit 在博客 Not Even Wrong 上发表的评论文章《The Anti-Singularity》，讨论 AI 领域“奇点”叙事的反面观点，质疑通用人工智能即将到来及技术指数级爆发的假设，并关联到 Lobsters 社区讨论。内容偏思辨与科学哲学，不涉及具体技术实现。",
+  "highlights": [
+    "从数学与物理学视角质疑 AI 奇点叙事的合理性",
+    "讨论技术指数增长假设的局限与反例",
+    "属于科学评论/思辨类内容，非工程实践或代码项目",
+    "附带 Lobsters 社区讨论链接，可延伸阅读多方观点"
+  ],
+  "tags": [
+    "AI",
+    "Singularity",
+    "AGI",
+    "Science Commentary"
+  ],
+  "language": "zh",
+  "score": 0.32,
+  "score_reason": "观点性评论文章，对 AI 技术选型与工程落地参考价值有限，主要适合作为思辨性阅读。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

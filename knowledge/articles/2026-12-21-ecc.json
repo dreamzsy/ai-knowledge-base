@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-21-ecc",
+  "title": "affaan-m/ECC",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "author": "affaan-m",
+  "published_at": "2026-01-18T00:51:51Z",
+  "collected_at": "2026-12-21T17:26:11.699151+00:00",
+  "summary": "ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等编码代理的 harness 性能优化系统，围绕技能（Skills）、直觉（Instincts）、记忆、安全与研究优先的开发流程构建，旨在提升代理在真实工程任务中的表现与可控性。",
+  "highlights": [
+    "为多种编码代理（Claude Code、Codex、Opencode、Cursor）提供统一的 harness 优化层",
+    "引入 Skills 与 Instincts 机制，强化代理的行为规范与经验复用",
+    "集成记忆与安全模块，兼顾上下文持久化与执行风险控制",
+    "强调 research-first 开发范式，先调研再动手以降低错误率"
+  ],
+  "tags": [
+    "Agent",
+    "Coding Agent",
+    "Harness",
+    "Memory",
+    "Security"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "方向切中编码代理工程化的痛点（记忆、安全、技能复用），但项目较新、生态验证与文档成熟度尚待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 326143,
+    "language": "JavaScript"
+  }
+}

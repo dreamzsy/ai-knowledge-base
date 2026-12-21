@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-gpt-ada-helps-physicists-make-progress-on-decades-old-problems",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "source": "rss",
+  "source_url": "https://openai.com/index/gpt-ada-physics",
+  "author": "openai_blog",
+  "published_at": "Mon, 21 Dec 2026 06:00:00 GMT",
+  "collected_at": "2026-12-21T17:26:46.608385+00:00",
+  "summary": "OpenAI 发布 GPT-Ada 在物理学研究中的应用案例：两篇预印本论文中，物理学家借助 GPT-Ada 对加速膨胀宇宙进行建模，并在实时模拟标准模型方面取得进展，展示了 AI 辅助解决数十年未解物理难题的潜力。",
+  "highlights": [
+    "GPT-Ada 被用于加速膨胀宇宙的建模研究，形成两篇预印本论文成果",
+    "研究目标包括向实时模拟标准模型（Standard Model）推进",
+    "体现 AI 作为科研协作者在基础物理领域的实际产出，而非通用问答",
+    "面向长期悬而未决的物理学问题，强调方法层面的突破而非单一结论"
+  ],
+  "tags": [
+    "LLM",
+    "Scientific Discovery",
+    "Physics",
+    "AI for Science"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "展示了 LLM 在基础物理科研中的真实应用与论文级产出，但细节与可复现性依赖预印本，尚待同行评审验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

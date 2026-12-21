@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-the-next-generation-of-game-development",
+  "title": "The next generation of game development",
+  "source": "rss",
+  "source_url": "https://openai.com/index/next-generation-game-development",
+  "author": "openai_blog",
+  "published_at": "Mon, 21 Dec 2026 05:44:00 GMT",
+  "collected_at": "2026-12-21T17:26:47.921820+00:00",
+  "summary": "OpenAI 使用 GPT-Ada 在两周内开发了两款游戏：与电影制作人合作改编 CRITTERZ，并从零构建 Bite Size Town。该案例展示了生成式 AI 在游戏设计、代码编写和内容创作中的加速作用，体现了 AI 辅助游戏开发的可行性。",
+  "highlights": [
+    "GPT-Ada 在两周内完成两款游戏开发，体现 AI 对游戏制作流程的加速",
+    "CRITTERZ 由 OpenAI 与电影制作人合作改编，展示跨领域协作",
+    "Bite Size Town 从零构建，验证 AI 独立生成游戏内容的能力",
+    "案例为生成式 AI 在游戏开发中的应用提供实践参考"
+  ],
+  "tags": [
+    "Generative AI",
+    "Game Development",
+    "GPT",
+    "AI-Assisted Coding"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "展示了生成式 AI 在游戏开发中的实际应用与效率提升，但案例细节和可复现性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

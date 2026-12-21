@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-21-ui-ux-pro-max-skill",
+  "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "author": "nextlevelbuilder",
+  "published_at": "2025-11-30T11:36:31Z",
+  "collected_at": "2026-12-21T17:26:30.898196+00:00",
+  "summary": "该项目是一个AI技能（skill），旨在为跨平台构建专业UI/UX提供设计智能。它通过封装设计规则、组件模式和最佳实践，帮助AI助手生成更符合专业标准的界面代码，覆盖Web、移动端等多平台场景，降低AI生成UI的随意性，提升设计一致性与可用性。",
+  "highlights": [
+    "为AI助手注入UI/UX设计智能，提升生成界面的专业度",
+    "支持多平台（Web、移动端等）的界面构建指导",
+    "封装设计规则与组件模式，减少AI生成UI的随意性",
+    "以skill形式集成，便于在AI工作流中复用"
+  ],
+  "tags": [
+    "AI",
+    "UI/UX",
+    "Design System",
+    "Skill",
+    "Code Generation"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "切中AI生成UI缺乏设计规范的实际痛点，但项目成熟度与生态影响力尚待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 166391,
+    "language": "Python"
+  }
+}
