@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-la-faute-l-algo",
+  "title": "La Faute à L'Algo",
+  "source": "rss",
+  "source_url": "https://vimeo.com/showcase/10072326",
+  "author": "lobsters_ai",
+  "published_at": "Sat, 19 Dec 2026 10:34:31 -0600",
+  "collected_at": "2026-12-22T15:27:21.622277+00:00",
+  "summary": "该链接指向 Vimeo 上的一个展示合集《La Faute à L'Algo》（法语，意为“算法的错”），并附有 Lobsters 社区讨论链接。内容本身未提供具体技术细节，仅为一个视频展示页与社区评论入口，无法判断其涉及的具体项目或技术方案。",
+  "highlights": [
+    "Vimeo 展示页合集，标题为法语“算法的错”",
+    "附带 Lobsters 社区讨论链接，可查看技术社区评论",
+    "描述信息极少，缺少项目背景、技术栈与实现细节",
+    "需访问原链接才能获取视频内容与讨论实质"
+  ],
+  "tags": [
+    "Video",
+    "Algorithm",
+    "Community",
+    "Discussion"
+  ],
+  "language": "zh",
+  "score": 0.15,
+  "score_reason": "仅有标题与社区链接，缺少可分析的技术内容，信息价值极低。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

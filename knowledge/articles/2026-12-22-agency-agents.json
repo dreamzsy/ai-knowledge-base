@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-22-agency-agents",
+  "title": "msitarzewski/agency-agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/msitarzewski/agency-agents",
+  "author": "msitarzewski",
+  "published_at": "2025-10-13T12:12:29Z",
+  "collected_at": "2026-12-22T15:27:11.575691+00:00",
+  "summary": "agency-agents 是一个开源的多智能体角色库，提供从“前端巫师”到“Reddit 社区忍者”等数十个具备鲜明人格、专属流程和可交付成果的 AI 专家代理。用户可将其接入现有 LLM 工作流，快速组建模拟数字代理机构，覆盖开发、运营、创意与审核等环节，降低多角色协作的提示工程成本。",
+  "highlights": [
+    "提供大量预置人格化 AI 代理，每个代理有独立角色设定、工作流程与交付物模板",
+    "覆盖前端开发、社区运营、创意激发、现实核查等多元职能，可组合成完整“AI 代理机构”",
+    "强调可复用与可交付，适合直接嵌入现有 Agent 框架或提示工程管线",
+    "开源社区驱动，便于按需扩展或定制专属角色"
+  ],
+  "tags": [
+    "Multi-Agent",
+    "Prompt Engineering",
+    "Agent Framework",
+    "LLM",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "角色库设计实用且开箱即用，但技术深度有限，价值更多体现在提示资产复用而非底层框架创新。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 177299,
+    "language": "Shell"
+  }
+}

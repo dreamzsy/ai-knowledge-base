@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 22 Dec 2026 04:13:44 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Is this a pigeon? (×300)",
+    "url": "https://johnlian.net/posts/wingdex/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/4ipnyn/is_this_pigeon_x300\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sat, 19 Dec 2026 20:30:47 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "La Faute à L'Algo",
+    "url": "https://vimeo.com/showcase/10072326",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/ch8s9i/la_faute_l_algo\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sat, 19 Dec 2026 10:34:31 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "What Was AlphaFold?",
+    "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/rwmfbm/what_was_alphafold\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 18 Dec 2026 20:15:37 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;This is a cool observation of Christine's that builds on another post, the &lt;a href=\"https://pithlessly.github.io/1ml-intro\" rel=\"ugc\"&gt;introduction to 1ML&lt;/a&gt;, which may also be of interest.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 29 Nov 2026 12:29:09 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Flat/non-higher-order construction of ANF via mutable holes",
+    "url": "https://blueberrywren.dev/blog/anf-mutable/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 25 Nov 2026 00:11:39 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "published_at": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "author": "openai_blog",
+    "summary_raw": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "published_at": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "published_at": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "extra": {}
+  }
+]

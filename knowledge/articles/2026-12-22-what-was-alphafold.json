@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-22-what-was-alphafold",
+  "title": "What Was AlphaFold?",
+  "source": "rss",
+  "source_url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 18 Dec 2026 20:15:37 -0600",
+  "collected_at": "2026-12-22T15:27:23.095888+00:00",
+  "summary": "文章回顾 AlphaFold 的历史与影响，讨论其从蛋白质结构预测竞赛到成为生物学基础设施的演变，并反思 DeepMind 的成果如何改变科研范式、数据共享与后续模型（如 AlphaFold 3）的定位。",
+  "highlights": [
+    "梳理 AlphaFold 从 CASP 竞赛到 AlphaFold DB 的演进路径",
+    "讨论结构预测对结构生物学与药物研发的实际影响",
+    "反思 DeepMind 商业化与开放科学之间的张力",
+    "对比 AlphaFold 2 与后续模型的能力边界与局限"
+  ],
+  "tags": [
+    "AlphaFold",
+    "Protein Structure",
+    "DeepMind",
+    "Scientific ML",
+    "Open Science"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "对 AlphaFold 的定位与影响有较深入的回顾性讨论，适合作为领域背景阅读，但偏评论性、缺少新方法细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

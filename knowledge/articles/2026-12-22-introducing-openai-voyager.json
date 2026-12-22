@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-22-introducing-openai-voyager",
+  "title": "Introducing OpenAI Voyager",
+  "source": "rss",
+  "source_url": "https://openai.com/index/voyager",
+  "author": "openai_blog",
+  "published_at": "Mon, 21 Dec 2026 14:00:00 GMT",
+  "collected_at": "2026-12-22T15:27:32.890476+00:00",
+  "summary": "OpenAI 推出 Voyager 计划，面向企业和研究人员开放其下一代 AI 能力，旨在解决长期难题并实现此前不可能的结果。该计划强调前沿模型能力的早期访问，可能涉及多模态、推理与智能体等方向，但官方页面未披露具体技术细节、申请条件或时间表，整体偏向战略合作与能力开放信号。",
+  "highlights": [
+    "面向企业与研究者的前沿 AI 能力开放计划，定位为战略级合作项目",
+    "宣称提供“下一次重大飞跃”的模型能力，暗示推理、多模态或 Agent 方向",
+    "目标聚焦解决长期未解问题与实现此前不可能的结果",
+    "官方信息较简略，缺少具体技术规格、申请流程与时间表"
+  ],
+  "tags": [
+    "OpenAI",
+    "Frontier Models",
+    "AI Research",
+    "Enterprise AI",
+    "Agent"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于重要厂商的战略性能力开放信号，但公开信息有限、缺乏可验证的技术细节，实际价值有待后续披露。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

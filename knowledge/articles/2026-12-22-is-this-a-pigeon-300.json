@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-is-this-a-pigeon-300",
+  "title": "Is this a pigeon? (×300)",
+  "source": "rss",
+  "source_url": "https://johnlian.net/posts/wingdex/",
+  "author": "lobsters_ai",
+  "published_at": "Sat, 19 Dec 2026 20:30:47 -0600",
+  "collected_at": "2026-12-22T15:27:19.549561+00:00",
+  "summary": "文章以“Is this a pigeon?”梗图为线索，展示作者收集并整理约 300 张变体图片的 Wingdex 项目，介绍图片抓取、去重、分类与静态站点展示的工程实现，属于小型个人数据整理与 Web 展示实践。",
+  "highlights": [
+    "围绕 300 张梗图变体构建个人图片索引库",
+    "涉及图片抓取、去重与分类整理的工程流程",
+    "以静态站点形式呈现可浏览的图片集合",
+    "体现小规模数据集管理与前端展示的实用做法"
+  ],
+  "tags": [
+    "Web",
+    "Static Site",
+    "Data Curation",
+    "Image Processing"
+  ],
+  "language": "zh",
+  "score": 0.35,
+  "score_reason": "属于有趣的个人项目与工程实践分享，但技术深度和通用价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
