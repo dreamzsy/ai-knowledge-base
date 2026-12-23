@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-ecc",
+  "title": "affaan-m/ECC",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "author": "affaan-m",
+  "published_at": "2026-01-18T00:51:51Z",
+  "collected_at": "2026-12-23T15:23:23.024735+00:00",
+  "summary": "ECC 是一个面向 Claude Code、Codex、Cursor 等编码智能体的性能优化框架，通过技能（Skills）、本能（Instincts）、记忆、安全与研究优先开发等模块，提升智能体在代码任务中的执行效率与可靠性，属于 agent harness 层面的工程化优化方案。",
+  "highlights": [
+    "提供 Skills、Instincts、Memory 等模块化能力，增强编码智能体的上下文与行为控制",
+    "覆盖 Claude Code、Codex、Opencode、Cursor 等多个主流智能体运行环境",
+    "强调安全与研究优先的开发流程，面向生产级智能体工程实践",
+    "聚焦 agent harness 性能优化，而非单一模型能力提升"
+  ],
+  "tags": [
+    "Agent",
+    "Coding Assistant",
+    "LLM",
+    "Framework",
+    "Memory"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "定位清晰且覆盖多智能体平台，但项目较新、生态与实测数据尚待验证，工程价值中等偏上。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 327278,
+    "language": "JavaScript"
+  }
+}

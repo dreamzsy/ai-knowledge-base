@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-23-proofs-and-prompts",
+  "title": "Proofs and Prompts",
+  "source": "rss",
+  "source_url": "https://proofsandprompts.com/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 22 Dec 2026 10:44:21 -0600",
+  "collected_at": "2026-12-23T15:23:48.443054+00:00",
+  "summary": "该链接指向名为“Proofs and Prompts”的网站，内容来自 Lobsters 社区讨论。从标题和上下文看，可能涉及形式化证明与提示工程或 AI 推理的结合，但描述仅包含评论链接，缺乏具体技术细节，无法深入评估其实际内容与价值。",
+  "highlights": [
+    "网站主题可能围绕形式化证明与提示工程（Prompts）的交叉领域",
+    "来源为 Lobsters 技术社区讨论，具有一定技术社区关注度",
+    "描述信息极少，仅提供评论链接，缺乏实质内容说明",
+    "无法确认其是否为开源项目、工具或纯文章集合"
+  ],
+  "tags": [
+    "Prompt Engineering",
+    "Formal Verification",
+    "AI Reasoning",
+    "Community"
+  ],
+  "language": "zh",
+  "score": 0.25,
+  "score_reason": "信息严重不足，仅有标题和评论链接，无法判断其技术深度与实用性，价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

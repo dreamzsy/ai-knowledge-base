@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-23-investigating-pangram-s-false-positives-and-building-my-own-ai-detector",
+  "title": "Investigating Pangram's false positives and building my own AI detector",
+  "source": "rss",
+  "source_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 22 Dec 2026 04:13:44 -0600",
+  "collected_at": "2026-12-23T15:23:51.569196+00:00",
+  "summary": "作者用三个月调查 Pangram AI 文本检测器的误报问题，并自行构建检测器。文章记录了误报案例、检测原理分析与自建方案的实验过程，揭示了 AI 检测器在人类写作上的误判风险，对依赖检测结果做内容审核或学术判定的场景具有警示意义。",
+  "highlights": [
+    "系统调查 Pangram 检测器对真实人类文本的误报案例",
+    "分析 AI 文本检测的判定逻辑与误报成因",
+    "作者自行搭建检测器并进行对比实验",
+    "提示 AI 检测结果用于审核或学术判定时的可靠性风险"
+  ],
+  "tags": [
+    "AI Detection",
+    "False Positives",
+    "LLM",
+    "Content Moderation"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "主题切中 AI 检测器可信度这一实际问题，但属于个人实验性调查，方法论与结论的普适性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

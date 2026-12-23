@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-prompts-chat",
+  "title": "f/prompts.chat",
+  "source": "github_trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "author": "f",
+  "published_at": "2022-12-05T13:54:13Z",
+  "collected_at": "2026-12-23T15:23:39.286798+00:00",
+  "summary": "prompts.chat 是一个开源提示词社区平台，前身为 Awesome ChatGPT Prompts。它允许用户分享、发现和收藏社区贡献的提示词，并支持组织自托管，实现完全隐私保护。项目免费开源，旨在为个人和团队提供安全、可定制的提示词管理方案。",
+  "highlights": [
+    "社区驱动的提示词分享与发现平台，前身是知名项目 Awesome ChatGPT Prompts",
+    "支持组织自托管部署，确保数据完全私有和隐私安全",
+    "免费开源，可自由定制和集成到现有工作流中",
+    "提供提示词收藏功能，方便个人和团队管理常用提示词"
+  ],
+  "tags": [
+    "Prompt Engineering",
+    "Open Source",
+    "Self-Hosted",
+    "Community",
+    "ChatGPT"
+  ],
+  "language": "zh",
+  "score": 0.75,
+  "score_reason": "项目实用性强且开源可自托管，但功能相对基础，创新性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 180676,
+    "language": "MDX"
+  }
+}
