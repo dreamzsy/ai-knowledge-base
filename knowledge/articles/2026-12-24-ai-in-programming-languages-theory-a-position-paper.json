@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-24-ai-in-programming-languages-theory-a-position-paper",
+  "title": "AI in programming languages theory: a position paper",
+  "source": "rss",
+  "source_url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 22 Dec 2026 04:59:44 -0600",
+  "collected_at": "2026-12-24T15:17:24.938018+00:00",
+  "summary": "这是一篇立场论文，探讨 AI 在编程语言理论（PLT）研究中的角色与影响。作者主张 PLT 社区应主动参与 AI 相关研究，而非被动旁观，并讨论形式化方法、程序验证、语义分析等理论工具如何与机器学习结合，同时指出当前 AI 系统在可解释性与正确性保证上的不足，呼吁建立更严谨的理论基础。",
+  "highlights": [
+    "提出 PLT 社区应积极参与 AI 研究的立场，而非仅作为旁观者",
+    "讨论形式化方法、程序验证与机器学习结合的可能路径",
+    "指出当前 AI 系统在可解释性与正确性保证方面的理论缺口",
+    "呼吁为 AI 系统建立更严谨的编程语言理论基础"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Formal Methods",
+    "AI Safety",
+    "Verification",
+    "Position Paper"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "选题有价值且视角独特，但作为立场论文缺乏具体技术贡献，偏向观点阐述。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
