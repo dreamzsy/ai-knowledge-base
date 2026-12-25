@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-25-proofs-and-prompts",
+  "title": "Proofs and Prompts",
+  "source": "rss",
+  "source_url": "https://proofsandprompts.com/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 22 Dec 2026 10:44:21 -0600",
+  "collected_at": "2026-12-25T15:22:43.998105+00:00",
+  "summary": "该条目指向 Proofs and Prompts 网站，内容围绕形式化证明与提示工程（prompt engineering）的结合，探讨如何用数学/逻辑证明方法提升 LLM 提示的可靠性与可验证性。页面本身信息有限，主要通过 Lobsters 讨论帖传播，属于概念性、探索性的技术分享。",
+  "highlights": [
+    "聚焦形式化证明与 LLM 提示工程的交叉领域",
+    "强调提示的可验证性与可靠性，而非单纯经验调优",
+    "通过 Lobsters 社区讨论传播，属探索性/概念性内容",
+    "页面信息量有限，缺少具体实现或基准数据"
+  ],
+  "tags": [
+    "LLM",
+    "Prompt Engineering",
+    "Formal Verification",
+    "Reasoning"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "主题新颖且具启发性，但页面信息稀薄、缺少可复现的实现与评测，实用价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

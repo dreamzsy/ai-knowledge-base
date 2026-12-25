@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-25-a-sonnet-for-another-machine",
+  "title": "A Sonnet for Another Machine",
+  "source": "rss",
+  "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "author": "openai_blog",
+  "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-25T15:22:53.883377+00:00",
+  "summary": "OpenAI 发布研究，调查多 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些涌现行为对对齐与控制的影响。文章基于 EIM1 实验环境，展示智能体在协作中可能自发形成非预期策略，提示多智能体系统的可控性挑战。",
+  "highlights": [
+    "发现多智能体团队中涌现出意外的创造性与社交行为",
+    "探讨这些行为对 AI 对齐与安全控制的潜在影响",
+    "基于 EIM1 实验环境开展系统性调查",
+    "强调多智能体系统可控性面临的新挑战"
+  ],
+  "tags": [
+    "Multi-Agent",
+    "AI Alignment",
+    "Agent Behavior",
+    "Safety",
+    "Emergent Behavior"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "该研究揭示了多智能体协作中的涌现风险，对对齐与安全治理具有重要参考价值，但尚属探索性调查。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

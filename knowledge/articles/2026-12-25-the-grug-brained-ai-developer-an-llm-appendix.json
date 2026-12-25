@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-25-the-grug-brained-ai-developer-an-llm-appendix",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "source": "rss",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 25 Dec 2026 09:10:08 -0600",
+  "collected_at": "2026-12-25T15:22:41.092654+00:00",
+  "summary": "文章以“Grug Brained”的原始人视角，讽刺性地剖析 AI 开发者在使用 LLM 时的常见认知误区与行为模式，作为对 Grug Brained Developer 的 LLM 附录。内容以幽默方式提醒开发者警惕过度依赖模型、忽视基础工程原则等问题，属于观点评论而非技术教程。",
+  "highlights": [
+    "以 Grug 原始人隐喻讽刺 AI 开发中的反模式与认知偏差",
+    "聚焦 LLM 辅助编程场景下的工程实践反思",
+    "强调基础工程能力与批判性思维不可被模型替代",
+    "属于观点类博客，非可复现的技术方案或工具"
+  ],
+  "tags": [
+    "LLM",
+    "AI-Assisted Development",
+    "Software Engineering",
+    "Opinion"
+  ],
+  "language": "zh",
+  "score": 0.45,
+  "score_reason": "观点幽默且有启发，但缺乏可操作的技术细节与实证数据，价值偏评论性。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

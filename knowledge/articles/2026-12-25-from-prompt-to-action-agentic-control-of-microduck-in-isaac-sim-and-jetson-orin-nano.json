@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-25-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "author": "huggingface_blog",
+  "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+  "collected_at": "2026-12-25T15:22:59.384788+00:00",
+  "summary": "NVIDIA 博客介绍如何用智能体（Agent）将自然语言提示转化为机器人动作，控制 Microduck 机器人在 Isaac Sim 仿真环境与 Jetson Orin Nano 边缘设备上运行。内容涵盖从提示解析、任务规划到仿真验证与真机部署的完整链路，展示 LLM 驱动的具身智能控制流程，并强调仿真到现实的迁移实践。",
+  "highlights": [
+    "展示 LLM/Agent 将自然语言提示直接转化为机器人控制动作的端到端流程",
+    "结合 Isaac Sim 仿真与 Jetson Orin Nano 边缘部署，体现 sim-to-real 迁移",
+    "以 Microduck 机器人为例，给出可复现的具身智能控制实践",
+    "覆盖任务规划、动作执行与硬件部署的完整技术栈"
+  ],
+  "tags": [
+    "Agent",
+    "Embodied AI",
+    "Robotics",
+    "Isaac Sim",
+    "Jetson"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "内容实用且覆盖仿真到边缘部署的完整链路，但偏教程示例，通用性与深度有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
