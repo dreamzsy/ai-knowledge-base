@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-proofs-and-prompts",
+  "title": "Proofs and Prompts",
+  "source": "rss",
+  "source_url": "https://proofsandprompts.com/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 22 Dec 2026 10:44:21 -0600",
+  "collected_at": "2026-12-26T14:35:56.022462+00:00",
+  "summary": "Proofs and Prompts 是一个聚焦形式化验证与 AI 提示工程交叉领域的网站，探讨如何将数学证明的严谨性引入大语言模型提示设计，内容涵盖提示工程方法论、验证技术及实践案例，适合对 AI 可靠性与形式化方法感兴趣的开发者。",
+  "highlights": [
+    "将形式化证明思想应用于 LLM 提示工程，强调可验证性与严谨性",
+    "探讨提示设计中的逻辑结构与正确性保证方法",
+    "提供面向开发者的实践案例与方法论讨论",
+    "连接形式化验证社区与 AI 应用开发者的跨界内容"
+  ],
+  "tags": [
+    "Prompt Engineering",
+    "Formal Verification",
+    "LLM",
+    "AI Safety"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "选题新颖且具交叉价值，但站点内容深度与影响力尚待观察，适合作为参考资源而非核心工具。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

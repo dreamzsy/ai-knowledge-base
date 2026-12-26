@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-the-grug-brained-ai-developer-an-llm-appendix",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "source": "rss",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 25 Dec 2026 09:10:08 -0600",
+  "collected_at": "2026-12-26T14:35:52.413959+00:00",
+  "summary": "文章以“Grug Brained”风格调侃 AI 开发者，作为 LLM 附录补充，讨论开发者在使用大模型时的常见误区与朴素经验。内容偏观点与幽默，非技术教程，适合作为 AI 工程实践的反思性阅读。",
+  "highlights": [
+    "以 Grug 式朴素视角讽刺 AI 开发中的过度复杂化倾向",
+    "强调简单直接的方法往往优于堆砌框架与抽象",
+    "作为 LLM 附录，补充对 AI 辅助开发工作流的经验性观察",
+    "内容偏观点评论，缺乏可复现的技术细节或基准数据"
+  ],
+  "tags": [
+    "LLM",
+    "AI Engineering",
+    "Developer Experience",
+    "Opinion"
+  ],
+  "language": "zh",
+  "score": 0.42,
+  "score_reason": "观点有趣且具反思价值，但缺乏可操作技术内容与实证支撑，实用价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-26-stable-diffusion-webui",
+  "title": "AUTOMATIC1111/stable-diffusion-webui",
+  "source": "github_trending",
+  "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "author": "AUTOMATIC1111",
+  "published_at": "2022-08-22T14:05:26Z",
+  "collected_at": "2026-12-26T14:35:49.656619+00:00",
+  "summary": "AUTOMATIC1111/stable-diffusion-webui 是 Stable Diffusion 的浏览器界面，基于 Gradio 构建，支持文生图、图生图、局部重绘、图像放大等核心功能，并集成提示词编辑、模型切换、扩展插件系统，是开源图像生成领域最流行的前端工具之一。",
+  "highlights": [
+    "提供完整的 Stable Diffusion 浏览器交互界面，降低使用门槛",
+    "支持文生图、图生图、局部重绘、超分辨率放大等丰富功能",
+    "内置提示词矩阵、模型管理、扩展插件等高级特性",
+    "社区活跃，拥有大量第三方扩展和教程资源"
+  ],
+  "tags": [
+    "Stable Diffusion",
+    "WebUI",
+    "Image Generation",
+    "Gradio",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.92,
+  "score_reason": "作为 Stable Diffusion 生态中最主流的 Web 前端，功能全面、社区活跃，对图像生成应用开发具有极高参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 165520,
+    "language": "Python"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-26-autogpt",
+  "title": "Significant-Gravitas/AutoGPT",
+  "source": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "author": "Significant-Gravitas",
+  "published_at": "2023-03-16T09:21:07Z",
+  "collected_at": "2026-12-26T14:35:41.946497+00:00",
+  "summary": "AutoGPT 是开源自主 AI Agent 平台，提供研究、内容、销售和运营等领域的 AI 专家团队。用户可使用托管平台，或自托管并接入自有基础设施与模型，支持多 Agent 协作与任务自动化，是 Agent 领域最具影响力的开源项目之一。",
+  "highlights": [
+    "提供研究、内容、销售、运营等多场景 AI 专家团队",
+    "支持托管平台与自托管两种部署方式，可接入自有模型",
+    "开源自主 Agent 领域的标杆项目，社区生态成熟",
+    "强调多 Agent 协作与端到端任务自动化"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Autonomous Agents",
+    "Open Source",
+    "Multi-Agent"
+  ],
+  "language": "zh",
+  "score": 0.88,
+  "score_reason": "Agent 领域标杆开源项目，部署灵活、场景覆盖广，但实际任务可靠性仍依赖模型与配置。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 188735,
+    "language": "Python"
+  }
+}

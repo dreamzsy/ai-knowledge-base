@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-handwritten-digit-recognition",
+  "title": "Handwritten Digit Recognition",
+  "source": "rss",
+  "source_url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 25 Dec 2026 22:51:38 -0600",
+  "collected_at": "2026-12-26T14:35:51.055042+00:00",
+  "summary": "该页面是 J 语言社区的一篇技术随笔，展示如何用 J 语言实现手写数字识别。内容涵盖 MNIST 数据加载、预处理、模型训练与评估，体现了 J 语言在数组运算和机器学习原型开发中的简洁性，适合对数组编程或从零实现分类器感兴趣的读者。",
+  "highlights": [
+    "使用 J 语言从零实现手写数字识别流程",
+    "涵盖 MNIST 数据加载、预处理与模型评估",
+    "展示 J 语言数组编程在机器学习原型中的表达力",
+    "提供可复现的代码与实验说明"
+  ],
+  "tags": [
+    "J Language",
+    "Machine Learning",
+    "MNIST",
+    "Array Programming"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "内容具有教学和参考价值，但局限于小众语言与经典任务，工程实用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
