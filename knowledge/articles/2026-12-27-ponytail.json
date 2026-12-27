@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-27-ponytail",
+  "title": "DietrichGebert/ponytail",
+  "source": "github_trending",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "author": "DietrichGebert",
+  "published_at": "2026-06-12T00:52:37Z",
+  "collected_at": "2026-12-27T14:58:04.296741+00:00",
+  "summary": "Ponytail 是一个让 AI 编程代理模仿“最懒资深开发者”思维的开源项目，核心理念是“最好的代码是没写的代码”。它通过提示词或规则约束代理，鼓励复用现有代码、避免过度设计、减少不必要的实现，从而降低代码膨胀和维护成本。项目轻量，适合作为 AI 编码助手的风格插件或行为准则。",
+  "highlights": [
+    "以“最懒资深开发者”人设引导 AI 代理，强调少写代码、多复用",
+    "核心理念“最好的代码是没写的代码”，对抗 AI 过度生成代码的倾向",
+    "可作为 AI 编码助手的提示词/规则层，轻量易集成",
+    "关注降低代码膨胀与维护成本，提升工程务实性"
+  ],
+  "tags": [
+    "AI Coding",
+    "Prompt Engineering",
+    "Agent",
+    "Developer Productivity"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "理念新颖且切中 AI 编码过度生成的痛点，但项目体量小、技术深度有限，价值更多体现在提示词风格约束上。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 220374,
+    "language": "JavaScript"
+  }
+}

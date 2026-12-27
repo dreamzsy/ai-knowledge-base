@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-27-endings-and-beginnings-of-software-development",
+  "title": "Endings and Beginnings of Software Development",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "author": "lobsters_ai",
+  "published_at": "Sun, 27 Dec 2026 07:01:36 -0600",
+  "collected_at": "2026-12-27T14:58:25.451146+00:00",
+  "summary": "文章回顾软件开发行业一个阶段的终结与新时代的开端，讨论 AI 编程工具对开发者角色、代码审查、软件工程实践和行业文化的冲击，并反思传统开发流程与职业路径正在发生的变化。",
+  "highlights": [
+    "回顾软件开发旧范式的终结与新范式的开端",
+    "讨论 AI 编程工具对开发者角色与工作方式的影响",
+    "反思代码审查、工程实践与行业文化的转变",
+    "关注开发者职业路径与技能结构的变化"
+  ],
+  "tags": [
+    "AI",
+    "Software Engineering",
+    "Developer Tools",
+    "Industry Trends"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "观点性文章对 AI 时代软件工程范式转变有启发性，但缺少具体技术方案与数据支撑。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-27-frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "rss",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "author": "hacker_news_best",
+  "published_at": "Sat, 26 Dec 2026 16:19:19 +0000",
+  "collected_at": "2026-12-27T14:58:22.005305+00:00",
+  "summary": "Epoch AI 的数据洞察指出，前沿 AI 能力向笔记本电脑尺寸的开源模型扩散存在约 11 个月的滞后。该分析基于 ECI 指数，量化了闭源前沿模型与可在消费级硬件运行的开源模型之间的能力差距，揭示了开源模型追赶前沿的速度规律。",
+  "highlights": [
+    "前沿 AI 能力到达笔记本尺寸开源模型约需 11 个月",
+    "基于 ECI 指数量化闭源与开源模型的能力差距",
+    "揭示开源模型追赶前沿的稳定时间滞后规律",
+    "对开源模型部署与硬件适配规划具有参考价值"
+  ],
+  "tags": [
+    "Open Source Models",
+    "AI Benchmark",
+    "Model Scaling",
+    "Edge AI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了可量化的开源模型追赶前沿的时间规律，对技术路线与部署规划有参考价值，但属于趋势性洞察而非可直接落地的技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
