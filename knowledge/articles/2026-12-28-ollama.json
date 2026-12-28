@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-28-ollama",
+  "title": "ollama/ollama",
+  "source": "github_trending",
+  "source_url": "https://github.com/ollama/ollama",
+  "author": "ollama",
+  "published_at": "2023-06-26T19:39:32Z",
+  "collected_at": "2026-12-28T18:21:28.940921+00:00",
+  "summary": "Ollama 是一个开源项目，旨在简化大型语言模型的本地运行与部署。用户可通过简单命令快速启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等多种模型，无需复杂配置。项目提供统一的模型管理接口，支持模型下载、运行和交互，降低了本地 LLM 的使用门槛，适合开发者快速实验和集成。",
+  "highlights": [
+    "支持多种主流开源模型，包括 Qwen、Gemma、DeepSeek 等",
+    "提供简洁的命令行接口，一键下载并运行模型",
+    "降低本地部署 LLM 的复杂度，适合快速原型开发",
+    "活跃的开源社区，持续集成新模型与功能"
+  ],
+  "tags": [
+    "LLM",
+    "Local Inference",
+    "Model Serving",
+    "CLI",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.88,
+  "score_reason": "Ollama 极大简化了本地 LLM 的部署与使用，生态活跃且模型覆盖广，是开发者本地实验的高价值工具。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 191731,
+    "language": "Go"
+  }
+}

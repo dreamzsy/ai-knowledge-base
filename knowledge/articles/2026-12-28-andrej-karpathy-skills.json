@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-28-andrej-karpathy-skills",
+  "title": "multica-ai/andrej-karpathy-skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "author": "multica-ai",
+  "published_at": "2026-01-27T03:53:13Z",
+  "collected_at": "2026-12-28T18:21:19.321162+00:00",
+  "summary": "该项目提供单个 CLAUDE.md 文件，用于改善 Claude Code 的编码行为。内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察，通过简洁的规则约束减少模型在代码生成中的典型失误，属于轻量级提示工程实践，无需额外依赖即可直接使用。",
+  "highlights": [
+    "仅需一个 CLAUDE.md 文件即可生效，零依赖、易集成",
+    "规则提炼自 Andrej Karpathy 对 LLM 编码缺陷的公开观察",
+    "面向 Claude Code 的实际编码场景，聚焦减少常见错误",
+    "可作为提示工程与 Agent 行为约束的参考模板"
+  ],
+  "tags": [
+    "Prompt Engineering",
+    "Claude Code",
+    "Coding Agent",
+    "LLM"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "实用且轻量，能直接改善编码 Agent 行为，但内容规模小、创新性有限，价值偏参考性。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 243627,
+    "language": null
+  }
+}

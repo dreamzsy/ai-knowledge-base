@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-if-you-give-a-module-a-subtype",
+  "title": "If You Give a Module a Subtype",
+  "source": "rss",
+  "source_url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+  "author": "lobsters_ml",
+  "published_at": "Wed, 23 Dec 2026 19:50:45 -0600",
+  "collected_at": "2026-12-28T18:21:44.627327+00:00",
+  "summary": "该博客文章以《If You Give a Module a Subtype》为题，探讨编程语言中模块系统与子类型（subtype）结合时产生的设计问题。文章从模块作为一等公民的视角出发，分析模块子类型化带来的类型安全、封装破坏与语义复杂性，并讨论语言设计者在模块化与子类型化之间需要权衡的取舍。",
+  "highlights": [
+    "讨论模块系统与子类型化结合时的类型安全与封装问题",
+    "分析模块作为一等公民时子类型关系的语义复杂性",
+    "探讨语言设计中模块化与子类型化的权衡取舍",
+    "面向编程语言理论与类型系统设计者，具有较强学术讨论价值"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Type Systems",
+    "Module Systems",
+    "Subtyping"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "选题聚焦编程语言类型系统与模块设计的深层问题，对语言设计者有价值，但受众较窄且偏理论。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-28-animating-worlds",
+  "title": "Animating worlds",
+  "source": "rss",
+  "source_url": "https://openai.com/index/animating-worlds",
+  "author": "openai_blog",
+  "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+  "collected_at": "2026-12-28T18:21:50.287775+00:00",
+  "summary": "OpenAI 发布“Animating worlds”预览，展示艺术家如何利用 AI 创建并精修完全可编辑的动画。内容聚焦生成式动画工作流，强调可编辑性而非一次性输出，体现 AI 从辅助生成向可控创作工具演进。",
+  "highlights": [
+    "展示 AI 生成动画的完整创作流程，支持艺术家迭代精修",
+    "强调“完全可编辑”的动画输出，区别于传统一次性生成",
+    "面向艺术家群体的实际应用预览，体现工具化落地方向",
+    "反映生成式 AI 在动画与创意生产领域的可控性提升"
+  ],
+  "tags": [
+    "Generative AI",
+    "Animation",
+    "Creative Tools",
+    "Video Generation",
+    "OpenAI"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容展示了 AI 动画创作的可编辑工作流，方向有价值，但仅为预览且缺少技术细节与量化效果。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

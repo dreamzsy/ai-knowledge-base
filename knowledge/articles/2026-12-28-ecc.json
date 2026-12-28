@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-28-ecc",
+  "title": "affaan-m/ECC",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "author": "affaan-m",
+  "published_at": "2026-01-18T00:51:51Z",
+  "collected_at": "2026-12-28T18:21:16.329100+00:00",
+  "summary": "ECC 是一个面向 Claude Code、Codex、Cursor 等 AI 编程代理的 harness 性能优化系统，通过技能、本能、记忆、安全与研究优先开发等模块，提升代理执行效率与可靠性，支持跨平台扩展。",
+  "highlights": [
+    "提供技能、本能与记忆模块，增强代理的上下文与行为优化能力",
+    "内置安全机制，保障代理执行过程可控",
+    "强调研究优先的开发范式，适用于多种主流 AI 编程工具",
+    "跨平台兼容 Claude Code、Codex、Opencode、Cursor 等"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Tooling",
+    "Memory",
+    "Security"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "项目定位清晰且覆盖代理优化的关键维度，但缺乏具体实现细节与社区验证，价值有待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 330893,
+    "language": "JavaScript"
+  }
+}

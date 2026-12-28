@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-who-compiled-the-compiler-verifying-the-ocaml-bootstrap",
+  "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+  "source": "rss",
+  "source_url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+  "author": "lobsters_ml",
+  "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+  "collected_at": "2026-12-28T18:21:46.233106+00:00",
+  "summary": "LexiFi 博客文章介绍如何验证 OCaml 编译器的自举过程，即确认编译器二进制确实由对应源码编译而来，而非被植入后门。文章讨论了可信构建、可复现构建与验证链的思路，属于编译器供应链安全话题。",
+  "highlights": [
+    "聚焦 OCaml 编译器自举的可信性验证，回应“谁编译了编译器”的经典信任问题",
+    "涉及可复现构建与构建产物溯源，可用于检测编译器后门",
+    "属于软件供应链安全与编译器工程交叉领域，实践性强",
+    "内容偏小众语言生态，但对安全敏感场景有参考价值"
+  ],
+  "tags": [
+    "Compiler",
+    "Supply Chain Security",
+    "Reproducible Builds",
+    "OCaml"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "选题切中编译器供应链安全痛点，但受众较窄、偏 OCaml 生态，通用影响力有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
