@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-29-an-update-on-openai-s-approach-to-safety-cases",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "rss",
+  "source_url": "https://openai.com/index/openai-safety-cases-update",
+  "author": "openai_blog",
+  "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+  "collected_at": "2026-12-29T16:06:57.709599+00:00",
+  "summary": "OpenAI 发布安全案例方法更新，说明如何用安全案例决定训练运行的启动或暂停。文章介绍团队如何评估对齐、遏制与监控，将安全论证结构化，作为高风险模型训练前的决策依据，体现前沿 AI 开发中安全治理与工程流程的结合。",
+  "highlights": [
+    "安全案例作为训练运行启动或暂停的决策依据",
+    "评估维度包括对齐、遏制与监控",
+    "强调结构化安全论证与团队评估流程",
+    "反映前沿模型开发中的安全治理实践"
+  ],
+  "tags": [
+    "AI Safety",
+    "Safety Cases",
+    "Alignment",
+    "AI Governance"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容聚焦前沿 AI 安全治理方法论，具有参考价值，但偏政策说明而非技术实现细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

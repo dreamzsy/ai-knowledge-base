@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-29-how-we-sped-up-forester-by-10x",
+  "title": "How we sped up Forester by 10x",
+  "source": "rss",
+  "source_url": "https://www.forester-notes.org/K9UX/",
+  "author": "lobsters_ml",
+  "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+  "collected_at": "2026-12-29T16:06:52.636140+00:00",
+  "summary": "文章介绍 Forester 笔记工具的性能优化实践，通过剖析瓶颈并重构关键路径，实现整体约 10 倍加速。内容涵盖性能分析、数据结构与算法改进、缓存策略等工程手段，展示了如何系统性地定位并消除性能热点，对构建高性能文档/知识管理工具具有参考价值。",
+  "highlights": [
+    "通过性能剖析定位核心瓶颈，而非盲目优化",
+    "重构关键数据结构与算法，带来数量级提升",
+    "引入缓存与增量处理策略减少重复计算",
+    "完整呈现从测量到验证的 10x 优化方法论"
+  ],
+  "tags": [
+    "Performance",
+    "Optimization",
+    "Profiling",
+    "Static Site Generator",
+    "Knowledge Management"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "提供了可复用的性能优化方法论与真实案例，但领域较窄，对通用 AI 工程直接价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
