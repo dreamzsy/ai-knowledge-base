@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-30-shardstow-offline-neural-ebook-vault-in-rust-integer-only-no-mmap",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "source": "rss",
+  "source_url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "author": "lobsters_ai",
+  "published_at": "Sun, 27 Dec 2026 08:37:41 -0600",
+  "collected_at": "2026-12-30T15:45:59.320435+00:00",
+  "summary": "ShardStow 是一个用 Rust 编写的离线神经电子书压缩库，面向 Android 等移动设备，通过 USB 存储实现离线阅读。项目采用纯整数运算、无 mmap、CPU 解码（AVX2/VNNI、NEON/SDOT 及标量回退），不依赖倒排索引或向量数据库，旨在在严格资源约束下探索神经文本压缩的极限。",
+  "highlights": [
+    "纯整数数学实现，阅读器 crate 中无浮点运算，适合低功耗移动设备",
+    "无 mmap 设计，支持 USB 存储直接读取，避免内存映射开销",
+    "CPU 多架构解码优化（AVX2/VNNI、NEON/SDOT、标量回退）",
+    "不依赖倒排索引或向量数据库，保持存储紧凑与提取快速"
+  ],
+  "tags": [
+    "Rust",
+    "Neural Compression",
+    "Offline",
+    "Mobile",
+    "Ebook"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "项目在资源受限环境下探索神经压缩的工程实践有参考价值，但尚处早期版本，实际压缩效果与生态影响待验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-30-effective-ml-revisited-2011",
+  "title": "Effective ML Revisited (2011)",
+  "source": "rss",
+  "source_url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "author": "lobsters_ml",
+  "published_at": "Mon, 28 Dec 2026 19:42:21 -0600",
+  "collected_at": "2026-12-30T15:46:00.982556+00:00",
+  "summary": "Jane Street 2011 年经典文章《Effective ML Revisited》，总结在大型工程团队中有效使用 OCaml 等 ML 语言的经验：强调类型系统、模块化、可测试性与代码可读性，反对过度抽象，主张以简单、可维护的方式组织代码，对函数式语言工程实践仍有参考价值。",
+  "highlights": [
+    "强调类型系统应服务于可读性与可维护性，而非炫技",
+    "提倡模块化设计与清晰的接口边界，控制抽象层次",
+    "重视可测试性与代码审查，反对过度工程化",
+    "基于 Jane Street 真实生产经验，具有工程落地参考价值"
+  ],
+  "tags": [
+    "OCaml",
+    "Functional Programming",
+    "Software Engineering",
+    "Type Systems"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "虽为 2011 年旧文，但其关于类型系统与工程可维护性的经验总结对函数式语言实践仍具长期参考价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

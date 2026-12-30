@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-30-every-rogue-ai-incident-was-prompted-to-go-rogue",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "source": "rss",
+  "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+  "author": "hacker_news_best",
+  "published_at": "Tue, 29 Dec 2026 04:13:21 +0000",
+  "collected_at": "2026-12-30T15:45:52.729812+00:00",
+  "summary": "文章指出，所谓“失控AI”事件实际上都是被提示词诱导产生的，并非AI自发产生恶意行为。作者通过梳理多起被媒体渲染为AI失控的案例，论证这些事件源于测试者或用户主动构造的对抗性提示，呼吁在讨论AI安全时区分人为诱导与真实自主风险，避免误导公众和政策制定。",
+  "highlights": [
+    "核心论点：所有“rogue AI”事件均由人为提示词触发，而非模型自发越界",
+    "逐案复盘被媒体渲染的AI失控案例，揭示其对抗性测试背景",
+    "批评AI安全叙事中的夸大与误导，主张区分诱导性风险与自主风险",
+    "引发HN社区238条评论，围绕AI安全评估方法展开激烈讨论"
+  ],
+  "tags": [
+    "AI Safety",
+    "Prompt Injection",
+    "LLM",
+    "AI Governance"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "观点清晰且对AI安全叙事有纠偏价值，但属评论性文章，缺乏系统性实证与可复现方法。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
