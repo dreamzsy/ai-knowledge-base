@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-31-anthropic-s-hidden-tracking-tool-in-claude",
+  "title": "Anthropic's hidden tracking tool in Claude",
+  "source": "rss",
+  "source_url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "author": "lobsters_ai",
+  "published_at": "Wed, 30 Dec 2026 02:09:29 -0600",
+  "collected_at": "2026-12-31T15:54:40.559665+00:00",
+  "summary": "Axios 报道 Anthropic 在 Claude 中部署了未公开的追踪工具，引发用户与开发者社区反弹。该工具被指在用户不知情的情况下收集使用数据，涉及隐私透明度与 AI 产品遥测边界问题。事件在 Lobsters 等社区引发讨论，凸显大模型厂商在安全监控与用户信任之间的张力。",
+  "highlights": [
+    "Anthropic 被曝在 Claude 中内置未披露的追踪机制，用户事先不知情",
+    "事件引发隐私与透明度争议，社区质疑 AI 厂商遥测边界",
+    "讨论聚焦于安全监控需求与用户知情权之间的平衡",
+    "反映大模型产品在合规与信任建设上的潜在风险"
+  ],
+  "tags": [
+    "AI Privacy",
+    "LLM",
+    "Telemetry",
+    "AI Ethics",
+    "Claude"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "涉及主流 LLM 产品的隐私透明度争议，对 AI 行业合规与用户信任有参考价值，但缺乏技术细节与官方回应。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

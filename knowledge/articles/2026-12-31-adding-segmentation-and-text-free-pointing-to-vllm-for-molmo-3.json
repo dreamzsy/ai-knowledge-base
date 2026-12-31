@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-31-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+  "collected_at": "2026-12-31T15:55:06.292716+00:00",
+  "summary": "AllenAI 发布博客，介绍为 Molmo 3 模型在 vLLM 推理框架中新增分割（segmentation）与无文本指向（text-free pointing）能力。文章说明如何将视觉定位与分割输出接入 vLLM 的推理流程，使多模态模型能够直接输出坐标点与掩码，而非仅生成文本，从而支持更细粒度的视觉理解与交互应用。",
+  "highlights": [
+    "为 vLLM 扩展 Molmo 3 的分割与无文本指向输出能力",
+    "支持模型直接生成坐标点与分割掩码，超越纯文本输出",
+    "展示多模态推理框架接入视觉定位任务的工程实现路径",
+    "面向细粒度视觉理解与交互式定位应用场景"
+  ],
+  "tags": [
+    "vLLM",
+    "Multimodal",
+    "Vision-Language",
+    "Inference",
+    "Segmentation"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "对多模态推理框架扩展具有实用参考价值，但受众相对垂直，属于工程集成类内容。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

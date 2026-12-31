@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-31-if-you-give-a-module-a-subtype",
+  "title": "If You Give a Module a Subtype",
+  "source": "rss",
+  "source_url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+  "author": "lobsters_ml",
+  "published_at": "Wed, 23 Dec 2026 19:50:45 -0600",
+  "collected_at": "2026-12-31T15:54:48.315372+00:00",
+  "summary": "文章以“给模块一个子类型”为引，讨论编程语言中模块系统与子类型化的结合问题，探讨模块签名、抽象类型与子类型关系如何影响类型检查与模块化设计，属于类型系统理论层面的技术随笔。",
+  "highlights": [
+    "探讨模块系统与子类型化的交互设计",
+    "分析模块签名、抽象类型与子类型关系",
+    "讨论类型检查与模块化抽象的实现权衡",
+    "面向编程语言理论与类型系统设计者"
+  ],
+  "tags": [
+    "Type System",
+    "Subtyping",
+    "Module System",
+    "Programming Languages"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "主题聚焦类型系统与模块化设计，对语言设计者有参考价值，但受众较窄且偏理论。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-31-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "rss",
+  "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 29 Dec 2026 11:48:51 -0600",
+  "collected_at": "2026-12-31T15:54:45.148214+00:00",
+  "summary": "GitHub 安全博客专访 Niels Provos，回顾 bcrypt 密码哈希、蜜罐技术的设计思路，并讨论 AI 智能体在安全攻防中的角色。核心观点是安全工程师需主动设想系统如何出错，以对抗性思维预判攻击路径，而非被动响应。",
+  "highlights": [
+    "回顾 bcrypt 的设计动机：以可调计算成本抵御离线暴力破解",
+    "蜜罐技术的价值在于诱捕攻击者并获取真实攻击情报",
+    "AI 智能体既可能成为自动化攻击工具，也可用于防御与威胁检测",
+    "强调安全设计应基于“想象事情如何出错”的对抗性思维"
+  ],
+  "tags": [
+    "Security",
+    "AI Agents",
+    "Cryptography",
+    "Honeypot",
+    "Threat Modeling"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容兼具经典安全技术回顾与 AI 时代攻防视角，观点有启发性，但属访谈性内容、缺乏具体技术细节。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

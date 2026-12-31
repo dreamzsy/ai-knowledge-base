@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-31-effective-ml-revisited-2011",
+  "title": "Effective ML Revisited (2011)",
+  "source": "rss",
+  "source_url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "author": "lobsters_ml",
+  "published_at": "Mon, 28 Dec 2026 19:42:21 -0600",
+  "collected_at": "2026-12-31T15:54:46.460516+00:00",
+  "summary": "Jane Street 2011 年经典文章《Effective ML Revisited》回顾了函数式编程（OCaml）在机器学习工程中的实践原则，强调类型系统、不可变数据与模块化设计如何提升 ML 代码的可维护性与正确性。文章虽年代较早，但对 ML 工程化、可测试性与团队协作仍有参考价值。",
+  "highlights": [
+    "强调类型系统与不可变数据在 ML 代码中的正确性保障作用",
+    "提出模块化、可测试的 ML 工程实践原则",
+    "基于 OCaml 的函数式编程经验，适用于生产级 ML 系统",
+    "虽为 2011 年文章，但对 ML 工程化与代码质量仍有启发"
+  ],
+  "tags": [
+    "ML Engineering",
+    "Functional Programming",
+    "OCaml",
+    "Software Design"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "经典工程实践文章，思想仍有价值，但年代较早且偏函数式语言特定经验，普适性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-31-small-quirky-needy-building-language-models-from-scratch-ccc-talk",
+  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "source": "rss",
+  "source_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "author": "lobsters_ai",
+  "published_at": "Tue, 29 Dec 2026 12:32:36 -0600",
+  "collected_at": "2026-12-31T15:54:42.769724+00:00",
+  "summary": "这是一场 CCC 演讲，主题是从零构建小型、古怪且“需求感强”的语言模型。演讲者分享了不依赖大规模预训练、自行搭建语言模型的经验，探讨小模型的行为特性、训练流程与工程取舍，适合对模型底层原理和轻量级实现感兴趣的开发者。",
+  "highlights": [
+    "从零实现语言模型，不依赖现成的大规模预训练模型",
+    "聚焦小型语言模型的古怪行为与“需求感”特性",
+    "分享训练流程、架构选择与工程实践中的取舍",
+    "适合想理解 LLM 底层原理的开发者学习参考"
+  ],
+  "tags": [
+    "LLM",
+    "From Scratch",
+    "Small Models",
+    "Training",
+    "Talk"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容聚焦从零构建小模型的一手实践经验，对理解 LLM 原理有较高教育价值，但受众相对小众。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}
