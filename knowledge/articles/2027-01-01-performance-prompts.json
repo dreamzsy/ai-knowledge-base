@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-performance-prompts",
+  "title": "Performance Prompts",
+  "source": "rss",
+  "source_url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 31 Dec 2026 12:47:31 -0600",
+  "collected_at": "2027-01-01T16:15:12.064312+00:00",
+  "summary": "Brendan Gregg 分享其用于性能分析的提示词集合，将系统性能排查方法论（如 USE 方法、火焰图、延迟分析）转化为可复用的 LLM 提示模板，帮助工程师借助大模型快速定位 CPU、内存、I/O 与网络瓶颈，并生成分析脚本与诊断建议。",
+  "highlights": [
+    "将性能工程方法论沉淀为结构化提示词模板，可直接复用",
+    "覆盖 CPU、内存、磁盘 I/O、网络等典型性能瓶颈场景",
+    "结合火焰图、USE 方法等经典工具与 LLM 推理能力",
+    "作者为性能分析领域权威，内容具备实践指导价值"
+  ],
+  "tags": [
+    "LLM",
+    "Prompt Engineering",
+    "Performance Analysis",
+    "Observability",
+    "DevOps"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "把成熟性能排查方法论工程化为提示词，实用性强但依赖具体场景与模型能力，属经验型内容。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

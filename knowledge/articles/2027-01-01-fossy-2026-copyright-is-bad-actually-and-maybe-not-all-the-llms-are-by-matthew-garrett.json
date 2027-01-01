@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-fossy-2026-copyright-is-bad-actually-and-maybe-not-all-the-llms-are-by-matthew-garrett",
+  "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+  "source": "rss",
+  "source_url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 31 Dec 2026 10:59:06 -0600",
+  "collected_at": "2027-01-01T16:15:13.497186+00:00",
+  "summary": "Matthew Garrett 在 FOSSY 2026 的演讲中回顾自由软件哲学、版权与 Copyleft 的局限，并探讨本地 LLM 能否像开源软件一样，把“自由”从源代码层面扩展到让计算机更易用、更可及。",
+  "highlights": [
+    "从自由软件哲学出发，重新审视版权与 Copyleft 在 AI 时代的适用性",
+    "讨论本地部署 LLM 是否能为用户带来类似开源软件的自由度",
+    "提出将“自由”的关注点从源代码转向计算机可及性与可用性",
+    "由知名内核开发者 Matthew Garrett 主讲，兼具技术深度与政策视角"
+  ],
+  "tags": [
+    "Free Software",
+    "Copyright",
+    "Local LLM",
+    "Copyleft",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "议题具有思辨价值且切中 AI 与开源交汇点，但内容偏理念讨论，缺乏可直接落地的技术方案。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

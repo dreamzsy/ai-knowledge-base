@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-spacex-used-anthropic-ai-to-train-grok",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "source": "rss",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "author": "hacker_news_best",
+  "published_at": "Wed, 30 Dec 2026 18:09:34 +0000",
+  "collected_at": "2027-01-01T16:15:07.683848+00:00",
+  "summary": "《纽约时报》报道称，SpaceX 曾使用 Anthropic 的 AI 技术来训练 Grok，涉及马斯克旗下多家公司之间的 AI 合作与竞争关系。该报道在 Hacker News 上引发热议，获得 568 分和 447 条评论，讨论集中在 AI 模型训练来源、企业间技术依赖以及马斯克与 Anthropic、OpenAI 的复杂关系上。",
+  "highlights": [
+    "报道称 SpaceX 使用 Anthropic AI 训练 Grok，揭示马斯克旗下公司间的技术协作",
+    "涉及 Anthropic、OpenAI 与 xAI 之间的竞争与合作关系",
+    "Hacker News 讨论热度高，568 分、447 条评论",
+    "属于行业新闻与商业情报，非开源技术发布"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "Industry News",
+    "Anthropic",
+    "xAI"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "属于有话题性的行业新闻，但缺乏可直接复用的技术细节或开源产出。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

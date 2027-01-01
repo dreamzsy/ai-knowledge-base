@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-shrooms-md-recreational-drugs-for-your-agent",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "rss",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "author": "hacker_news_best",
+  "published_at": "Wed, 30 Dec 2026 16:34:35 +0000",
+  "collected_at": "2027-01-01T16:15:09.049301+00:00",
+  "summary": "Shrooms.md 是一个面向 AI Agent 的趣味开源项目，通过 Markdown 文件为 Agent 注入“致幻”人格设定，让模型在对话中表现出类似服用致幻剂后的非常规、发散式思维。项目在 Hacker News 上获得 709 分和 191 条评论，引发关于 Agent 人格定制与提示工程边界的讨论。",
+  "highlights": [
+    "以 Markdown 文件定义 Agent 的“致幻”人格，实现轻量级提示注入",
+    "探索非常规、发散式思维模式对 Agent 输出的影响",
+    "Hacker News 热度高（709 分、191 条评论），社区关注度强",
+    "属于 Agent 人格定制与提示工程的实验性尝试"
+  ],
+  "tags": [
+    "Agent",
+    "Prompt Engineering",
+    "LLM",
+    "Markdown",
+    "Persona"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "创意有趣且社区反响热烈，但偏娱乐性实验，实际工程价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

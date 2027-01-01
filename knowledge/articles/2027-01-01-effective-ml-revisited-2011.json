@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-01-effective-ml-revisited-2011",
+  "title": "Effective ML Revisited (2011)",
+  "source": "rss",
+  "source_url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "author": "lobsters_ml",
+  "published_at": "Mon, 28 Dec 2026 19:42:21 -0600",
+  "collected_at": "2027-01-01T16:15:16.687524+00:00",
+  "summary": "这是 Jane Street 2011 年经典文章《Effective ML》的回顾，讨论如何用 OCaml 等 ML 系语言写出可维护、可测试的生产级代码。核心观点包括：用类型系统表达不变量、以纯函数与不可变数据降低复杂度、通过模块与抽象边界隔离变化，并强调可测试性与错误处理设计。虽年代较早，但对函数式工程实践仍有参考价值。",
+  "highlights": [
+    "强调用类型系统编码业务不变量，让非法状态难以表示",
+    "倡导不可变数据与纯函数，减少副作用带来的复杂度",
+    "主张通过模块签名与抽象边界控制依赖和变化传播",
+    "重视可测试性、错误处理与代码可维护性的工程实践"
+  ],
+  "tags": [
+    "Functional Programming",
+    "OCaml",
+    "Software Engineering",
+    "Type Systems"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "经典函数式工程实践文章，思想仍有价值，但年代较早且偏语言特定，对当下 AI 工程直接适用性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

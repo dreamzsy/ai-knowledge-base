@@ -1,0 +1,173 @@
+[
+  {
+    "source": "rss",
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 523 # Comments: 538",
+    "published_at": "Thu, 31 Dec 2026 09:16:33 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "author": "hacker_news_best",
+    "summary_raw": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 568 # Comments: 447",
+    "published_at": "Wed, 30 Dec 2026 18:09:34 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "author": "hacker_news_best",
+    "summary_raw": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 709 # Comments: 191",
+    "published_at": "Wed, 30 Dec 2026 16:34:35 +0000",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/y8xygr/agents_don_t_hallucinate\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Fri, 01 Jan 2027 09:22:21 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/8w3ymm/performance_prompts\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 31 Dec 2026 12:47:31 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+    "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Thu, 31 Dec 2026 10:59:06 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Anthropic's hidden tracking tool in Claude",
+    "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    "author": "lobsters_ai",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 30 Dec 2026 02:09:29 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Effective ML Revisited (2011)",
+    "url": "https://blog.janestreet.com/effective-ml-revisited/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/rpiohy/effective_ml_revisited_2011\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Mon, 28 Dec 2026 19:42:21 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "If You Give a Module a Subtype",
+    "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/xertbr/if_you_give_module_subtype\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Wed, 23 Dec 2026 19:50:45 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+    "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Tue, 08 Dec 2026 14:27:03 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "How we sped up Forester by 10x",
+    "url": "https://www.forester-notes.org/K9UX/",
+    "author": "lobsters_ml",
+    "summary_raw": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "published_at": "Sun, 06 Dec 2026 04:25:27 -0600",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "author": "openai_blog",
+    "summary_raw": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "author": "openai_blog",
+    "summary_raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "author": "openai_blog",
+    "summary_raw": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "extra": {}
+  },
+  {
+    "source": "rss",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "author": "huggingface_blog",
+    "summary_raw": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "extra": {}
+  }
+]

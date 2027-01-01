@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-agents-don-t-hallucinate",
+  "title": "Agents Don’t Hallucinate",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 01 Jan 2027 09:22:21 -0600",
+  "collected_at": "2027-01-01T16:15:10.606101+00:00",
+  "summary": "文章《Agents Don't Hallucinate》讨论了一个常见误解：人们把 Agent 出错归因于“幻觉”，但作者认为 Agent 本身并不产生幻觉，问题更多源于工具调用、上下文管理、环境反馈与任务设计等工程层面。文章结合社区讨论，试图厘清 LLM 幻觉与 Agent 系统故障的边界，帮助开发者更准确地定位问题。",
+  "highlights": [
+    "区分 LLM 幻觉与 Agent 系统故障，指出 Agent 出错常源于工具、上下文或环境反馈",
+    "强调 Agent 的失败多属工程问题，而非模型凭空编造",
+    "结合 Lobsters 与 Hacker News 的讨论，回应社区对幻觉问题的常见误解",
+    "有助于开发者更准确地归因和调试 Agent 系统"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Hallucination",
+    "Tool Use",
+    "Debugging"
+  ],
+  "language": "zh",
+  "score": 0.62,
+  "score_reason": "观点有启发性且有助于厘清 Agent 故障归因，但内容偏观点讨论，缺少具体技术方案或实验数据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

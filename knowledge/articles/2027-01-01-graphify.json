@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-01-graphify",
+  "title": "Graphify-Labs/graphify",
+  "source": "github_trending",
+  "source_url": "https://github.com/Graphify-Labs/graphify",
+  "author": "Graphify-Labs",
+  "published_at": "2026-04-03T15:49:07Z",
+  "collected_at": "2027-01-01T16:15:04.693583+00:00",
+  "summary": "Graphify-Labs/graphify 是一个将代码库、文档、SQL 模式、配置和 PDF 转化为可查询知识图谱的开源工具。它作为 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能，采用本地确定性 AST 解析，每条边都有解释，且无需向量存储，适合需要精确代码理解与跨源关联的开发者。",
+  "highlights": [
+    "支持代码、文档、SQL、配置和 PDF 多源输入，统一构建知识图谱",
+    "作为 /graphify 技能集成到 Claude Code、Cursor、Codex 和 Gemini CLI",
+    "本地确定性 AST 解析，每条边可解释，不依赖向量存储",
+    "面向代码库理解与跨文件、跨格式关联查询"
+  ],
+  "tags": [
+    "Knowledge Graph",
+    "AST Parsing",
+    "Code Understanding",
+    "AI Coding Assistant",
+    "Local Processing"
+  ],
+  "language": "zh",
+  "score": 0.78,
+  "score_reason": "多源知识图谱构建与可解释边设计实用，且集成主流 AI 编程工具，但生态成熟度和实际效果仍需验证。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 167903,
+    "language": "Python"
+  }
+}
