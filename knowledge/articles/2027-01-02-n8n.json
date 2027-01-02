@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-02-n8n",
+  "title": "n8n-io/n8n",
+  "source": "github_trending",
+  "source_url": "https://github.com/n8n-io/n8n",
+  "author": "n8n-io",
+  "published_at": "2019-06-22T09:24:21Z",
+  "collected_at": "2027-01-02T14:58:52.434917+00:00",
+  "summary": "n8n 是一个采用 fair-code 许可的工作流自动化平台，原生集成 AI 能力。它支持可视化拖拽与自定义代码结合，提供 400+ 集成，可自托管或使用云服务，适合构建自动化流程与 AI 驱动的业务编排。",
+  "highlights": [
+    "可视化工作流构建与自定义代码混合编排，兼顾低代码与灵活性",
+    "原生 AI 能力，支持在自动化流程中嵌入 LLM 与智能体逻辑",
+    "400+ 集成覆盖常见 SaaS 与 API，扩展生态丰富",
+    "支持自托管与云端部署，fair-code 许可便于企业自主可控"
+  ],
+  "tags": [
+    "Workflow Automation",
+    "AI",
+    "Low-Code",
+    "Integration",
+    "Self-Hosted"
+  ],
+  "language": "zh",
+  "score": 0.88,
+  "score_reason": "生态成熟、集成丰富且原生支持 AI，是自动化编排领域的高价值开源项目。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 216295,
+    "language": "TypeScript"
+  }
+}

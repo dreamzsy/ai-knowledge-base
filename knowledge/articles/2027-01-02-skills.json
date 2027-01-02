@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-02-skills",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "author": "mattpocock",
+  "published_at": "2026-02-03T11:15:53Z",
+  "collected_at": "2027-01-02T14:58:37.852331+00:00",
+  "summary": "mattpocock/skills 是 Matt Pocock 公开的个人 .agents 目录，汇集面向真实工程师的 AI 技能配置。内容以 Markdown 提示词和规则文件为主，覆盖代码审查、测试、重构等工程任务，强调实用、简洁、可复用，为开发者提供可直接借鉴的 Agent 技能模板。",
+  "highlights": [
+    "来自知名 TypeScript 教育者 Matt Pocock 的真实 .agents 目录，非玩具示例",
+    "以 Markdown 技能/提示词文件组织，可直接复制到本地 Agent 环境使用",
+    "聚焦代码审查、测试编写、重构等日常工程任务，强调实用与简洁",
+    "可作为构建个人 AI 编码工作流的参考模板与最佳实践"
+  ],
+  "tags": [
+    "Agent",
+    "Prompt Engineering",
+    "Coding Assistant",
+    "Developer Tools"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "内容实用且来自一线工程师实践，但规模较小、偏个人配置，通用性与系统性有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 365762,
+    "language": "Shell"
+  }
+}

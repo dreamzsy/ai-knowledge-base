@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-02-agents-don-t-hallucinate",
+  "title": "Agents Don’t Hallucinate",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 01 Jan 2027 09:22:21 -0600",
+  "collected_at": "2027-01-02T14:59:11.927515+00:00",
+  "summary": "文章《Agents Don’t Hallucinate》探讨了AI Agent中的“幻觉”问题，作者认为将Agent的错误简单归咎于幻觉并不准确，并基于过去一年在Lobsters和Hacker News上的讨论，提出更细致的分析视角，帮助读者理解Agent行为背后的真实原因。",
+  "highlights": [
+    "重新审视“幻觉”概念在Agent场景中的适用性",
+    "指出Agent错误可能源于工具调用、上下文或规划而非模型幻觉",
+    "基于社区讨论提供实践性见解，帮助调试Agent问题",
+    "强调区分模型生成错误与系统级失败的重要性"
+  ],
+  "tags": [
+    "Agent",
+    "LLM",
+    "Hallucination",
+    "AI Safety",
+    "Debugging"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "文章对Agent幻觉的常见误解提出有价值的辨析，但内容偏观点性，缺乏具体技术方案或实验数据。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

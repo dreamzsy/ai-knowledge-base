@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-02-performance-prompts",
+  "title": "Performance Prompts",
+  "source": "rss",
+  "source_url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+  "author": "lobsters_ai",
+  "published_at": "Thu, 31 Dec 2026 12:47:31 -0600",
+  "collected_at": "2027-01-02T14:59:13.855151+00:00",
+  "summary": "Brendan Gregg 分享了一套用于性能分析的提示词（Performance Prompts），将系统性能调优方法论转化为可复用的 LLM 提示模板，覆盖 CPU、内存、I/O、网络等瓶颈定位场景，帮助工程师借助大模型快速生成排查思路与分析命令。",
+  "highlights": [
+    "由性能分析专家 Brendan Gregg 提出，融合 USE 方法等经典性能方法论",
+    "以提示词形式封装性能排查流程，可配合 LLM 生成诊断步骤与工具命令",
+    "覆盖 CPU、内存、磁盘 I/O、网络等多类系统瓶颈场景",
+    "降低性能调优门槛，适合作为运维与 SRE 的 AI 辅助工作流参考"
+  ],
+  "tags": [
+    "LLM",
+    "Prompt Engineering",
+    "Performance Analysis",
+    "Observability",
+    "SRE"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "将成熟性能方法论转化为可复用提示词，实用性强，但内容偏经验分享且依赖具体模型效果。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

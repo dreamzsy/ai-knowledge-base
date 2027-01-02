@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-02-agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-apos-s-open-data",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "author": "huggingface_blog",
+  "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
+  "collected_at": "2027-01-02T14:59:31.514937+00:00",
+  "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，旨在让 AI Agent 发现并接入全球开放数据资源。该方案提供标准化的资源发现协议与索引机制，使 Agent 能按需检索、理解并调用外部数据集与工具，降低 Agent 与开放数据生态的集成成本，推动 Agent 从封闭工具调用走向开放资源协作。",
+  "highlights": [
+    "提出 Agentic Resource Discovery 1.0 规范，标准化 Agent 发现外部资源的流程",
+    "Banyan 作为开放数据资源的索引与连接层，支持 Agent 按需检索数据集",
+    "降低 Agent 接入开放数据生态的集成成本，增强工具与数据互操作性",
+    "面向开放数据协作场景，推动 Agent 从封闭调用走向生态化资源发现"
+  ],
+  "tags": [
+    "Agent",
+    "Open Data",
+    "Resource Discovery",
+    "Interoperability",
+    "Protocol"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "为 Agent 接入开放数据提供了标准化发现机制，方向有价值，但生态落地与采用程度仍待观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

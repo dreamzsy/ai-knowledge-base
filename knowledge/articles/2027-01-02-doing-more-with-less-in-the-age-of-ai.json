@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-02-doing-more-with-less-in-the-age-of-ai",
+  "title": "Doing more with less in the age of AI",
+  "source": "rss",
+  "source_url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+  "author": "lobsters_ai",
+  "published_at": "Fri, 01 Jan 2027 12:20:05 -0600",
+  "collected_at": "2027-01-02T14:59:10.091145+00:00",
+  "summary": "这是一篇关于 AI 时代“以少做多”的博客文章，讨论在 AI 工具普及背景下如何用更少资源完成更多工作。文章通过 Lobste.rs 社区讨论引发关注，内容偏向个人实践与观点分享，而非具体技术方案或开源项目。",
+  "highlights": [
+    "探讨 AI 时代效率提升与资源约束之间的平衡",
+    "强调“以少做多”的实践理念，而非堆砌工具",
+    "来自 Lobste.rs 社区讨论，具有一定开发者关注度",
+    "属于观点类博客，缺乏可复现的技术细节"
+  ],
+  "tags": [
+    "AI",
+    "Productivity",
+    "Blog",
+    "Developer Experience"
+  ],
+  "language": "zh",
+  "score": 0.35,
+  "score_reason": "观点类博客缺乏具体技术方案与可验证数据，信息密度和工程参考价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

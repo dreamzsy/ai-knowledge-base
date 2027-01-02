@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-02-openclaw",
+  "title": "openclaw/openclaw",
+  "source": "github_trending",
+  "source_url": "https://github.com/openclaw/openclaw",
+  "author": "openclaw",
+  "published_at": "2025-11-24T10:16:47Z",
+  "collected_at": "2027-01-02T14:58:35.744758+00:00",
+  "summary": "openclaw/openclaw 是一个跨操作系统、跨平台的开源 AI 项目，口号为“真正做事的 AI”，强调 AI 能够实际执行任务而非仅对话。项目以“龙虾方式”为特色，定位为通用型 AI 代理工具，支持任意 OS 和平台，旨在提供可落地的自动化能力。",
+  "highlights": [
+    "强调 AI 真正执行任务，而非仅生成文本回复",
+    "支持任意操作系统与平台，具备跨平台通用性",
+    "以“龙虾方式”为品牌特色，定位为通用 AI 代理",
+    "开源项目，面向自动化与任务执行场景"
+  ],
+  "tags": [
+    "AI Agent",
+    "Cross-Platform",
+    "Automation",
+    "Open Source"
+  ],
+  "language": "zh",
+  "score": 0.55,
+  "score_reason": "项目定位清晰且强调跨平台任务执行，但描述信息有限，缺乏具体技术细节与生态验证，价值有待进一步观察。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 397305,
+    "language": "TypeScript"
+  }
+}

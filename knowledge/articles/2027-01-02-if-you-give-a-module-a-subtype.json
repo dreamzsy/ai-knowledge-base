@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-02-if-you-give-a-module-a-subtype",
+  "title": "If You Give a Module a Subtype",
+  "source": "rss",
+  "source_url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+  "author": "lobsters_ml",
+  "published_at": "Wed, 23 Dec 2026 19:50:45 -0600",
+  "collected_at": "2027-01-02T14:59:19.074848+00:00",
+  "summary": "文章以“给模块一个子类型”为题，讨论模块系统与子类型化结合时的设计难题，类比经典绘本《If You Give a Mouse a Cookie》的连锁反应，剖析模块子类型化引发的类型检查、接口兼容与语义一致性等连锁问题，并探讨语言设计中的权衡。",
+  "highlights": [
+    "探讨模块系统引入子类型化后产生的连锁设计问题",
+    "分析模块子类型化对类型检查与接口兼容性的影响",
+    "以连锁反应式叙事揭示语言特性叠加的复杂性",
+    "讨论编程语言设计中模块与子类型语义的权衡"
+  ],
+  "tags": [
+    "Programming Languages",
+    "Type Systems",
+    "Subtyping",
+    "Module Systems",
+    "Language Design"
+  ],
+  "language": "zh",
+  "score": 0.72,
+  "score_reason": "选题聚焦类型系统与模块系统的深层交互，对语言设计者有启发，但受众较窄、实践价值有限。",
+  "status": "draft",
+  "channels": [],
+  "extra": {}
+}

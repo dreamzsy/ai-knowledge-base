@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-02-transformers",
+  "title": "huggingface/transformers",
+  "source": "github_trending",
+  "source_url": "https://github.com/huggingface/transformers",
+  "author": "huggingface",
+  "published_at": "2018-10-29T13:56:00Z",
+  "collected_at": "2027-01-02T14:59:06.704383+00:00",
+  "summary": "Hugging Face Transformers 是面向文本、视觉、音频和多模态模型的开源模型定义框架，统一支持推理与训练。它提供数千个预训练模型和简洁 API，兼容 PyTorch、TensorFlow 与 JAX，是当前最主流的模型加载、微调与部署工具之一。",
+  "highlights": [
+    "覆盖文本、视觉、音频和多模态的模型定义框架，统一推理与训练接口",
+    "内置数千个预训练模型，支持 PyTorch、TensorFlow 和 JAX 多后端",
+    "提供 Pipeline、Trainer 等高层 API，降低模型加载、微调与部署门槛",
+    "社区生态成熟，与 Hugging Face Hub 深度集成，便于模型共享与复用"
+  ],
+  "tags": [
+    "Transformers",
+    "Multimodal",
+    "Model Framework",
+    "Fine-tuning",
+    "Inference"
+  ],
+  "language": "zh",
+  "score": 0.95,
+  "score_reason": "作为事实标准的模型定义与加载框架，生态覆盖广、社区活跃，对推理与训练均有核心价值。",
+  "status": "draft",
+  "channels": [],
+  "extra": {
+    "stars": 170644,
+    "language": "Python"
+  }
+}
